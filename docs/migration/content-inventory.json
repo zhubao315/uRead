@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:23:28.542Z",
+  "generated_at": "2026-11-30T12:40:35.833Z",
   "source": "real public artifacts + local caches, never hardcoded",
   "counts": {
     "notes": 1739,
@@ -8,17 +8,17 @@
     "themes": 10,
     "booklists": 39,
     "lists_total": 49,
-    "booklist_items": 787,
-    "resolved_book_links": 694,
-    "unresolved_book_links": 93,
-    "raw_book_entries": 679,
-    "duplicate_book_candidates": 59,
+    "booklist_items": 792,
+    "resolved_book_links": 712,
+    "unresolved_book_links": 80,
+    "raw_book_entries": 681,
+    "duplicate_book_candidates": 60,
     "library_books": 5,
     "audio_files": 0
   },
   "manifests": {
     "notes": "db070759a12ae265",
-    "lists": "1c606c35c7d77d94"
+    "lists": "bcde641df2a2f217"
   },
   "hashes": {
     "notes": [
@@ -8746,19 +8746,19 @@
       {
         "id": "4938b067c405",
         "kind": "theme",
-        "hash": "08d2248a4c577d1a",
+        "hash": "cb255604fe63a6b3",
         "path": "∑ 主题-人生哲学.md"
       },
       {
         "id": "206bdffae9b8",
         "kind": "theme",
-        "hash": "75efb01ed83bfbd3",
+        "hash": "09b7427139c2344f",
         "path": "∑ 主题-易经学习.md"
       },
       {
         "id": "d6ae3078c237",
         "kind": "theme",
-        "hash": "2d56791a1f21cedb",
+        "hash": "e451fea798b29f33",
         "path": "∑ 主题-饮食酒类.md"
       },
       {
@@ -8788,25 +8788,25 @@
       {
         "id": "b7c61632855c",
         "kind": "booklist",
-        "hash": "03fadd8ffc7c0cb2",
+        "hash": "ac3f68f9173761f1",
         "path": "书单-2026年度.md"
       },
       {
         "id": "1789d1068c78",
         "kind": "booklist",
-        "hash": "9fb0082305628c5c",
+        "hash": "49b9cc63de83847a",
         "path": "书单-64型MBTI衍生测评溯源与对照阅读.md"
       },
       {
         "id": "392eb891eb74",
         "kind": "booklist",
-        "hash": "ae192d21e6c25098",
+        "hash": "2c211c95e70cf116",
         "path": "书单-北京文脉与京郊徒步.md"
       },
       {
         "id": "847f1a40d87b",
         "kind": "booklist",
-        "hash": "133838d94e768b46",
+        "hash": "0969ee00a72e5c5b",
         "path": "书单-北欧神话.md"
       },
       {
@@ -8854,13 +8854,13 @@
       {
         "id": "d0048b17e2e1",
         "kind": "booklist",
-        "hash": "e4f9e4a47361469e",
+        "hash": "4ddf402fab1ebb50",
         "path": "书单-架构师.md"
       },
       {
         "id": "a0873266ae35",
         "kind": "booklist",
-        "hash": "ffde4173e09b0261",
+        "hash": "4efd0cdfb182a24e",
         "path": "书单-九个维度的人生.md"
       },
       {
@@ -8890,13 +8890,13 @@
       {
         "id": "942c6bef588e",
         "kind": "booklist",
-        "hash": "c3af1fc4bdcfca7b",
+        "hash": "7a0ecbddef448c72",
         "path": "书单-生活艺术家-健身跑者.md"
       },
       {
         "id": "2dc6feb04f30",
         "kind": "booklist",
-        "hash": "5035433c15776217",
+        "hash": "cdfc18a2416e1e60",
         "path": "书单-生活艺术家-葡萄酒大师.md"
       },
       {
@@ -8926,13 +8926,13 @@
       {
         "id": "fbc651219823",
         "kind": "booklist",
-        "hash": "ee32b524f3a1cbae",
+        "hash": "350e2e086c3ed250",
         "path": "书单-十一假期.md"
       },
       {
         "id": "8f2bbd572d84",
         "kind": "booklist",
-        "hash": "bcbb671a0f7f14e1",
+        "hash": "c2ba02f02c47edc0",
         "path": "书单-送髋跑.md"
       },
       {
@@ -8956,7 +8956,7 @@
       {
         "id": "d4766572f9fc",
         "kind": "booklist",
-        "hash": "9715b856faec088c",
+        "hash": "b6a34b0d1eddcbe9",
         "path": "书单-投资人.md"
       },
       {
@@ -8968,37 +8968,37 @@
       {
         "id": "996aa22e71a4",
         "kind": "booklist",
-        "hash": "7b39c3cb112dd849",
+        "hash": "0d8415c38f520e5a",
         "path": "书单-长寿科学与抗衰.md"
       },
       {
         "id": "3a77c81acc63",
         "kind": "booklist",
-        "hash": "32a00696387ad6cf",
+        "hash": "d4083b10dbfaa4bc",
         "path": "书单-终身学习者-北京文化使者.md"
       },
       {
         "id": "b9d4c2e07e7f",
         "kind": "booklist",
-        "hash": "98a630e043b38c4f",
+        "hash": "92419396e973e5ff",
         "path": "书单-终身学习者-国学大师.md"
       },
       {
         "id": "5793d89b8141",
         "kind": "booklist",
-        "hash": "55678083da12acc8",
+        "hash": "092fbd58ea1d75d4",
         "path": "书单-终身学习者-心理学专家.md"
       },
       {
         "id": "ac014155bad1",
         "kind": "booklist",
-        "hash": "3373f394c104d6a3",
+        "hash": "116641a28ebb8f66",
         "path": "书单-终身学习者.md"
       },
       {
         "id": "d95020c16c8f",
         "kind": "booklist",
-        "hash": "b369179a7f10477f",
+        "hash": "5e5f94c22d0cd086",
         "path": "书单-AI时代底层能力.md"
       },
       {
@@ -9010,7 +9010,7 @@
       {
         "id": "3d687fb90179",
         "kind": "booklist",
-        "hash": "9849d8adf7bd39a2",
+        "hash": "036d9228a0fa5098",
         "path": "uRead-9月选品清单.md"
       }
     ],
@@ -9288,6 +9288,13 @@
       "count": 2,
       "names": [
         "《原子习惯》-詹姆斯·克利尔"
+      ]
+    },
+    {
+      "normalized": "ai时代，如何真正学会-朱宝",
+      "count": 2,
+      "names": [
+        "《AI时代，如何真正学会》-朱宝"
       ]
     },
     {
