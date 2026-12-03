@@ -40,7 +40,8 @@ const PublicNotesView: React.FC = () => {
 
   useEffect(() => {
     let alive = true;
-    let stop = () => {};
+    // 显式 no-op：首次清单加载成功前不触发清理，避免把"尚未开始监听"误判成"已停止监听"。
+    let stop: () => void = () => undefined;
     void loadNoteIndexResult().then((next) => {
       if (!alive) return;
       setResult(next);
@@ -107,10 +108,10 @@ const PublicNotesView: React.FC = () => {
       </header>
 
       {updated ? (
-        <div role="status" aria-live="polite" className="mb-4 rounded-lg border border-green-200 bg-green-50 px-4 py-2 text-green-800">
+        <output className="block mb-4 rounded-lg border border-green-200 bg-green-50 px-4 py-2 text-green-800">
           笔记有新版本，列表已更新。
           <button type="button" onClick={() => setUpdated(false)} className="ml-3 underline">知道了</button>
-        </div>
+        </output>
       ) : null}
 
       <p className="mb-5 text-sm">

@@ -61,6 +61,24 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
+/**
+ * Markdown 导入保持宽容：老导出或人工编辑过的块可能缺次要字段，
+ * 不能用 `as unknown as X` 把整块强行断言成实体。这里按 type 做最小形状收窄，
+ * 完整性仍由各 store 的落库约束负责，缺失字段不静默吞掉、在调用方计入 skipped。
+ */
+function isNotePayload(value: Record<string, unknown>): value is Record<string, unknown> & Note {
+  return typeof value.title === 'string' && typeof value.content === 'string' && typeof value.note_kind === 'string';
+}
+function isCardPayload(value: Record<string, unknown>): value is Record<string, unknown> & KnowledgeCard {
+  return typeof value.title === 'string' && typeof value.content === 'string' && typeof value.card_type === 'string';
+}
+function isBookPayload(value: Record<string, unknown>): value is Record<string, unknown> & Book {
+  return typeof value.title === 'string' && typeof value.content === 'string';
+}
+function isBookListPayload(value: Record<string, unknown>): value is Record<string, unknown> & BookList {
+  return typeof value.title === 'string' && Array.isArray(value.book_ids) && Array.isArray(value.tags);
+}
+
 function bumpVersion(current: string): string {
   const parts = current.split('.').map((part) => Number.parseInt(part, 10) || 0);
   while (parts.length < 3) parts.push(0);
@@ -779,22 +797,23 @@ export async function importMarkdown(markdown: string): Promise<MarkdownImportRe
       continue;
     }
     const type = payload.type;
-    if (type === 'note') {
-      await put('notes', payload as unknown as Note);
+    if (type === 'note' && isNotePayload(payload)) {
+      await put('notes', payload);
       imported += 1;
-    } else if (type === 'knowledge_card') {
-      await put('knowledgeCards', payload as unknown as KnowledgeCard);
+    } else if (type === 'knowledge_card' && isCardPayload(payload)) {
+      await put('knowledgeCards', payload);
       imported += 1;
-    } else if (type === 'book') {
-      await put('books', payload as unknown as Book);
+    } else if (type === 'book' && isBookPayload(payload)) {
+      await put('books', payload);
       imported += 1;
-    } else if (type === 'booklist' || type === 'book_list') {
+    } else if ((type === 'booklist' || type === 'book_list') && isBookListPayload(payload)) {
       // 以前这里落到最后的 else：block 被丢掉，返回的 skipped 也不含它，
       // 报告「已恢复 N 条、0 个跳过」——书单就这么没了。
-      await put('booklists', payload as unknown as BookList);
+      await put('booklists', payload);
       imported += 1;
     } else {
-      // 认不出的 type 同样是丢数据：静默丢弃会让用户以为已经恢复了
+      // 认不出的 type 或形状明显不对的块都算 skipped：静默丢弃会让用户
+      // 以为已经完整恢复了。
       skipped += 1;
     }
   }

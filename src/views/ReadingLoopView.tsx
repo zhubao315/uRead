@@ -40,6 +40,12 @@ const section = (heading: string, body: string) => `## ${heading}\n\n${body.trim
 const provenanceOf = (note: Note): ContentProvenance =>
   note.metadata.provenance ?? 'HUMAN_WRITTEN';
 
+const VerifyButton: React.FC<{ note: Note; onVerify: (note: Note) => void }> = ({ note, onVerify }) =>
+  provenanceOf(note) === 'HUMAN_VERIFIED' ? null : (
+    <button type="button" onClick={() => onVerify(note)}
+      className="inline-flex min-h-[24px] items-center text-brand hover:underline">标记已核验</button>
+  );
+
 const ReadingLoopView: React.FC = () => {
   const [tab, setTab] = useState<Tab>('intent');
   const notes = useLibraryStore((state) => state.notes);
@@ -236,9 +242,7 @@ const ReadingLoopView: React.FC = () => {
                       ) : null}
                       <p className="mt-2 line-clamp-3 whitespace-pre-line text-sm text-muted">{note.content}</p>
                       <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
-                        {provenanceOf(note) !== 'HUMAN_VERIFIED' ? (
-                          <button type="button" onClick={() => void verify(note)} className="text-brand hover:underline">标记已核验</button>
-                        ) : null}
+                        <VerifyButton note={note} onVerify={(item) => void verify(item)} />
                         <ConfirmAction label="删除" confirmLabel="确认删除这条阅读意图？"
                           disabled={busy} onConfirm={() => removeNote(note.id)} />
                       </div>
@@ -298,9 +302,7 @@ const ReadingLoopView: React.FC = () => {
                       </p>
                       <p className="mt-2 line-clamp-4 whitespace-pre-line text-sm text-muted">{note.content}</p>
                       <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
-                        {provenanceOf(note) !== 'HUMAN_VERIFIED' ? (
-                          <button type="button" onClick={() => void verify(note)} className="text-brand hover:underline">标记已核验</button>
-                        ) : null}
+                        <VerifyButton note={note} onVerify={(item) => void verify(item)} />
                         <ConfirmAction label="删除" confirmLabel="确认删除这条费曼输出？"
                           disabled={busy} onConfirm={() => removeNote(note.id)} />
                       </div>

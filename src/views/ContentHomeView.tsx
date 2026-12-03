@@ -145,9 +145,9 @@ const ContentHomeView: React.FC = () => {
         <h1 className="font-editorial mt-4 text-4xl leading-[1.25] text-navy sm:text-5xl">
           让读过的书，<br />留下值得反复阅读的内容。
         </h1>
-        <p role="status" aria-live="polite" className="mt-6 text-sm text-muted">
+        <output className="block mt-6 text-sm text-muted">
           正在整理读书内容…（若当前离线，联网后将自动恢复）
-        </p>
+        </output>
       </div>
     );
   }
@@ -215,7 +215,7 @@ const ContentHomeView: React.FC = () => {
       <section className="mt-12" aria-labelledby="featured-lists">
         <div className="flex items-center justify-between">
           <h2 id="featured-lists" className="font-editorial text-2xl text-navy">精选书单</h2>
-          <Link to="/booklists" className="inline-flex items-center gap-1 text-sm text-brand hover:underline">全部书单 <ArrowRightIcon size="sm" /></Link>
+          <Link to="/booklists" className="inline-flex min-h-[24px] items-center gap-1 text-sm text-brand hover:underline">全部书单 <ArrowRightIcon size="sm" /></Link>
         </div>
         <div className="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {featured.map((item) => (
@@ -240,7 +240,7 @@ const ContentHomeView: React.FC = () => {
       <section className="mt-14" aria-labelledby="latest-notes">
         <div className="flex items-center justify-between">
           <h2 id="latest-notes" className="font-editorial text-2xl text-navy">最新读书笔记</h2>
-          <Link to="/read" className="inline-flex items-center gap-1 text-sm text-brand hover:underline">全部笔记 <ArrowRightIcon size="sm" /></Link>
+          <Link to="/read" className="inline-flex min-h-[24px] items-center gap-1 text-sm text-brand hover:underline">全部笔记 <ArrowRightIcon size="sm" /></Link>
         </div>
         {latest.length === 0 ? <p className="mt-4 text-sm text-muted">还没有可展示的公开笔记。</p> : null}
         <ul className="mt-5 divide-y divide-border border-y border-border">
@@ -276,7 +276,7 @@ const ContentHomeView: React.FC = () => {
       {/* 推荐书籍 */}
       <section className="mt-14" aria-labelledby="books-title">
         <h2 id="books-title" className="font-editorial text-2xl text-navy">推荐书籍</h2>
-        <a href={`${SITE_BASE}books/`} className="float-right text-sm text-brand hover:underline">全部书籍 →</a>
+        <a href={`${SITE_BASE}books/`} className="float-right inline-flex min-h-[24px] items-center text-sm text-brand hover:underline">全部书籍 →</a>
         {featuredBooks.length === 0 ? (
           <p className="mt-5 rounded-lg border border-border bg-surface p-5 text-sm text-muted">正在整理推荐书籍…</p>
         ) : (
@@ -305,12 +305,12 @@ const ContentHomeView: React.FC = () => {
         </div>
         <p className="mt-3">uRead 以书籍为索引、以读书笔记为核心、以主题书单为导航。公开内容只读，来源为私人 Obsidian 仓库的已发布产物。</p>
         <p className="mt-2">
-          <Link to="/read" className="text-brand hover:underline">浏览全部笔记</Link>
-          <Link to="/booklists" className="ml-4 text-brand hover:underline">全部书单</Link>
-          <Link to="/workspace" className="ml-4 text-brand hover:underline">管理工作台</Link>
-          <a href={`${SITE_BASE}books/`} className="ml-4 text-brand hover:underline">书库</a>
-          <Link to="/find" className="ml-4 text-brand hover:underline">搜索</Link>
-          <a href={`${SITE_BASE}docs/`} className="ml-4 text-brand hover:underline">文档</a>
+          <Link to="/read" className="inline-flex min-h-[24px] items-center text-brand hover:underline">浏览全部笔记</Link>
+          <Link to="/booklists" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">全部书单</Link>
+          <Link to="/workspace" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">管理工作台</Link>
+          <a href={`${SITE_BASE}books/`} className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">书库</a>
+          <Link to="/find" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">搜索</Link>
+          <a href={`${SITE_BASE}docs/`} className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">文档</a>
         </p>
       </footer>
     </div>

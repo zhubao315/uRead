@@ -21,7 +21,7 @@
   --brand: #2457A6;
   --ink: #172033;
   --body: #263244;
-  --accent: #C58B42;
+  --accent: #8B5E12;
   --page: #F5F7FA;
   --line: #DDE3EA;
 }
@@ -69,11 +69,6 @@ body {
 }
 
 /* Interactive elements */
-.interactive-hover:hover {
-  transform: scale(1.05);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
 .cursor-pointer-custom {
   cursor: pointer;
 }
@@ -172,6 +167,10 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 
   .text-muted,
   .text-gray-500 { color: #94A3B8 !important; }
+
+  /* 金色在深色底上要反过来用亮色，否则调暗后会掉到 3:1 以下。 */
+  .text-gold,
+  .text-accent { color: #E3B072 !important; }
 
   .text-brand,
   .text-blue-700,

@@ -202,9 +202,9 @@ const Dashboard: React.FC = () => {
           <h2 className="text-2xl font-inter font-semibold text-gray-900 mb-6">学习概览</h2>
           {loading && !initialized ? (
             <Card variant="default" className="p-6">
-              <p role="status" className="text-sm font-inter text-gray-600">
+              <output className="block text-sm font-inter text-gray-600">
                 正在读取本地数据…
-              </p>
+              </output>
             </Card>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -276,6 +276,7 @@ const PublicNoteDetailView: React.FC = () => {
             ref={audioRef}
             controls
             preload="none"
+            aria-label={`${note.title} · 原文录音`}
             src={`${SITE_BASE}audio/${note.content_hash}.wav`}
             onLoadedMetadata={(event) => {
               const saved = Number(localStorage.getItem(progressKey) || 0);
@@ -289,6 +290,7 @@ const PublicNoteDetailView: React.FC = () => {
           >
             当前浏览器不支持音频播放。
           </audio>
+          <p className="mt-2 text-xs text-muted">音频由笔记正文合成；下方正文即文字稿。</p>
         </div>
       ) : null}
 

@@ -14,9 +14,9 @@ interface DraftNoticeProps<T extends Record<string, string>> {
 export function DraftNotice<T extends Record<string, string>>({ draft }: DraftNoticeProps<T>) {
   if (draft.blocked) {
     return (
-      <p role="status" className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 font-inter text-sm text-amber-900">
+      <output className="block rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 font-inter text-sm text-amber-900">
         {DRAFT_BLOCKED_HINT}
-      </p>
+      </output>
     );
   }
 
@@ -26,9 +26,9 @@ export function DraftNotice<T extends Record<string, string>>({ draft }: DraftNo
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2">
-      <p role="status" className="font-inter text-sm text-amber-900">
+      <output className="block font-inter text-sm text-amber-900">
         {DRAFT_RESTORED_HINT}
-      </p>
+      </output>
       <Button type="button" variant="ghost" onClick={draft.clear}>
         丢弃草稿
       </Button>

@@ -18,7 +18,7 @@ const WorkspaceMobileNav: React.FC = () => (
       ].map((item) => (
         <li key={item.to}>
           <NavLink to={item.to} end={item.to === '/workspace'}
-            className={({ isActive }) => `flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] ${isActive ? 'text-brand' : 'text-muted'}`}>
+            className={({ isActive }) => `flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-xs ${isActive ? 'text-brand' : 'text-muted'}`}>
             {item.icon}<span>{item.label}</span>
           </NavLink>
         </li>

@@ -21,14 +21,32 @@
     <script>
       try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') || 'light dark'; } catch (e) {}
     </script>
-    <script
-      src="%BASE_URL%js/zhubao-analytics.js"
-      async
-      fetchpriority="low"
-      data-site-id="uRead"
-      data-site-group="THINK"
-      data-repo="zhubao315/uRead"
-    ></script>
+    <script>
+      // 分析脚本延后到首次交互或 8 秒后：不让 PostHog 进入首屏关键路径。
+      // 加载时机改变，但 DNT、生产域名、字段黑名单等护栏都在脚本内部保留。
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.src = '%BASE_URL%js/zhubao-analytics.js';
+          s.async = true;
+          s.setAttribute('fetchpriority', 'low');
+          s.setAttribute('data-site-id', 'uRead');
+          s.setAttribute('data-site-group', 'THINK');
+          s.setAttribute('data-repo', 'zhubao315/uRead');
+          document.head.appendChild(s);
+        }
+        var events = ['pointerdown', 'keydown', 'scroll'];
+        function start() {
+          events.forEach(function (name) { window.removeEventListener(name, start, { passive: true }); });
+          load();
+        }
+        events.forEach(function (name) { window.addEventListener(name, start, { passive: true }); });
+        window.setTimeout(start, 8000);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

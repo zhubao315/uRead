@@ -51,9 +51,9 @@ function titleForPath(pathname: string): string | null {
 
 /** 异步路由的轻量占位：不引入额外组件依赖，避免为了骨架屏反而增大首屏包。 */
 const PageSkeleton: React.FC = () => (
-  <p role="status" aria-live="polite" className="px-4 py-16 text-center text-sm text-muted">
+  <output className="block px-4 py-16 text-center text-sm text-muted">
     正在加载页面…
-  </p>
+  </output>
 );
 
 /** 旧路由兼容：保留查询参数，迁移到 /workspace/* 命名空间。 */
@@ -117,7 +117,7 @@ function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[60] focus:rounded focus:bg-blue-600 focus:px-3 focus:py-2 focus:text-white">
         跳到主要内容
       </a>
-      <p className="sr-only" role="status" aria-live="polite">{routeTitle ? `${routeTitle} 已打开` : ''}</p>
+      <output className="sr-only">{routeTitle ? `${routeTitle} 已打开` : ''}</output>
       <Navbar />
       <main ref={mainRef} id="main" className="container mx-auto px-4 pb-20 pt-8 md:pb-8" tabIndex={-1}>
         <Suspense fallback={<PageSkeleton />}>

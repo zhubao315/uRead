@@ -1,0 +1,15 @@
+# 一手代码质量门禁：排除随仓库携带的第三方主题、归档桩、生成物和大体积数据。
+# 这样分数反映 uRead 自己维护的代码，而不是 vendor 的历史问题。
+exclude:
+  - "themes/**"
+  - "_archive/**"
+  - "dist/**"
+  - "public/**"
+  - "node_modules/**"
+  - "book-library/**"
+  - "docs-site/**"
+  - "media/**"
+  - "screenshots/**"
+
+ci:
+  failBelow: 85

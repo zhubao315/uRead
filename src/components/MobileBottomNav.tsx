@@ -28,7 +28,7 @@ const MobileBottomNav: React.FC = () => {
           const content = (
             <>
               <span className={active ? 'text-brand' : 'text-muted'}>{item.icon}</span>
-              <span className={`text-[11px] ${active ? 'font-semibold text-brand' : 'text-muted'}`}>{item.label}</span>
+              <span className={`text-xs ${active ? 'font-semibold text-brand' : 'text-muted'}`}>{item.label}</span>
             </>
           );
           return (

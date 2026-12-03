@@ -59,9 +59,9 @@ const PublicListView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }) => {
       </header>
 
       {updated ? (
-        <div role="status" className="mb-4 rounded-lg border border-green-200 bg-green-50 px-4 py-2 text-green-800">
+        <output className="block mb-4 rounded-lg border border-green-200 bg-green-50 px-4 py-2 text-green-800">
           栏目有新版本，列表已更新。
-        </div>
+        </output>
       ) : null}
 
       <div className="mb-5">

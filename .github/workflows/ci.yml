@@ -47,6 +47,9 @@ jobs:
       - name: 代码检查
         run: npm run lint
 
+      - name: aislop 质量门禁（一手代码，排除 vendor/归档/生成物）
+        run: npx --yes aislop@0.24.0 ci --human
+
       - name: 单元测试与覆盖率
         # vitest run --coverage 跑的是完整测试集，覆盖率报告写到 gitignored 的 coverage/。
         run: npm run test:coverage

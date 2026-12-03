@@ -1,5 +1,23 @@
 import { test, expect } from '@playwright/test';
 
+declare global {
+  interface Window {
+    __ureadReader?: {
+      controller?: {
+        getState?: () => string;
+        getCursor?: () => number;
+        getQueue?: () => unknown[];
+      };
+    };
+    __reader: {
+      utterances: string[];
+      wakeRequests: number;
+      wakeReleases: number;
+      mediaActions: string[];
+    };
+  }
+}
+
 /**
  * 静态书库阅读器 V1 冒烟测试（真实 EPUB + Mock 语音）。
  * 用 page.route 注入 catalog 与本地书文件，避免依赖 CI 上的具体书目。
@@ -11,7 +29,7 @@ test.describe('book reader immersive + listen', () => {
         utterances: [] as string[], states: [] as string[], segments: [] as string[],
         wakeRequests: 0, wakeReleases: 0, mediaActions: [] as string[],
       };
-      (window as unknown as { __reader: typeof store }).__reader = store;
+      window.__reader = store;
 
       class FakeUtterance {
         text: string;
@@ -73,7 +91,7 @@ test.describe('book reader immersive + listen', () => {
     });
     await page.goto('/uRead/books/reader.html?id=df4c81f86b08');
     // 等阅读器模块完成初始化（EPUB 解析 + UI 绑定），避免慢环境下点击过早。
-    await expect.poll(() => page.evaluate(() => typeof (window as any).__ureadReader)).toBe('object');
+    await expect.poll(() => page.evaluate(() => typeof (window).__ureadReader)).toBe('object');
   });
 
   test('opens EPUB, enters immersive mode, and starts speech from current page', async ({ page }) => {
@@ -86,11 +104,11 @@ test.describe('book reader immersive + listen', () => {
 
     await page.locator('#btn-listen').click();
     await expect(page.locator('#btn-listen')).toHaveAttribute('data-state', 'playing');
-    await expect.poll(() => page.evaluate(() => typeof (window as any).__ureadReader)).toBe('object');
-    const state = await page.evaluate(() => (window as any).__ureadReader?.controller?.getState?.());
+    await expect.poll(() => page.evaluate(() => typeof (window).__ureadReader)).toBe('object');
+    const state = await page.evaluate(() => (window).__ureadReader?.controller?.getState?.());
     expect(state).toBe('playing');
 
-    const utterances = await page.evaluate(() => (window as any).__reader.utterances);
+    const utterances = await page.evaluate(() => (window).__reader.utterances);
     expect(utterances.length).toBeGreaterThan(0);
     expect(utterances[0].length).toBeGreaterThan(2);
   });
@@ -106,8 +124,8 @@ test.describe('book reader immersive + listen', () => {
 
     await page.locator('#btn-next').click();
     const after = await page.evaluate(() => ({
-      cursor: (window as any).__ureadReader?.controller?.getCursor?.(),
-      total: (window as any).__ureadReader?.controller?.getQueue?.().length,
+      cursor: (window).__ureadReader?.controller?.getCursor?.(),
+      total: (window).__ureadReader?.controller?.getQueue?.().length,
     }));
     expect(after.cursor).toBeGreaterThanOrEqual(0);
     expect(after.total).toBeGreaterThan(0);
@@ -122,19 +140,19 @@ test.describe('book reader immersive + listen', () => {
     // 展开播放器后才能操作常亮开关（收起状态下面板在视口外）。
     await expect(page.locator('#player')).toHaveClass(/expanded/);
     await page.locator('#wake-toggle').check();
-    await expect.poll(() => page.evaluate(() => (window as any).__reader.wakeRequests)).toBeGreaterThan(0);
+    await expect.poll(() => page.evaluate(() => (window).__reader.wakeRequests)).toBeGreaterThan(0);
 
     // 设置应被持久化到 localStorage，下次打开仍然生效。
     const saved = await page.evaluate(() => localStorage.getItem('uread:listen-settings'));
     expect(saved).toContain('"keepAwake":true');
 
     await page.locator('#btn-stop').click();
-    await expect.poll(() => page.evaluate(() => (window as any).__reader.wakeReleases)).toBeGreaterThan(0);
+    await expect.poll(() => page.evaluate(() => (window).__reader.wakeReleases)).toBeGreaterThan(0);
   });
 
   test('registers Media Session handlers', async ({ page }) => {
     await page.locator('#btn-listen').click();
-    const actions = await page.evaluate(() => (window as any).__reader.mediaActions);
+    const actions = await page.evaluate(() => (window).__reader.mediaActions);
     for (const action of ['play', 'pause', 'stop', 'nexttrack', 'previoustrack']) {
       expect(actions).toContain(action);
     }

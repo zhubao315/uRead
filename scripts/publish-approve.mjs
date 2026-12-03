@@ -27,7 +27,7 @@ const baseline = {
     source_path: note.source_ref?.path ?? '',
   })),
   // 保留上一次已批准的音频哈希（含暂时孤儿），避免 TTS 停机造成反复告警
-  audio: { ...(previous.audio ?? {}), ...Object.fromEntries(notes.filter((note) => note.audio).map((note) => [note.content_hash, note.slug])) },
+  audio: { ...previous.audio, ...Object.fromEntries(notes.filter((note) => note.audio).map((note) => [note.content_hash, note.slug])) },
 };
 await writeFile(
   path.join(ROOT, 'publishing', 'approved-baseline.json'),

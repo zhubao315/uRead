@@ -31,13 +31,13 @@ const UpdateNotice: React.FC = () => {
   if (!available) return null;
 
   return (
-    <div role="status" className="fixed bottom-20 left-1/2 z-50 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-lg border border-brand/30 bg-surface p-3 text-center text-sm text-navy shadow-raised md:bottom-6">
+    <output className="fixed bottom-20 left-1/2 z-50 block w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-lg border border-brand/30 bg-surface p-3 text-center text-sm text-navy shadow-raised md:bottom-6">
       <span>uRead 有新版本可用</span>
       <button type="button" onClick={() => window.location.reload()}
         className="ml-3 rounded bg-brand px-3 py-1 text-white hover:bg-brandActive">
         刷新
       </button>
-    </div>
+    </output>
   );
 };
 

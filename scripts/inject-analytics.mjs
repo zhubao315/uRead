@@ -7,14 +7,31 @@ import path from 'node:path';
 const dist = path.resolve(fileURLToPath(new URL('../dist', import.meta.url)));
 
 const SNIPPET = `<meta name="referrer" content="strict-origin-when-cross-origin" />
-    <script
-      src="/uRead/js/zhubao-analytics.js"
-      async
-      fetchpriority="low"
-      data-site-id="uRead"
-      data-site-group="THINK"
-      data-repo="zhubao315/uRead"
-    ></script>
+    <script>
+      // 与 SPA 外壳一致：分析脚本延后到首次交互或 8 秒后加载。
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.src = '/uRead/js/zhubao-analytics.js';
+          s.async = true;
+          s.setAttribute('fetchpriority', 'low');
+          s.setAttribute('data-site-id', 'uRead');
+          s.setAttribute('data-site-group', 'THINK');
+          s.setAttribute('data-repo', 'zhubao315/uRead');
+          document.head.appendChild(s);
+        }
+        var events = ['pointerdown', 'keydown', 'scroll'];
+        function start() {
+          events.forEach(function (name) { window.removeEventListener(name, start, { passive: true }); });
+          load();
+        }
+        events.forEach(function (name) { window.addEventListener(name, start, { passive: true }); });
+        window.setTimeout(start, 8000);
+      })();
+    </script>
 `;
 
 async function walk(dir) {

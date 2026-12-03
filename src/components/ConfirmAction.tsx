@@ -69,9 +69,9 @@ const ConfirmAction: React.FC<ConfirmActionProps> = ({
         {armed ? confirmLabel : label}
       </button>
       {armed ? (
-        <span role="status" aria-live="polite" className="text-xs text-red-600">
+        <output className="text-xs text-red-600">
           {detail ?? '此操作不可撤销，再点一次即执行'}
-        </span>
+        </output>
       ) : null}
     </span>
   );

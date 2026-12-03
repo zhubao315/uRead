@@ -39,8 +39,8 @@ const CollectionArtwork: React.FC<CollectionArtworkProps> = ({
     <MediaImage
       src={resolved.src}
       alt={resolved.alt}
-      width={800}
-      height={450}
+      width={640}
+      height={360}
       aspectRatio="16 / 9"
       fallbackSrc={generated}
       eager={eager}
