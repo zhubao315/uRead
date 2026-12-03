@@ -183,7 +183,7 @@ const NoteCard: React.FC<NoteCardProps> = ({
             <ConfirmAction
               label="删除"
               confirmLabel="确认删除？"
-              detail="笔记正文与它携带的原文锚点会一起删除，且无法撤销"
+              detail="笔记会移到回收站，可恢复；不是永久删除"
               onConfirm={() => onDelete(note.id)}
             />
           )}

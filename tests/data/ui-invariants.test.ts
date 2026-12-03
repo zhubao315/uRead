@@ -295,7 +295,7 @@ describe('界面不变量', () => {
     }
 
     const search = at('src/views/SearchView.tsx');
-    for (const route of ['/library', '/notes', '/cards', '/booklists']) {
+    for (const route of ['/workspace/library', '/workspace/notes', '/workspace/cards', '/workspace/booklists']) {
       expect(search, `搜索结果的 ${route} 链接必须带查询词`).toContain(`'${route}' + carry`);
     }
     expect(search).toContain('encodeURIComponent(settledQuery.trim())');

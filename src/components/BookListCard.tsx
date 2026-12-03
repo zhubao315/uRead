@@ -212,7 +212,7 @@ const BookListCard: React.FC<BookListCardProps> = ({
             <ConfirmAction
               label="删除"
               confirmLabel="确认删除？"
-              detail="只删除这个书单，书单里的书与笔记不会被删除"
+              detail="书单会移到回收站，可恢复；书单里的书与笔记不会被删除"
               onConfirm={() => onDelete(bookList.id)}
             />
           )}

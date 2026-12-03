@@ -105,7 +105,7 @@ const KnowledgeCard: React.FC<KnowledgeCardProps> = ({
           <ConfirmAction
             label="删除"
             confirmLabel="确认删除？"
-            detail="卡片会连同它与来源笔记的关系一起删除，且无法撤销"
+            detail="卡片会移到回收站；它与来源笔记的关系边会被移除，恢复卡片不会恢复关系边"
             onConfirm={() => onDelete(card.id)}
           />
         )}

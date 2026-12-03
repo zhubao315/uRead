@@ -334,6 +334,7 @@ const Dashboard: React.FC = () => {
                 label="清空本地数据"
                 confirmLabel="确认清空全部数据？"
                 detail={`会删除本机全部数据（${inventoryDetail}），且无法撤销；只有「导出 JSON 备份」能完整恢复，Markdown 导出不含其余类型`}
+                recoverable={false}
                 disabled={busy}
                 onConfirm={() =>
                   run(() => reset(), {

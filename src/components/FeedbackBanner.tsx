@@ -36,16 +36,27 @@ const FeedbackBanner: React.FC<FeedbackBannerProps> = ({ feedback, onDismiss }) 
           <p className="font-medium">{feedback.text}</p>
           {feedback.hint ? <p className="mt-1 opacity-90">{feedback.hint}</p> : null}
         </div>
-        {onDismiss ? (
-          <button
-            type="button"
-            onClick={onDismiss}
-            aria-label="关闭提示"
-            className="shrink-0 rounded px-2 py-1 text-xs hover:bg-white/60"
-          >
-            关闭
-          </button>
-        ) : null}
+        <div className="flex shrink-0 items-center gap-2">
+          {feedback.action ? (
+            <button
+              type="button"
+              onClick={() => { void feedback.action?.onClick(); }}
+              className="rounded border border-current/30 px-2 py-1 text-xs font-medium hover:bg-white/60"
+            >
+              {feedback.action.label}
+            </button>
+          ) : null}
+          {onDismiss ? (
+            <button
+              type="button"
+              onClick={onDismiss}
+              aria-label="关闭提示"
+              className="rounded px-2 py-1 text-xs hover:bg-white/60"
+            >
+              关闭
+            </button>
+          ) : null}
+        </div>
       </div>
     </div>
   );

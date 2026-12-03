@@ -54,6 +54,7 @@ const ReadingLoopView: React.FC = () => {
   const addNote = useLibraryStore((state) => state.addNote);
   const updateNote = useLibraryStore((state) => state.updateNote);
   const removeNote = useLibraryStore((state) => state.removeNote);
+  const restoreTrashed = useLibraryStore((state) => state.restoreTrashed);
   const link = useLibraryStore((state) => state.link);
   const load = useLibraryStore((state) => state.load);
   const error = useLibraryStore((state) => state.error);
@@ -244,7 +245,8 @@ const ReadingLoopView: React.FC = () => {
                       <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
                         <VerifyButton note={note} onVerify={(item) => void verify(item)} />
                         <ConfirmAction label="删除" confirmLabel="确认删除这条阅读意图？"
-                          disabled={busy} onConfirm={() => removeNote(note.id)} />
+                          detail="这条记录会移到回收站，可恢复"
+                          disabled={busy} onConfirm={() => void run(() => removeNote(note.id), { success: '已移到回收站', label: '删除', successAction: { label: '撤销', onClick: () => restoreTrashed('notes', note.id) } })} />
                       </div>
                     </li>
                   ))}
@@ -304,7 +306,8 @@ const ReadingLoopView: React.FC = () => {
                       <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
                         <VerifyButton note={note} onVerify={(item) => void verify(item)} />
                         <ConfirmAction label="删除" confirmLabel="确认删除这条费曼输出？"
-                          disabled={busy} onConfirm={() => removeNote(note.id)} />
+                          detail="这条记录会移到回收站，可恢复"
+                          disabled={busy} onConfirm={() => void run(() => removeNote(note.id), { success: '已移到回收站', label: '删除', successAction: { label: '撤销', onClick: () => restoreTrashed('notes', note.id) } })} />
                       </div>
                     </li>
                   ))}

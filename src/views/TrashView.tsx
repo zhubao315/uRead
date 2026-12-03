@@ -97,6 +97,8 @@ const TrashView: React.FC = () => {
                 <ConfirmAction
                   label="永久删除"
                   confirmLabel="永久删除这条数据？此操作不可恢复。"
+                  detail="永久删除会彻底移除，不能从回收站恢复。"
+                  recoverable={false}
                   disabled={busy}
                   onConfirm={() => act(() => purgeDeleted(entry.store, entry.id))}
                 />

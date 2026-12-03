@@ -52,7 +52,7 @@ describe('搜索结果跳转必须带着查询词落地', () => {
 
     const link = await screen.findByRole('link', { name: /认知负荷笔记/ });
 
-    expect(link.getAttribute('href')).toBe('/notes?q=%E8%AE%A4%E7%9F%A5');
+    expect(link.getAttribute('href')).toBe('/workspace/notes?q=%E8%AE%A4%E7%9F%A5');
   });
 
   it('带着 ?q= 打开笔记页时只显示匹配项，搜索框也是满的', async () => {

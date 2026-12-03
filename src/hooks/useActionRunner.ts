@@ -11,10 +11,19 @@ import { describeError, type ActionableError } from '../store/errors';
 
 export type FeedbackKind = 'success' | 'error' | 'info';
 
+export interface FeedbackAction {
+  /** 按钮文案，例如「撤销」。 */
+  label: string;
+  /** 点击后执行；通常用于从回收站恢复。 */
+  onClick: () => void | Promise<unknown>;
+}
+
 export interface Feedback {
   kind: FeedbackKind;
   text: string;
   hint?: string;
+  /** 可选的后续动作；不传则不渲染。 */
+  action?: FeedbackAction;
 }
 
 export interface RunOptions {
@@ -24,6 +33,8 @@ export interface RunOptions {
   label?: string;
   /** 成功后要做的事（关表单、跳列表页）。返回 false 可阻止自动清理提示。 */
   onDone?: () => void;
+  /** 成功提示附带的动作（例如撤销/恢复）；可按结果动态生成。 */
+  successAction?: Feedback['action'] | ((result: unknown) => Feedback['action'] | undefined);
 }
 
 export interface ActionRunner {
@@ -53,7 +64,9 @@ export function useActionRunner(): ActionRunner {
         if (alive()) {
           const success =
             typeof options.success === 'function' ? options.success(result) : options.success;
-          setFeedback(success ? { kind: 'success', text: success } : null);
+          const successAction =
+            typeof options.successAction === 'function' ? options.successAction(result) : options.successAction;
+          setFeedback(success ? { kind: 'success', text: success, action: successAction } : null);
           options.onDone?.();
         }
         return true;

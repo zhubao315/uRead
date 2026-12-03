@@ -25,6 +25,7 @@ const LibraryView: React.FC = () => {
   const addBook = useLibraryStore((state) => state.addBook);
   const updateBook = useLibraryStore((state) => state.updateBook);
   const removeBook = useLibraryStore((state) => state.removeBook);
+  const restoreTrashed = useLibraryStore((state) => state.restoreTrashed);
   const sampleBusy = useLibraryStore((state) => state.sampleBusy);
   const loadSample = useLibraryStore((state) => state.loadSample);
   const removeSample = useLibraryStore((state) => state.removeSample);
@@ -336,11 +337,12 @@ const LibraryView: React.FC = () => {
                     <ConfirmAction
                       label="删除"
                       confirmLabel="确认删除？"
-                      detail={`会连带删除 ${bookNotes.length} 条笔记与 ${bookCards.length} 张卡片，且无法撤销`}
+                      detail={`会把《${book.title}》与连带的 ${bookNotes.length} 条笔记、${bookCards.length} 张卡片移到回收站；关系边会移除，恢复不会恢复关系边`}
                       onConfirm={() =>
                         run(() => removeBook(book.id), {
-                          success: `已删除《${book.title}》`,
+                          success: `已移到回收站《${book.title}》`,
                           label: '删除资料',
+                          successAction: { label: '撤销', onClick: () => restoreTrashed('books', book.id) },
                         })
                       }
                     />

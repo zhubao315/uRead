@@ -28,6 +28,7 @@ const NotesView: React.FC = () => {
   const books = useLibraryStore((state) => state.books);
   const addNote = useLibraryStore((state) => state.addNote);
   const removeNote = useLibraryStore((state) => state.removeNote);
+  const restoreTrashed = useLibraryStore((state) => state.restoreTrashed);
   const updateNote = useLibraryStore((state) => state.updateNote);
   const load = useLibraryStore((state) => state.load);
   const error = useLibraryStore((state) => state.error);
@@ -399,7 +400,11 @@ const NotesView: React.FC = () => {
                 );
               }}
               onDelete={async (id) => {
-                await run(() => removeNote(id), { success: '已删除笔记', label: '删除笔记' });
+                await run(() => removeNote(id), {
+                  success: '已移到回收站',
+                  label: '删除笔记',
+                  successAction: { label: '撤销', onClick: () => restoreTrashed('notes', id) },
+                });
               }}
             />
           ))}

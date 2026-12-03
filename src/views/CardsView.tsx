@@ -32,6 +32,7 @@ const CardsView: React.FC = () => {
   const addCard = useLibraryStore((state) => state.addCard);
   const updateCard = useLibraryStore((state) => state.updateCard);
   const removeCard = useLibraryStore((state) => state.removeCard);
+  const restoreTrashed = useLibraryStore((state) => state.restoreTrashed);
   const load = useLibraryStore((state) => state.load);
   const error = useLibraryStore((state) => state.error);
   const errorHint = useLibraryStore((state) => state.errorHint);
@@ -332,7 +333,11 @@ const CardsView: React.FC = () => {
               key={card.id}
               card={card}
               onDelete={async (id) => {
-                await run(() => removeCard(id), { success: '已删除卡片', label: '删除卡片' });
+                await run(() => removeCard(id), {
+                  success: '已移到回收站',
+                  label: '删除卡片',
+                  successAction: { label: '恢复卡片', onClick: () => restoreTrashed('knowledgeCards', id) },
+                });
               }}
               onToggleReviewed={(id, reviewed) =>
                 void run(

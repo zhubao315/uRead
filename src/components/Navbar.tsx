@@ -6,7 +6,14 @@ import { HomeIcon, BookOpenIcon, NotebookPenIcon, ListIcon, BriefcaseIcon, Searc
 
 const NavbarSearch: React.FC<{ initialQuery: string }> = ({ initialQuery }) => {
   const navigate = useNavigate();
+  const location = useLocation();
   const [value, setValue] = useState(initialQuery);
+
+  // 公开门户搜公开内容；工作台搜本机 IndexedDB。别用一个入口假装搜两套数据。
+  const isWorkspace = location.pathname.startsWith('/workspace');
+  const target = isWorkspace ? '/workspace/search' : '/find';
+  const searchLabel = isWorkspace ? '搜索我的本地数据' : '搜索公开内容';
+  const placeholder = isWorkspace ? '搜索我的数据' : '搜索公开内容';
 
   return (
     <form
@@ -14,20 +21,20 @@ const NavbarSearch: React.FC<{ initialQuery: string }> = ({ initialQuery }) => {
       onSubmit={(event) => {
         event.preventDefault();
         const trimmed = value.trim();
-        navigate(trimmed ? `/find?q=${encodeURIComponent(trimmed)}` : '/find');
+        navigate(trimmed ? `${target}?q=${encodeURIComponent(trimmed)}` : target);
       }}
       className="flex items-center gap-2"
     >
       <label htmlFor="global-search" className="sr-only">
-        搜索全部本地数据
+        {searchLabel}
       </label>
       <input
         id="global-search"
         type="search"
         value={value}
         onChange={(event) => setValue(event.target.value)}
-        placeholder="搜索全部数据"
-        aria-label="搜索全部本地数据"
+        placeholder={placeholder}
+        aria-label={searchLabel}
         className="w-36 lg:w-56 px-3 py-2 border border-gray-200 rounded-lg text-sm font-inter bg-white"
       />
       <button

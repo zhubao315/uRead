@@ -5,6 +5,7 @@
 
 import { create } from 'zustand';
 
+import type { StoreName } from '../data/db';
 import * as repo from '../data/repository';
 import * as sample from '../data/sample';
 import type { BundleImportResult, MarkdownImportResult } from '../data/repository';
@@ -59,6 +60,7 @@ interface LibraryState {
     tags?: string[];
   }) => Promise<void>;
   removeBookList: (id: string) => Promise<void>;
+  restoreTrashed: (store: StoreName, id: string) => Promise<void>;
   /** 设置书单里的资料集合（书单卡片上「管理书目」的数据出口）。 */
   setBookListBooks: (id: string, bookIds: string[]) => Promise<void>;
   link: (type: KnowledgeRelation['type'], sourceId: string, targetId: string) => Promise<void>;
@@ -180,6 +182,11 @@ export const useLibraryStore = create<LibraryState>((set, get) => ({
 
   removeBookList: async (id) => {
     await repo.deleteBookList(id);
+    await get().load();
+  },
+
+  restoreTrashed: async (store, id) => {
+    await repo.restoreTrashed(store, id);
     await get().load();
   },
 

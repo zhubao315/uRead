@@ -19,6 +19,7 @@ const BookListsView: React.FC = () => {
   const books = useLibraryStore((state) => state.books);
   const addBookList = useLibraryStore((state) => state.addBookList);
   const removeBookList = useLibraryStore((state) => state.removeBookList);
+  const restoreTrashed = useLibraryStore((state) => state.restoreTrashed);
   const setBookListBooks = useLibraryStore((state) => state.setBookListBooks);
   const load = useLibraryStore((state) => state.load);
   const error = useLibraryStore((state) => state.error);
@@ -214,7 +215,11 @@ const BookListsView: React.FC = () => {
               bookList={booklist}
               entries={entriesFor(booklist)}
               onDelete={async (id) => {
-                await run(() => removeBookList(id), { success: '已删除书单', label: '删除书单' });
+                await run(() => removeBookList(id), {
+                  success: '已移到回收站',
+                  label: '删除书单',
+                  successAction: { label: '撤销', onClick: () => restoreTrashed('booklists', id) },
+                });
               }}
               missingBookCount={
                 booklist.book_ids.filter((id) => !knownBookIds.has(id)).length

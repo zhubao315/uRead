@@ -14,6 +14,11 @@ export interface ConfirmActionProps {
   confirmLabel: string;
   /** 会连带影响多少条数据；用于把级联后果说在前面。 */
   detail?: string;
+  /**
+   * 是否能恢复。普通删除进回收站可恢复；永久删除/清空数据不可恢复。
+   * 不要再对所有操作统一说“不可撤销”。
+   */
+  recoverable?: boolean;
   onConfirm: () => void | Promise<unknown>;
   /** 忙碌中禁用，避免连点产生竞态。 */
   disabled?: boolean;
@@ -27,6 +32,7 @@ const ConfirmAction: React.FC<ConfirmActionProps> = ({
   label,
   confirmLabel,
   detail,
+  recoverable = true,
   onConfirm,
   disabled = false,
   className = '',
@@ -70,7 +76,9 @@ const ConfirmAction: React.FC<ConfirmActionProps> = ({
       </button>
       {armed ? (
         <output className="text-xs text-red-600">
-          {detail ?? '此操作不可撤销，再点一次即执行'}
+          {detail ?? (recoverable
+            ? '再点一次即执行；普通删除可从回收站恢复。'
+            : '再点一次即执行；此操作不可撤销。')}
         </output>
       ) : null}
     </span>

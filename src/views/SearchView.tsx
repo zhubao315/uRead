@@ -53,7 +53,7 @@ const SearchView: React.FC = () => {
           id: book.id,
           title: book.title,
           snippet: book.author ? `作者：${book.author}` : (book.content ?? '').slice(0, 80),
-          to: '/library' + carry,
+          to: '/workspace/library' + carry,
           group: '资料',
           icon: <BookOpenIcon size="sm" />,
         });
@@ -65,7 +65,7 @@ const SearchView: React.FC = () => {
           id: note.id,
           title: note.title,
           snippet: note.content.slice(0, 80),
-          to: '/notes' + carry,
+          to: '/workspace/notes' + carry,
           group: '笔记',
           icon: <DocumentIcon size="sm" />,
         });
@@ -77,7 +77,7 @@ const SearchView: React.FC = () => {
           id: card.id,
           title: card.title,
           snippet: card.content.slice(0, 80),
-          to: '/cards' + carry,
+          to: '/workspace/cards' + carry,
           group: '知识卡片',
           icon: <LightBulbIcon size="sm" />,
         });
@@ -89,7 +89,7 @@ const SearchView: React.FC = () => {
           id: list.id,
           title: list.title,
           snippet: list.description ?? '',
-          to: '/booklists' + carry,
+          to: '/workspace/booklists' + carry,
           group: '书单',
           icon: <StarIcon size="sm" />,
         });
