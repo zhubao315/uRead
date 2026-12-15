@@ -6,7 +6,7 @@
 
 让读过的书，留下值得反复阅读的内容。
 
-[![version](https://img.shields.io/badge/version-0.34.5-2457A6?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.35.0-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENSE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
 [![tests](https://img.shields.io/badge/tests-241%20passed-2E7D5B?style=flat-square)](#7-质量与门禁)

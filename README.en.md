@@ -6,7 +6,7 @@
 
 A home for the books you have read — and the passages worth returning to.
 
-[![version](https://img.shields.io/badge/version-0.34.5-2457A6?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.35.0-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENCE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
 

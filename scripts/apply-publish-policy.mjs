@@ -21,7 +21,7 @@
  */
 
 import { createHash } from 'node:crypto';
-import { readFile, readdir, unlink, writeFile } from 'node:fs/promises';
+import { readFile, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
@@ -56,7 +56,6 @@ export async function enforcePolicy({ notesDir, audioDir, policy, dryRun = false
   const payload = await readJson('notes.json'); // 全量数组（含正文）
   const manifest = await readJson('manifest.json');
 
-  const noteBySlug = new Map(payload.map((n) => [n.slug, n]));
   const kept = [];
   const removed = [];
   for (const entry of index) {
