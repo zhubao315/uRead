@@ -9,7 +9,7 @@
 [![version](https://img.shields.io/badge/version-0.35.0-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENSE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
-[![tests](https://img.shields.io/badge/tests-241%20passed-2E7D5B?style=flat-square)](#7-质量与门禁)
+[![tests](https://img.shields.io/badge/tests-242%20passed%20%C2%B7%2012%20skipped-2E7D5B?style=flat-square)](#7-质量与门禁)
 
 [中文](README.md) · [English](README.en.md)
 
@@ -277,7 +277,7 @@ npm run publish:check -- --strict
 npx playwright test      # 端到端（桌面 + 移动）
 ```
 
-CI 门禁以 `.github/workflows/ci.yml` 为准：版本一致性断言、生产依赖高危审计、类型检查、Lint、带覆盖率的完整单测、SPA 构建、打包体积门禁、Playwright E2E、Hugo 文档构建与自检。旧的「37/37」是工作区外部脚本的历史台账，**不是**本仓库 CI 的步骤数。
+CI 门禁以 `.github/workflows/ci.yml` 为准：版本一致性断言、生产依赖高危审计、类型检查、Lint、带覆盖率的完整单测、SPA 构建、打包体积门禁、Playwright E2E（65 用例，2026-12-15 实测 65/65；booklists-art 规格为数据驱动，不硬编码卡片总数）、Hugo 文档构建与自检。旧的「37/37」是工作区外部脚本的历史台账，**不是**本仓库 CI 的步骤数。
 
 ---
 
