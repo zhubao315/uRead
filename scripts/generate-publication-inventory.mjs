@@ -34,7 +34,6 @@ const manifest = readJson('public/notes/manifest.json');
 function suggestBucket(note) {
   const tags = note.tags ?? [];
   const source = String(note.source ?? '');
-  const text = `${note.title ?? ''} ${source}`;
   if (tags.some((t) => /私人|私有|私密/.test(t))) return 'PRIVATE';
   if (/深度阅读生成/.test(source)) return 'BOOK_CONTENT'; // AI 生成的书籍关联内容：版权与质量需人工确认
   if (/经典著作/.test(source)) return 'BOOK_CONTENT'; // 经典著作正文关联：版权需确认
@@ -95,7 +94,7 @@ const md = [
   '',
   `- 公开笔记总数：**${items.length}**（manifest note_count=${manifest.note_count}，audio_count=${manifest.audio_count ?? 0}）`,
   `- Vault 来源：\`${manifest.repo ?? 'unknown'}\`（私有库全量同步产物）`,
-  '- 当前发布策略：\`allow_all_legacy\`（no-op）。**切换白名单必须先经人工审批**（GOVERNANCE.md · D4 决策记录）。',
+  '- 当前发布策略：`allow_all_legacy`（no-op）。**切换白名单必须先经人工审批**（GOVERNANCE.md · D4 决策记录）。',
   '',
   '## 诚实声明',
   '',
