@@ -2,6 +2,18 @@
 
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循语义化版本。
 
+## [0.35.0] - 2026-12-15
+
+### 发布治理（生态进化 R5）
+- 新增 `scripts/apply-publish-policy.mjs`：按 `publishing/policy.json` 把未授权笔记从
+  公开产物（index/slugs/notes.json/manifest/detail 与音频）中移除，替代
+  PUBLISH_POLICY_NOTE §2 第 4 步的人工移除；`--dry-run` 预览、`allow_all_legacy`
+  模式下严格 no-op（不改变线上现状），未知模式报错不静默放行。
+- 新增 `tests/data/apply-publish-policy.test.ts`（7 用例：legacy 零变化 /
+  allowlist 全产物移除 / deny 优先 / dry-run 只读 / 全授权 noop / 未知模式报错 /
+  预览清单）。
+- 文档：PUBLISH_POLICY_NOTE §2 第 4 步改为指向该脚本。
+
 ## [0.34.5] - 2026-11-23
 
 ### 体验一致性

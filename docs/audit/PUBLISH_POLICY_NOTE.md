@@ -48,7 +48,11 @@ description: "当前发布策略模式、被拦截笔记/孤儿音频事实，�
    - 把要继续公开的 **1593 个 slug** 填进 `allow`（或按分类填 `category_allow`）；`allow` 为空会导致这 1593 篇全部被拦截；
    - 把 2 篇敏感笔记 slug 填进 `deny`（deny 永远优先）；
    - 复核 `tag_deny`、`sensitive_patterns`，保持 `"require_approval": true`，并按需递增 `version`。
-4. 重新生成公开产物：当前同步脚本还不会按 `publish-policy.mjs` 过滤 `public/notes/` 与 `public/audio/`，所以只改模式不会让被拦截内容真正下线。需要人工把被拦截笔记及其音频从公开产物移除后再跑 `npm run build`。
+4. 重新生成公开产物：`node scripts/apply-publish-policy.mjs --dry-run` 先预览将移除的清单，
+   确认后去掉 `--dry-run` 执行——未授权笔记会从 `public/notes/`（index/slugs/notes.json/
+   manifest/detail）与 `public/audio/` 中移除（音频跟随正文权限），然后跑 `npm run build`。
+   （该脚本 2026-12-15 由生态进化 R5 提供，替代此前的人工移除；`allow_all_legacy` 模式下
+   它是严格 no-op，不会改变线上现状。）
 5. 人工审批基线：
    ```bash
    npm run publish:preview          # 看与 approved-baseline 的差异

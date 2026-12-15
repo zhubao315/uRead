@@ -9,7 +9,7 @@
 [![version](https://img.shields.io/badge/version-0.34.5-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENSE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
-[![tests](https://img.shields.io/badge/tests-226%20passed-2E7D5B?style=flat-square)](#7-质量与门禁)
+[![tests](https://img.shields.io/badge/tests-241%20passed-2E7D5B?style=flat-square)](#7-质量与门禁)
 
 [中文](README.md) · [English](README.en.md)
 
@@ -259,7 +259,7 @@ APPROVE=1 npm run publish:approve  # 人工确认后更新批准基线
 
 ## 7. 质量与门禁
 
-单元测试：**npm test 报 245 passed / 1 跳过，共 246 个用例**（37 个测试文件，含软删除与回收站 5 项）。其中一组契约核对依赖工作区共享契约文件；该文件不在时多跳过 12 条，那种环境下报 **233 passed / 13 跳过，共 246 个用例**（两组数字的 passed + skipped 都等于总数，由 `tests/data/ui-invariants.test.ts` 验算）。
+单元测试：**npm test 报 241 passed / 12 跳过，共 253 个用例**（38 个测试文件，含软删除与回收站 5 项）。其中一组契约核对依赖工作区共享契约文件；上述数字是**无该文件的实测环境**；有契约文件的环境该组不再跳过，那种环境下报 **252 passed / 1 跳过，共 253 个用例**（两组数字的 passed + skipped 都等于总数，由 `tests/data/ui-invariants.test.ts` 验算）。
 
 ```bash
 npm run typecheck        # tsc --noEmit

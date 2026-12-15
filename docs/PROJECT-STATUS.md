@@ -21,12 +21,12 @@ uRead 是**本地优先的阅读与知识工作台**：个人数据只进浏览�
 
 | 口径 | 真实值 | 复核命令 |
 | --- | --- | --- |
-| 版本 | 0.34.5 | `node -p "require('./package.json').version"` |
-| 单元测试 | 226 passed / 1 skipped / 227（32 文件） | `npm test`（CI 用 `npm run test:coverage` 跑同一套用例） |
+| 版本 | 0.35.0 | `node -p "require('./package.json').version"` |
+| 单元测试 | 241 passed / 12 skipped / 253（38 文件；无共享契约环境实测，README §7 有两组口径） | `npm test`（CI 用 `npm run test:coverage` 跑同一套用例） |
 | 全量门禁 | PASS=37 FAIL=0 | `cd .. && ROUND=74 bash scripts/quality_round.sh` |
 | 发布检查 | 35/35 | `cd .. && python3 scripts/release_check.py` |
 | 变异 | 92 处 / 26 套件 | `cd .. && python3 scripts/mutation_check.py` |
-| 公开笔记 | 1595 篇 / 2 篇匹配音频（8 个孤儿音频待 TTS 恢复后再生） | `cat public/notes/manifest.json` |
+| 公开笔记 | 1739 篇 / 0 篇匹配音频（TTS 停机；孤儿音频清单见 `publishing/PREVIEW.md` 工作流） | `cat public/notes/manifest.json` |
 | 公开栏目 | 10 主题 / 39 书单 | `cat public/lists/manifest.json` |
 | 书库 | 2 本（EPUB + PDF） | `cat dist/books/catalog.json` |
 | 深链回退 | 1691 条路由 | `npm run build:fallbacks` 输出 |
