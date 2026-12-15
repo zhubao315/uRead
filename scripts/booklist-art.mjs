@@ -109,7 +109,7 @@ function audit(items, concepts, plan) {
     '',
     `生成时间：${stamp()}`,
     '',
-    `- 数据源：\`public/lists/booklists.json\`（39）+ \`public/lists/themes.json\`（10）`,
+    `- 数据源：\`public/lists/booklists.json\`（${items.filter((i) => i.kind !== 'theme').length}）+ \`public/lists/themes.json\`（${items.filter((i) => i.kind === 'theme').length}）`,
     `- 总数：**${items.length}**；无简介：${items.filter((i) => !String(i.description ?? '').trim()).length}；无书籍：${items.filter((i) => !i.books?.length).length}`,
     '- 现有策展封面：0（全部走确定性 SVG）；图片将写入 `public/media/booklists/<id>.webp`，经 `media/curated-manifest.json` 接入。',
     '- 完整提示词见 `media/booklist-art-plan.json`，逐张生成记录见 `docs/audit/booklist-art-run.log`。',

@@ -60,6 +60,12 @@ jobs:
           npm run books:index
           npm run verify:release
 
+      - name: 重建配图策划清单
+        # 上游书单增长时（2026-12-15 复盘：第 50 条「通勤即道场」出现）用真实
+        # 数据重建 plan + 审计文档。新条目若缺 concept/theme-en 会在此处带着
+        # 条目名明确报错——那是需要人工策展的信号，不是要绕过的门禁。
+        run: node scripts/booklist-art.mjs --audit
+
       - name: 质量门禁
         run: |
           npm run typecheck
@@ -84,7 +90,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 都是已知会随书单同步更新的路径：显式列出，不让 2>/dev/null || true
           # 把「路径写错」或「git add 失败」伪装成正常情况。
-          git add public/lists publishing/content-baseline.json docs/migration
+          # media/ 含 --audit 重建的配图策划清单；docs/audit 含审计文档。
+          git add public/lists publishing/content-baseline.json docs/migration media/booklist-art-plan.json docs/audit/booklist-art-audit.md
           if git diff --cached --quiet; then
             echo "书单没有变化，无需提交"
             echo "changed=false" >> "$GITHUB_OUTPUT"
