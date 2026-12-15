@@ -1,5 +1,12 @@
 # 变更记录
 
+## [Unreleased]
+
+### 测试基线（lists-sync 失败复盘 2026-12-14/15）
+- booklist-art 测试数量断言改为从数据源派生 + 新增「配图方案与条目双向一致（无遗漏/无孤儿）」检查：
+  上游私库书单增长不再炸硬编码计数，真正的覆盖守卫始终执行。
+  总数 253→254（38 文件），README/PROJECT-STATUS 同步（ui-invariants meta-test 验算通过）。
+
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循语义化版本。
 
 ## [0.35.0] - 2026-12-15

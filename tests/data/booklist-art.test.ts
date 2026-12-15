@@ -17,8 +17,11 @@ describe('书单配图策划', () => {
   const concepts = readJson<{ concepts: Record<string, unknown> }>('media/booklist-art-concepts.json').concepts;
   const plan = readJson<{ items: PlanItem[] }>('media/booklist-art-plan.json').items;
 
-  it('49 个条目逐一拥有概念，且提示词引用真实书名', () => {
-    expect(items).toHaveLength(49);
+  it('每个条目（数量由数据源派生）逐一拥有概念，且提示词引用真实书名', () => {
+    // 数量断言不硬编码（2026-12-14 lists-sync 失败复盘）：上游私库书单增长到
+    // 50 条时 `toHaveLength(49)` 先炸，真正的覆盖守卫反而没跑到。真正的门禁
+    // 是下面的双向覆盖——每个条目必须有概念+配图方案，方案里不允许孤儿条目。
+    expect(items.length).toBeGreaterThan(0);
     for (const item of items) {
       expect(concepts[item.id], `${item.title} 缺少视觉策划`).toBeTruthy();
       const entry = plan.find((row) => row.id === item.id);
@@ -39,5 +42,14 @@ describe('书单配图策划', () => {
     for (const entry of plan) {
       expect(entry.image_path).toBe(`media/booklists/${entry.id}.webp`);
     }
+  });
+
+  it('配图方案与条目双向一致：无遗漏、无孤儿', () => {
+    const itemIds = new Set(items.map((i) => i.id));
+    const planIds = new Set(plan.map((p) => p.id));
+    const missing = [...itemIds].filter((id) => !planIds.has(id));
+    const orphans = [...planIds].filter((id) => !itemIds.has(id));
+    expect(missing, `条目缺少配图方案: ${missing.join(', ') || '无'}`).toHaveLength(0);
+    expect(orphans, `配图方案是孤儿（条目已删）: ${orphans.join(', ') || '无'}`).toHaveLength(0);
   });
 });

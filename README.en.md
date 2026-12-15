@@ -231,7 +231,7 @@ Both sync workflows can be run manually and share the `content-sync` concurrency
 ```bash
 npm run typecheck
 npm run lint
-npm test                 # 229 passed, 1 skipped across 33 files
+npm test                 # 242 passed, 12 skipped across 38 files
 npm run build
 npm run docs:build
 npm run docs:check
