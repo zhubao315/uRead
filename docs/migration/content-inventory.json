@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:46:04.879Z",
+  "generated_at": "2026-12-18T04:49:34.736Z",
   "source": "real public artifacts + local caches, never hardcoded",
   "counts": {
     "notes": 1911,
@@ -9,8 +9,8 @@
     "booklists": 41,
     "lists_total": 51,
     "booklist_items": 902,
-    "resolved_book_links": 631,
-    "unresolved_book_links": 271,
+    "resolved_book_links": 782,
+    "unresolved_book_links": 120,
     "raw_book_entries": 807,
     "duplicate_book_candidates": 58,
     "library_books": 5,
@@ -18,7 +18,7 @@
   },
   "manifests": {
     "notes": "725d8760bb47d6f1",
-    "lists": "8a004e8c7e9453bd"
+    "lists": "6b2535dcbbc4575c"
   },
   "hashes": {
     "notes": [
@@ -9678,7 +9678,7 @@
       {
         "id": "405932e42c54",
         "kind": "booklist",
-        "hash": "6689b90a354f163b",
+        "hash": "d74573a10e1c23bf",
         "path": "书单-豆瓣2026年度读书榜单.md"
       },
       {
