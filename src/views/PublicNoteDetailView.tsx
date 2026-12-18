@@ -8,6 +8,7 @@ import { SECTION_LABEL, splitNoteSections } from '../domain/note-sections';
 import { relatedNotes } from '../domain/note-relations';
 import { estReadingMinutes } from '../domain/reading-time';
 import { NOTE_ID_RE, noteHref } from '../data/noteRoutes';
+import { downloadBlob, exportDate, noteToMarkdown } from '../data/exportArchive';
 import { useSpeechPlayer } from '../hooks/useSpeechPlayer';
 import { useWikiImages } from '../hooks/useWikiImages';
 import { HeadphonesIcon } from '../components/icons';
@@ -256,6 +257,11 @@ const PublicNoteDetailView: React.FC = () => {
           void navigator.clipboard?.writeText(window.location.href).then(() => setCopied(true));
         }} className="rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-xs text-gray-700 hover:bg-gray-50">
           {copied ? '已复制笔记链接' : '复制笔记链接'}
+        </button>
+        <button type="button" onClick={() => {
+          downloadBlob(`${note.title.replace(/[\\/:*?"<>|]/g, '_')}-${exportDate()}.md`, noteToMarkdown(note), 'text/markdown');
+        }} className="rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-xs text-gray-700 hover:bg-gray-50">
+          导出 Markdown
         </button>
         <a href={`${SITE_BASE}books/?q=${encodeURIComponent(note.title)}`} className="text-xs text-emerald-700 hover:underline">
           在书库里找这本书 →
