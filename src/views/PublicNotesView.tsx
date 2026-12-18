@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 
 /** 把命中的词包成 <mark>：输出 React 节点，绝不拼 HTML 字符串。 */
 function highlight(text: string, words: string[]): React.ReactNode {
@@ -13,7 +13,7 @@ function highlight(text: string, words: string[]): React.ReactNode {
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { TagsIcon, ListIcon, BookOpenIcon } from '../components/icons';
 import { SITE_BASE } from '../config';
-import { filterNotes, loadNoteIndexResult, watchPublicNotes, type PublicNotesResult } from '../data/publicNotes';
+import { filterNotes, loadNoteIndexResult, loadSearchText, watchPublicNotes, type PublicNotesResult } from '../data/publicNotes';
 import { noteHref } from '../data/noteRoutes';
 import { useNoteCovers } from '../hooks/useNoteCovers';
 
@@ -32,6 +32,9 @@ const PublicNotesView: React.FC = () => {
   const [shown, setShown] = useState(60);
   const [updated, setUpdated] = useState(false);
   const covers = useNoteCovers();
+  // 全文搜索索引按需加载：用户真正输入关键词才开始下载，首屏不为搜索付流量。
+  const [searchText, setSearchText] = useState<Record<string, string> | null>(null);
+  const searchTextStarted = useRef(false);
 
   const refresh = async () => {
     setLoading(true);
@@ -62,6 +65,17 @@ const PublicNotesView: React.FC = () => {
     };
   }, []);
 
+  // 首次带关键词进入（如分享链接 ?q=）也要触发；加载失败不标记完成，下次输入会重试。
+  useEffect(() => {
+    if (!query.trim() || searchText || searchTextStarted.current) return;
+    searchTextStarted.current = true;
+    let alive = true;
+    void loadSearchText('low')
+      .then((entries) => { if (alive) setSearchText(entries); })
+      .catch(() => { searchTextStarted.current = false; });
+    return () => { alive = false; };
+  }, [query, searchText]);
+
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
     for (const note of result?.notes ?? []) {
@@ -71,9 +85,9 @@ const PublicNotesView: React.FC = () => {
   }, [result]);
 
   const visible = useMemo(() => {
-    const filtered = filterNotes(result?.notes ?? [], query);
+    const filtered = filterNotes(result?.notes ?? [], query, searchText);
     return category ? filtered.filter((note) => note.category === category) : filtered;
-  }, [result, query, category]);
+  }, [result, query, category, searchText]);
 
   if (loading && result === null) {
     return <p className="font-inter text-gray-700">正在读取公开笔记…</p>;
@@ -128,7 +142,7 @@ const PublicNotesView: React.FC = () => {
           type="search"
           value={query}
           onChange={(event) => { setQuery(event.target.value); setShown(60); }}
-          placeholder="搜索标题、标签或正文"
+          placeholder="搜索标题、标签或全文"
           className="w-72 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm"
         />
         <button type="button" onClick={() => void refresh()} className="rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm hover:bg-gray-50">
@@ -205,7 +219,10 @@ const PublicNotesView: React.FC = () => {
           已显示 {Math.min(shown, visible.length)} / {visible.length} 篇，点此加载更多
         </button>
       ) : null}
-      <p className="mt-6 text-xs text-gray-500">共匹配 {visible.length} 篇，当前显示 {Math.min(shown, visible.length)} 篇（每 30 秒自动检查新版本）。</p>
+      <p className="mt-6 text-xs text-gray-500">
+        共匹配 {visible.length} 篇，当前显示 {Math.min(shown, visible.length)} 篇（每 30 秒自动检查新版本）。
+        {query.trim() && !searchText ? ' 全文索引加载中…' : ''}
+      </p>
     </section>
   );
 };
