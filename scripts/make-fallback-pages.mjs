@@ -1,16 +1,18 @@
 #!/usr/bin/env node
 /**
- * GitHub Pages 深链回退：给每个前端路由放一份 index.html。
+ * GitHub Pages 深链回退：给每个前端路由放一份 index.html，并注入逐页 SEO 标签。
  *
  * 为什么必须要它：Pages 不像 Netlify 支持 rewrite。直接打开 /uRead/read 时
  * 它只找得到 404.html（HTTP 404），客户端路由根本没有机会执行。
  * 404.html 继续留给真正不存在的地址；已知路由必须有真实的 200 页面。
  *
- * 笔记详情有 1634 条，每条一个 index.html（约 842 B，合计 ~1.4 MB）——
- * 这是静态站上让「分享一篇笔记的链接」真正可打开的代价，值得付。
+ * 同时做逐页 SEO 注入：笔记/书单/主题的 fallback 页带上自己的 title、
+ * description、canonical 与 OpenGraph 标签——分享某一篇的链接时，
+ * 微信/Twitter/搜索引擎抓到的是这一篇的卡片，而不是全站通用文案。
+ * 客户端 hydration 后 document.title 会被视图接管，静态标签只服务爬虫与分享卡片。
  */
 
-import { copyFile, mkdir, readFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,12 +20,12 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const INDEX = path.join(DIST, 'index.html');
-const NOTES = path.join(ROOT, 'public', 'notes', 'notes.json');
+const SITE = 'https://zhubao315.github.io/uRead';
 
 const STATIC_ROUTES = ['library', 'notes', 'booklists', 'cards', 'search', 'find', 'read', 'reader', 'workspace', 'workspace/booklists', 'themes', 'lists'];
 
-await readFile(INDEX);
-const notes = JSON.parse(await readFile(NOTES, 'utf8'));
+const shell = await readFile(INDEX, 'utf8');
+const notes = JSON.parse(await readFile(path.join(ROOT, 'public', 'notes', 'index.json'), 'utf8'));
 const readIdMapRenamed = () => {
   try {
     const map = JSON.parse(readFileSync(path.join(ROOT, 'public', 'notes', 'id-map.json'), 'utf8'));
@@ -32,6 +34,26 @@ const readIdMapRenamed = () => {
     return [];
   }
 };
+const renamed = readIdMapRenamed();
+// 笔记封面（slug → 站点路径），给分享卡片当 og:image；缺失时保持全站默认图。
+const noteCovers = (() => {
+  try {
+    const data = JSON.parse(readFileSync(path.join(ROOT, 'media', 'note-covers.json'), 'utf8'));
+    return data.covers ?? {};
+  } catch {
+    return {};
+  }
+})();
+// 书单/主题配图（id → 站点路径），同样用于分享卡片。
+const collectionArt = (() => {
+  try {
+    const data = JSON.parse(readFileSync(path.join(ROOT, 'media', 'booklist-art-plan.json'), 'utf8'));
+    const items = Array.isArray(data) ? data : (data.items ?? []);
+    return Object.fromEntries(items.filter((i) => i.status === 'success' && i.image_path).map((i) => [i.id, i.image_path]));
+  } catch {
+    return {};
+  }
+})();
 const readJson = async (name) => {
   try {
     return JSON.parse(await readFile(path.join(ROOT, 'public', 'lists', name), 'utf8'));
@@ -40,22 +62,109 @@ const readJson = async (name) => {
   }
 };
 const [themes, booklists] = await Promise.all([readJson('themes.json'), readJson('booklists.json')]);
+
+const esc = (value) => String(value ?? '')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+/** 摘要要去掉 markdown 痕迹并截断：OG description 超过 ~160 字会被裁得七零八落。 */
+const plainExcerpt = (text, limit = 150) => String(text ?? '')
+  .replace(/```[\s\S]*?```/g, '')
+  .replace(/!?\[\[[^\]\n]*\|([^\]\n]*)\]\]/g, '$1')
+  .replace(/!?\[\[([^\]\n]*)\]\]/g, '$1')
+  .replace(/[#>*`\-|]/g, '')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .slice(0, limit);
+
+// 路由反查表：一次建好，避免每条 fallback 都线性扫全量笔记。
+const noteByRoute = new Map();
+for (const note of notes) {
+  noteByRoute.set(`read/${note.note_id || note.slug}`, note);
+  if (note.note_id && note.slug !== note.note_id) noteByRoute.set(`read/${note.slug}`, note);
+}
+for (const entry of renamed) noteByRoute.set(`read/${entry.from}`, notes.find((n) => n.slug === entry.to) ?? null);
+const renamedById = new Map(renamed.map((entry) => [`read/${entry.from}`, entry.id]));
+const collectionByRoute = new Map([
+  ...themes.map((t) => [`themes/${t.id}`, { ...t, kind: '主题', section: 'themes' }]),
+  ...themes.map((t) => [`booklists/${t.id}`, { ...t, kind: '主题', section: 'themes' }]),
+  ...booklists.map((l) => [`lists/${l.id}`, { ...l, kind: '书单', section: 'lists' }]),
+  ...booklists.map((l) => [`booklists/${l.id}`, { ...l, kind: '书单', section: 'lists' }]),
+]);
+
+/**
+ * 路由 → 该页的 SEO 文案。返回 null 表示用全站默认标签。
+ * 旧地址（中文 slug / 改名前地址）的 canonical 一律指向永久地址：
+ * 爬虫只该索引一个规范 URL。
+ */
+const seoFor = (route) => {
+  const note = noteByRoute.get(route);
+  if (note) {
+    const canonical = `${SITE}/read/${note.note_id || encodeURIComponent(note.slug)}/`;
+    const description = plainExcerpt(note.excerpt) || `《${note.title}》读书笔记：${note.author || '作者未标注'}。`;
+    const cover = noteCovers[note.slug];
+    return {
+      title: `${note.title} · uRead 读书笔记`,
+      description,
+      canonical,
+      type: 'article',
+      image: cover ? `${SITE}/${cover}` : '',
+    };
+  }
+  // 改名历史里指向已消失笔记的旧地址：只能给 canonical，不编造标题摘要。
+  const legacyId = renamedById.get(route);
+  if (legacyId) {
+    return { canonical: `${SITE}/read/${legacyId}/`, type: 'article' };
+  }
+  const collection = collectionByRoute.get(route);
+  if (collection) {
+    const canonical = `${SITE}/${collection.section}/${collection.id}/`;
+    const art = collectionArt[collection.id];
+    return {
+      title: `${collection.title} · uRead ${collection.kind}`,
+      description: plainExcerpt(collection.description) || `${collection.title}：${collection.book_count ?? 0} 本。`,
+      canonical,
+      type: 'website',
+      image: art ? `${SITE}/${art}` : '',
+    };
+  }
+  return null;
+};
+
+/** 把逐页标签替换进 SPA 外壳；某个标签模板不存在时跳过该标签，不产出坏 HTML。 */
+const injectSeo = (html, seo) => {
+  if (!seo) return html;
+  let out = html;
+  const replaceTag = (pattern, replacement) => {
+    if (replacement && pattern.test(out)) out = out.replace(pattern, replacement);
+  };
+  replaceTag(/<title>[^<]*<\/title>/, seo.title ? `<title>${esc(seo.title)}</title>` : '');
+  replaceTag(/<meta name="description" content="[^]*?"\s*\/?>/, seo.description ? `<meta name="description" content="${esc(seo.description)}" />` : '');
+  replaceTag(/<link rel="canonical" href="[^]*?"\s*\/?>/, `<link rel="canonical" href="${esc(seo.canonical)}" />`);
+  replaceTag(/<meta property="og:title" content="[^]*?"\s*\/?>/, seo.title ? `<meta property="og:title" content="${esc(seo.title)}" />` : '');
+  replaceTag(/<meta property="og:description" content="[^]*?"\s*\/?>/, seo.description ? `<meta property="og:description" content="${esc(seo.description)}" />` : '');
+  // 有封面就换成封面；没有就不动全站默认图。
+  if (seo.image) {
+    replaceTag(/<meta property="og:image" content="[^]*?"\s*\/?>/, `<meta property="og:image" content="${esc(seo.image)}" />`);
+  }
+  // og:url / og:type 原模板没有，插到 og:title 之后。
+  out = out.replace(/(<meta property="og:title"[^>]*>)/, `$1\n    <meta property="og:type" content="${esc(seo.type)}" />\n    <meta property="og:url" content="${esc(seo.canonical)}" />`);
+  return out;
+};
+
 const targets = [
-  ...STATIC_ROUTES,
-  ...notes.map((note) => `read/${note.note_id || note.slug}`),
+  ...STATIC_ROUTES.map((route) => ({ route, seo: null })),
+  ...notes.map((note) => ({ route: `read/${note.note_id || note.slug}`, seo: seoFor(`read/${note.note_id}`) })),
   // 旧中文 slug 地址已有外部分享，fallback 页继续保留（目录名用解码后的原始字符，
   // 服务器会先 percent-decode 请求路径再找文件），客户端加载后 Replace 到永久 ID。
-  ...notes.filter((note) => note.note_id && note.slug !== note.note_id).map((note) => `read/${note.slug}`),
+  ...notes.filter((note) => note.note_id && note.slug !== note.note_id).map((note) => ({ route: `read/${note.slug}`, seo: seoFor(`read/${note.slug}`) })),
   // 改名历史里的旧地址同样保留 fallback，客户端按 id-map.renamed 解析。
-  ...readIdMapRenamed().map((entry) => `read/${entry.from}`),
-  ...themes.map((item) => `themes/${item.id}`),
-  ...themes.map((item) => `booklists/${item.id}`),
-  ...booklists.map((item) => `lists/${item.id}`),
-  ...booklists.map((item) => `booklists/${item.id}`),
+  ...renamed.map((entry) => ({ route: `read/${entry.from}`, seo: seoFor(`read/${entry.from}`) })),
+  ...collectionByRoute.keys().map((route) => ({ route, seo: seoFor(route) })),
 ];
-for (const route of targets) {
+for (const { route, seo } of targets) {
   const dir = path.join(DIST, route);
   await mkdir(dir, { recursive: true });
-  await copyFile(INDEX, path.join(dir, 'index.html'));
+  await writeFile(path.join(dir, 'index.html'), injectSeo(shell, seo), 'utf8');
 }
-console.log(`深链回退已生成：${targets.length} 条路由（${STATIC_ROUTES.length} 个页面 + ${notes.length} 篇笔记 + ${themes.length + booklists.length} 份栏目）`);
+console.log(`深链回退已生成：${targets.length} 条路由（${STATIC_ROUTES.length} 个页面 + ${notes.length} 篇笔记 + ${collectionByRoute.size / 2} 份栏目）`);
