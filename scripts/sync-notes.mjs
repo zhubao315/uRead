@@ -29,6 +29,7 @@ import {
   narrationText,
   publicNote,
   splitForTts,
+  wikilinkTargets,
 } from './notes-format.mjs';
 import { buildIdMap } from './note-ids.mjs';
 import { excerptFromBody } from './plain-text.mjs';
@@ -336,6 +337,29 @@ async function main() {
   await atomicWrite(
     path.join(OUT_NOTES, 'search-text.json'),
     JSON.stringify({ version, entries: searchText }, null, 0),
+  );
+
+  // 反向链接索引：目标 slug → 引用它的 slug 列表。匹配口径与书单挂接一致
+  // （slug / slug 末段 / 标题 / 别名），解析不到的目标直接丢弃——vault 断链 0 是硬约束。
+  const byName = new Map();
+  for (const note of notes) {
+    byName.set(note.slug, note);
+    byName.set(note.slug.split('__').pop() ?? '', note);
+    byName.set(note.title, note);
+    for (const alias of note.aliases) byName.set(alias, note);
+  }
+  const backlinks = {};
+  for (const note of notes) {
+    for (const target of wikilinkTargets(note.body)) {
+      const hit = byName.get(target);
+      if (!hit || hit.slug === note.slug) continue;
+      (backlinks[hit.slug] ??= []).push(note.slug);
+    }
+  }
+  for (const list of Object.values(backlinks)) list.sort();
+  await atomicWrite(
+    path.join(OUT_NOTES, 'backlinks.json'),
+    JSON.stringify({ version, links: backlinks }, null, 0),
   );
 
   // 单篇详情按需加载：详情路由不必每次下载整份 notes.json（22MB）。
