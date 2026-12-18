@@ -17,6 +17,11 @@
       "stem": "《16型人格的自我修炼》-彭萦.jpg",
       "douban": "https://book.douban.com/subject/20445340/"
     },
+    "74ef00c487e9": {
+      "src": "media/books/74ef00c487e9.jpg",
+      "stem": "《1929》-安德鲁·罗斯·索尔金.jpg",
+      "douban": "https://book.douban.com/subject/38487376/"
+    },
     "3901f86c7106": {
       "src": "media/books/3901f86c7106.jpg",
       "stem": "《1984》-乔治·奥威尔.jpg",
@@ -52,15 +57,15 @@
       "stem": "《5%的改变》-李松蔚.jpg",
       "douban": "https://book.douban.com/subject/35929651/"
     },
-    "0aebfbba40ec": {
-      "src": "media/books/0aebfbba40ec.jpg",
-      "stem": "《5000天后的世界》-凯文·凯利.jpg",
-      "douban": "https://book.douban.com/subject/36331624/"
-    },
     "da956a0d09b5": {
       "src": "media/books/da956a0d09b5.jpg",
       "stem": "《65种微习惯：轻松掌控你的行为、思维和情绪》-古川武士.jpg",
       "douban": "https://book.douban.com/subject/35768143/"
+    },
+    "48356f900541": {
+      "src": "media/books/48356f900541.jpg",
+      "stem": "《798》-黄锐.jpg",
+      "douban": ""
     },
     "cc5a15f058d6": {
       "src": "media/books/cc5a15f058d6.jpg",
@@ -72,8 +77,8 @@
       "stem": "《阿甘正传》-温斯顿·格鲁姆.jpg",
       "douban": "https://book.douban.com/subject/1211267/"
     },
-    "fb0cdafad1f0": {
-      "src": "media/books/fb0cdafad1f0.jpg",
+    "796ecf880ad3": {
+      "src": "media/books/796ecf880ad3.jpg",
       "stem": "《阿里云云原生架构实践》-阿里集团 阿里云智能事业群 云原生应用平台.jpg",
       "douban": "https://book.douban.com/subject/35469552/"
     },
@@ -102,6 +107,11 @@
       "stem": "《爱的五种语言》-盖瑞·查普曼.jpg",
       "douban": "https://book.douban.com/subject/30282281/"
     },
+    "bf7b85d97fe3": {
+      "src": "media/books/bf7b85d97fe3.jpg",
+      "stem": "《爱的辛劳》-斯蒂芬·格罗斯.jpg",
+      "douban": "https://book.douban.com/subject/38420818/"
+    },
     "f620f4a32cb4": {
       "src": "media/books/f620f4a32cb4.jpg",
       "stem": "《爱的艺术》-艾里希·弗洛姆.jpg",
@@ -127,8 +137,13 @@
       "stem": "《爱与寂寞》-克里希那穆提.jpg",
       "douban": "https://book.douban.com/subject/1258513/"
     },
-    "d01249058cde": {
-      "src": "media/books/d01249058cde.jpg",
+    "a75f3cbd5543": {
+      "src": "media/books/a75f3cbd5543.jpg",
+      "stem": "《安定此心》-姜涛.jpg",
+      "douban": "https://book.douban.com/subject/37502923/"
+    },
+    "ec1e85815c20": {
+      "src": "media/books/ec1e85815c20.jpg",
       "stem": "《安静：内向性格的竞争力》-苏珊·凯恩.jpg",
       "douban": "https://book.douban.com/subject/11601993/"
     },
@@ -162,13 +177,18 @@
       "stem": "《奥德赛》-荷马.jpg",
       "douban": "https://book.douban.com/subject/25837854/"
     },
-    "cb8448941bfc": {
-      "src": "media/books/cb8448941bfc.jpg",
+    "bf45a5ea46dd": {
+      "src": "media/books/bf45a5ea46dd.jpg",
       "stem": "《奥森日记》-黑龙.jpg",
       "douban": "https://book.douban.com/subject/35028079/"
     },
     "f11eb89e672e": {
       "src": "media/books/f11eb89e672e.jpg",
+      "stem": "《八部金刚功 八部长寿功（独家首发）》-米晶子.jpg",
+      "douban": "https://book.douban.com/subject/35623106/"
+    },
+    "9126dfc31956": {
+      "src": "media/books/9126dfc31956.jpg",
       "stem": "《八部金刚功 八部长寿功（独家首发）》-米晶子.jpg",
       "douban": "https://book.douban.com/subject/35623106/"
     },
@@ -237,8 +257,8 @@
       "stem": "《百年家族的秘密》-林乾.jpg",
       "douban": "https://book.douban.com/subject/34432146/"
     },
-    "1b8ec1e432b8": {
-      "src": "media/books/1b8ec1e432b8.jpg",
+    "44e07f0e05ec": {
+      "src": "media/books/44e07f0e05ec.jpg",
       "stem": "《百年文学中的北京》-张莉.jpg",
       "douban": "https://book.douban.com/subject/37082959/"
     },
@@ -246,11 +266,6 @@
       "src": "media/books/c666ea468a9f.jpg",
       "stem": "《百年战争简史》-德斯蒙德·苏厄德.jpg",
       "douban": "https://book.douban.com/subject/27093323/"
-    },
-    "61fed6128b72": {
-      "src": "media/books/61fed6128b72.jpg",
-      "stem": "《百岁人生》-琳达·格拉顿.jpg",
-      "douban": "https://book.douban.com/subject/30245089/"
     },
     "62a3431ec844": {
       "src": "media/books/62a3431ec844.jpg",
@@ -261,6 +276,16 @@
       "src": "media/books/2412649f44fb.jpg",
       "stem": "《半小时漫画中国哲学史（套装全2册）》-陈磊·半小时漫画团队.jpg",
       "douban": "https://book.douban.com/subject/35184261/"
+    },
+    "a901be809659": {
+      "src": "media/books/a901be809659.jpg",
+      "stem": "《傍晚的邂逅》-朴婉绪.jpg",
+      "douban": "https://book.douban.com/subject/37832891/"
+    },
+    "c096cf1914a0": {
+      "src": "media/books/c096cf1914a0.jpg",
+      "stem": "《薄暮时分》-吴心越.jpg",
+      "douban": "https://book.douban.com/subject/38176715/"
     },
     "2db78e7b6967": {
       "src": "media/books/2db78e7b6967.jpg",
@@ -287,6 +312,11 @@
       "stem": "《北大国学课》-未知.jpg",
       "douban": "https://book.douban.com/subject/26310576/"
     },
+    "22a9602376b2": {
+      "src": "media/books/22a9602376b2.jpg",
+      "stem": "《北风吹响羊骨头》-任丽平.jpg",
+      "douban": "https://book.douban.com/subject/38676228/"
+    },
     "71f6f1ffa534": {
       "src": "media/books/71f6f1ffa534.jpg",
       "stem": "《北京，1912》-穆儒丐.jpg",
@@ -307,15 +337,15 @@
       "stem": "《北京当历史成为地理》-刘东黎.jpg",
       "douban": "https://book.douban.com/subject/35380324/"
     },
-    "968b1444f112": {
-      "src": "media/books/968b1444f112.jpg",
+    "780eb7c5f7a3": {
+      "src": "media/books/780eb7c5f7a3.jpg",
       "stem": "《北京非物质文化遗产》-北京市文联.jpg",
       "douban": "https://book.douban.com/subject/30430972/"
     },
     "a4f7442ebfef": {
       "src": "media/books/a4f7442ebfef.jpg",
       "stem": "《北京古建筑物语》-张克群.jpg",
-      "douban": "https://book.douban.com/subject/33394212/"
+      "douban": ""
     },
     "e9dcfa5c2a32": {
       "src": "media/books/e9dcfa5c2a32.jpg",
@@ -342,8 +372,8 @@
       "stem": "《北京味道》-北京电视台.jpg",
       "douban": "https://book.douban.com/subject/27591795/"
     },
-    "9fcf56044a12": {
-      "src": "media/books/9fcf56044a12.jpg",
+    "2abbac94fd04": {
+      "src": "media/books/2abbac94fd04.jpg",
       "stem": "《北京烟树》-侯磊.jpg",
       "douban": "https://book.douban.com/subject/35742196/"
     },
@@ -382,13 +412,13 @@
       "stem": "《本草纲目》-李时珍.jpg",
       "douban": "https://book.douban.com/subject/1420284/"
     },
-    "1311344938b9": {
-      "src": "media/books/1311344938b9.jpg",
-      "stem": "《币安人生》-无名氏.jpg",
-      "douban": "https://book.douban.com/subject/38414641/"
+    "e257abd63582": {
+      "src": "media/books/e257abd63582.jpg",
+      "stem": "《本质之书》-穆罕默德·姆布加尔·萨尔.jpg",
+      "douban": "https://book.douban.com/subject/38488531/"
     },
-    "0dc4d8bfa31e": {
-      "src": "media/books/0dc4d8bfa31e.jpg",
+    "9e8afc89294f": {
+      "src": "media/books/9e8afc89294f.jpg",
       "stem": "《必然》-凯文·凯利.jpg",
       "douban": "https://book.douban.com/subject/26658379/"
     },
@@ -407,6 +437,16 @@
       "stem": "《变通 受用一生的学问》-宿文渊.jpg",
       "douban": "https://book.douban.com/subject/33462518/"
     },
+    "70bb5f9e5b3b": {
+      "src": "media/books/70bb5f9e5b3b.jpg",
+      "stem": "《镖⼈：卷十三》-许先哲.jpg",
+      "douban": "https://book.douban.com/subject/37668521/"
+    },
+    "9b3fb3108cf8": {
+      "src": "media/books/9b3fb3108cf8.jpg",
+      "stem": "《表姐妹》-奥罗拉·本图里尼.jpg",
+      "douban": "https://book.douban.com/subject/37822565/"
+    },
     "88fca42207c9": {
       "src": "media/books/88fca42207c9.jpg",
       "stem": "《别逗了，费曼先生》-理查德·费曼.jpg",
@@ -422,13 +462,18 @@
       "stem": "《别生气啦：绝大多数的病都是气出来的》-罗大伦.jpg",
       "douban": "https://book.douban.com/subject/30229762/"
     },
-    "a44cb1a30dfc": {
-      "src": "media/books/a44cb1a30dfc.jpg",
+    "5a59d71ebb55": {
+      "src": "media/books/5a59d71ebb55.jpg",
       "stem": "《冰与火之歌卷一：权力的游戏（合集）》-乔治·R.R.马丁.jpg",
       "douban": "https://book.douban.com/subject/6964047/"
     },
-    "7eedd645e938": {
-      "src": "media/books/7eedd645e938.jpg",
+    "6533e90d0183": {
+      "src": "media/books/6533e90d0183.jpg",
+      "stem": "《剥皮树》-韩东.jpg",
+      "douban": "https://book.douban.com/subject/38405911/"
+    },
+    "06de397fd195": {
+      "src": "media/books/06de397fd195.jpg",
       "stem": "《不分心：初学者的正念书》-乔·卡巴金.jpg",
       "douban": "https://book.douban.com/subject/25792009/"
     },
@@ -442,6 +487,11 @@
       "stem": "《不过，一场生活》-阿Sam.jpg",
       "douban": "https://book.douban.com/subject/26335158/"
     },
+    "b782a623aa99": {
+      "src": "media/books/b782a623aa99.jpg",
+      "stem": "《不过是妇女病，不只是妇女病》-舒悦.jpg",
+      "douban": "https://book.douban.com/subject/38394251/"
+    },
     "3f93b5de246e": {
       "src": "media/books/3f93b5de246e.jpg",
       "stem": "《不奕乐乎》-刘奕君.jpg",
@@ -452,8 +502,8 @@
       "stem": "《不再讨好：做安稳强大的自己》-黄玉玲.jpg",
       "douban": "https://book.douban.com/subject/36271524/"
     },
-    "5fc3936205af": {
-      "src": "media/books/5fc3936205af.jpg",
+    "0dbf7764b278": {
+      "src": "media/books/0dbf7764b278.jpg",
       "stem": "《步行者日记》-唐纳徳·L 布朗.jpg",
       "douban": "https://book.douban.com/subject/25953842/"
     },
@@ -461,11 +511,6 @@
       "src": "media/books/097afd59c841.jpg",
       "stem": "《猜测和偏见：何帆阅读笔记》-何帆.jpg",
       "douban": "https://book.douban.com/subject/30316322/"
-    },
-    "5883c04e24a3": {
-      "src": "media/books/5883c04e24a3.jpg",
-      "stem": "《财富自由之路》-博多·舍费尔.jpg",
-      "douban": "https://book.douban.com/subject/27094706/"
     },
     "4fb382a29fff": {
       "src": "media/books/4fb382a29fff.jpg",
@@ -532,10 +577,15 @@
       "stem": "《禅与摩托车维修艺术》-罗伯特·皮尔西格.jpg",
       "douban": "https://book.douban.com/subject/6811366/"
     },
-    "d99a198a0d8b": {
-      "src": "media/books/d99a198a0d8b.jpg",
+    "92c52e523450": {
+      "src": "media/books/92c52e523450.jpg",
       "stem": "《禅者的初心》-铃木俊隆.jpg",
       "douban": "https://book.douban.com/subject/4898627/"
+    },
+    "9a18b714f33c": {
+      "src": "media/books/9a18b714f33c.jpg",
+      "stem": "《缠斗》-翟东升等.jpg",
+      "douban": "https://book.douban.com/subject/38409776/"
     },
     "c9f953d73d17": {
       "src": "media/books/c9f953d73d17.jpg",
@@ -551,6 +601,11 @@
       "src": "media/books/9a17f40e7819.jpg",
       "stem": "《肠子的小心思》-朱莉娅·恩德斯.jpg",
       "douban": "https://book.douban.com/subject/26706730/"
+    },
+    "3389c955b839": {
+      "src": "media/books/3389c955b839.jpg",
+      "stem": "《抄写员巴托比》-赫尔曼·梅尔维尔.jpg",
+      "douban": "https://book.douban.com/subject/38392174/"
     },
     "3b2572a60142": {
       "src": "media/books/3b2572a60142.jpg",
@@ -682,6 +737,16 @@
       "stem": "《穿透式学习》-方军.jpg",
       "douban": "https://book.douban.com/subject/35036361/"
     },
+    "7ca2f5fa3c19": {
+      "src": "media/books/7ca2f5fa3c19.jpg",
+      "stem": "《穿透叙事》-邹佩轩.jpg",
+      "douban": "https://book.douban.com/subject/38490401/"
+    },
+    "8a62abb80998": {
+      "src": "media/books/8a62abb80998.jpg",
+      "stem": "《穿行》-陈思安.jpg",
+      "douban": "https://book.douban.com/subject/37660086/"
+    },
     "9a8f844f5e48": {
       "src": "media/books/9a8f844f5e48.jpg",
       "stem": "《传统十论》-秦晖.jpg",
@@ -710,20 +775,20 @@
     "33ce3183b8a4": {
       "src": "media/books/33ce3183b8a4.jpg",
       "stem": "《创新者的窘境》-克莱顿·克里斯坦森.jpg",
-      "douban": "https://book.douban.com/subject/35148452/"
+      "douban": ""
     },
     "87b9ee8a2ded": {
       "src": "media/books/87b9ee8a2ded.jpg",
       "stem": "《创新者的窘境》-克莱顿·克里斯坦森.jpg",
-      "douban": "https://book.douban.com/subject/35148452/"
+      "douban": ""
     },
     "13425328780d": {
       "src": "media/books/13425328780d.jpg",
       "stem": "《创业维艰：如何完成比难更难的事》-本·霍洛维茨.jpg",
       "douban": "https://book.douban.com/subject/26306686/"
     },
-    "79b3bee7d169": {
-      "src": "media/books/79b3bee7d169.jpg",
+    "aae2b88f2fb4": {
+      "src": "media/books/aae2b88f2fb4.jpg",
       "stem": "《创业维艰》-本·霍洛维茨.jpg",
       "douban": "https://book.douban.com/subject/26306686/"
     },
@@ -742,6 +807,11 @@
       "stem": "《创造心理学》-阎力.jpg",
       "douban": "https://book.douban.com/subject/1037966/"
     },
+    "bb0d37fb070b": {
+      "src": "media/books/bb0d37fb070b.jpg",
+      "stem": "《春逝》-朱虹璇.jpg",
+      "douban": "https://book.douban.com/subject/37651076/"
+    },
     "61319319786f": {
       "src": "media/books/61319319786f.jpg",
       "stem": "《纯粹理性批判》-康德.jpg",
@@ -752,13 +822,13 @@
       "stem": "《词综》-朱彝尊.jpg",
       "douban": "https://book.douban.com/subject/25880054/"
     },
+    "5cd36a019f5f": {
+      "src": "media/books/5cd36a019f5f.jpg",
+      "stem": "《辞职上山》-李闯.jpg",
+      "douban": "https://book.douban.com/subject/38431712/"
+    },
     "e10ee7406797": {
       "src": "media/books/e10ee7406797.jpg",
-      "stem": "《聪明的投资者》-本杰明·格雷厄姆.jpg",
-      "douban": "https://book.douban.com/subject/26752026/"
-    },
-    "47fd8780292b": {
-      "src": "media/books/47fd8780292b.jpg",
       "stem": "《聪明的投资者》-本杰明·格雷厄姆.jpg",
       "douban": "https://book.douban.com/subject/26752026/"
     },
@@ -777,10 +847,10 @@
       "stem": "《从0到1》-彼得·蒂尔.jpg",
       "douban": "https://book.douban.com/subject/26297606/"
     },
-    "e65716a5f5b9": {
-      "src": "media/books/e65716a5f5b9.jpg",
-      "stem": "《从0到1》-彼得·蒂尔.jpg",
-      "douban": "https://book.douban.com/subject/26297606/"
+    "fd43f168b886": {
+      "src": "media/books/fd43f168b886.jpg",
+      "stem": "《从零开始的女性主义》-上野千鹤子 田房永子.jpg",
+      "douban": ""
     },
     "8f13a237fb71": {
       "src": "media/books/8f13a237fb71.jpg",
@@ -802,6 +872,11 @@
       "stem": "《从优秀到卓越》-吉姆·柯林斯.jpg",
       "douban": "https://book.douban.com/subject/1059769/"
     },
+    "0b89bc82b18d": {
+      "src": "media/books/0b89bc82b18d.jpg",
+      "stem": "《翠鸟谋杀案》-安东尼·霍洛维茨.jpg",
+      "douban": "https://book.douban.com/subject/38229491/"
+    },
     "cd9706e14556": {
       "src": "media/books/cd9706e14556.jpg",
       "stem": "《存在与时间》-海德格尔.jpg",
@@ -811,11 +886,6 @@
       "src": "media/books/e908c1591db2.jpg",
       "stem": "《达·芬奇笔记》-莱奥纳多·达·芬奇.jpg",
       "douban": "https://book.douban.com/subject/36577784/"
-    },
-    "94ec505f0057": {
-      "src": "media/books/94ec505f0057.jpg",
-      "stem": "《达摩流浪者》-杰克·凯鲁亚克.jpg",
-      "douban": "https://book.douban.com/subject/3151990/"
     },
     "aab29b3bf6fa": {
       "src": "media/books/aab29b3bf6fa.jpg",
@@ -832,15 +902,15 @@
       "stem": "《打开一颗心》-斯蒂芬·韦斯塔比.jpg",
       "douban": "https://book.douban.com/subject/30277179/"
     },
-    "d56d48e36f91": {
-      "src": "media/books/d56d48e36f91.jpg",
-      "stem": "《打造第二大脑》-蒂亚戈·福特.jpg",
-      "douban": "https://book.douban.com/subject/36636224/"
-    },
     "8c0e15da2eb0": {
       "src": "media/books/8c0e15da2eb0.jpg",
       "stem": "《大宝积经》-菩提流志.jpg",
       "douban": "https://book.douban.com/subject/36808785/"
+    },
+    "bf16d787b6af": {
+      "src": "media/books/bf16d787b6af.jpg",
+      "stem": "《大厂小民》-张小满.jpg",
+      "douban": "https://book.douban.com/subject/38208793/"
     },
     "9b119a7a3e26": {
       "src": "media/books/9b119a7a3e26.jpg",
@@ -862,8 +932,8 @@
       "stem": "《大地母亲时代的来临》-央金拉姆.jpg",
       "douban": "https://book.douban.com/subject/25798953/"
     },
-    "8f9e0aea435a": {
-      "src": "media/books/8f9e0aea435a.jpg",
+    "269086fd4595": {
+      "src": "media/books/269086fd4595.jpg",
       "stem": "《大国大城》-陆铭.jpg",
       "douban": "https://book.douban.com/subject/26824237/"
     },
@@ -887,15 +957,15 @@
       "stem": "《大模型应用开发》-待定.jpg",
       "douban": "https://book.douban.com/subject/37363743/"
     },
-    "6b428caa6b22": {
-      "src": "media/books/6b428caa6b22.jpg",
-      "stem": "《大脑健身房》-安德斯·汉森.jpg",
-      "douban": "https://book.douban.com/subject/34430051/"
-    },
     "f8eb486158c1": {
       "src": "media/books/f8eb486158c1.jpg",
       "stem": "《大脑健身房》-安德斯·汉森.jpg",
       "douban": "https://book.douban.com/subject/34430051/"
+    },
+    "a6c65fb228e3": {
+      "src": "media/books/a6c65fb228e3.jpg",
+      "stem": "《大师和玛格丽特》-米哈伊尔·布尔加科夫.jpg",
+      "douban": "https://book.douban.com/subject/38190780/"
     },
     "0dba594d329c": {
       "src": "media/books/0dba594d329c.jpg",
@@ -927,20 +997,15 @@
       "stem": "《代码精进之路：从码农到工匠》-张建飞.jpg",
       "douban": "https://book.douban.com/subject/34922776/"
     },
-    "f92b7b8e6baa": {
-      "src": "media/books/f92b7b8e6baa.jpg",
-      "stem": "《戴老师魔性诗词课》-戴建业.jpg",
-      "douban": "https://book.douban.com/subject/34996974/"
-    },
     "1b3dd44e5bc5": {
       "src": "media/books/1b3dd44e5bc5.jpg",
       "stem": "《丹道法诀十二讲》-胡孚琛.jpg",
       "douban": "https://book.douban.com/subject/4082737/"
     },
-    "b2e5298f912d": {
-      "src": "media/books/b2e5298f912d.jpg",
-      "stem": "《丹尼尔斯经典跑步训练法》-杰克·丹尼尔斯.jpg",
-      "douban": "https://book.douban.com/subject/25967933/"
+    "73f036a13d7a": {
+      "src": "media/books/73f036a13d7a.jpg",
+      "stem": "《丹道法诀十二讲》-胡孚琛.jpg",
+      "douban": "https://book.douban.com/subject/4082737/"
     },
     "548ad14e032f": {
       "src": "media/books/548ad14e032f.jpg",
@@ -951,6 +1016,11 @@
       "src": "media/books/b2308d5635c3.jpg",
       "stem": "《丹尼尔斯经典跑步训练法》-杰克·丹尼尔斯.jpg",
       "douban": "https://book.douban.com/subject/25967933/"
+    },
+    "6e848b6cdfec": {
+      "src": "media/books/6e848b6cdfec.jpg",
+      "stem": "《当呼吸化为空气》-保罗·卡拉尼什.jpg",
+      "douban": "https://book.douban.com/subject/26896859/"
     },
     "795c96971753": {
       "src": "media/books/795c96971753.jpg",
@@ -977,10 +1047,20 @@
       "stem": "《当我谈跑步时，我谈些什么》-村上春树.jpg",
       "douban": "https://book.douban.com/subject/3369600/"
     },
+    "b957fb40a43a": {
+      "src": "media/books/b957fb40a43a.jpg",
+      "stem": "《当我谈跑步时，我谈些什么》-村上春树.jpg",
+      "douban": "https://book.douban.com/subject/3369600/"
+    },
     "f826ad1409ed": {
       "src": "media/books/f826ad1409ed.jpg",
       "stem": "《当下的力量》-埃克哈特·托利.jpg",
       "douban": "https://book.douban.com/subject/26815948/"
+    },
+    "e4b48099475f": {
+      "src": "media/books/e4b48099475f.jpg",
+      "stem": "《到访平行世界》-丹尼丝·莱维托夫.jpg",
+      "douban": "https://book.douban.com/subject/37925537/"
     },
     "f592a7b46051": {
       "src": "media/books/f592a7b46051.jpg",
@@ -1007,8 +1087,18 @@
       "stem": "《道家养生学概要》-萧天石.jpg",
       "douban": "https://book.douban.com/subject/2122198/"
     },
+    "e606f5991f0a": {
+      "src": "media/books/e606f5991f0a.jpg",
+      "stem": "《道家养生学概要》-萧天石.jpg",
+      "douban": "https://book.douban.com/subject/2122198/"
+    },
     "85aca78a2dec": {
       "src": "media/books/85aca78a2dec.jpg",
+      "stem": "《道教与养生》-陈撄宁.jpg",
+      "douban": "https://book.douban.com/subject/1542594/"
+    },
+    "8bed9c4219eb": {
+      "src": "media/books/8bed9c4219eb.jpg",
       "stem": "《道教与养生》-陈撄宁.jpg",
       "douban": "https://book.douban.com/subject/1542594/"
     },
@@ -1027,20 +1117,45 @@
       "stem": "《稻盛和夫》-稻盛和夫.jpg",
       "douban": "https://book.douban.com/subject/35043951/"
     },
-    "d7eaec3fbef5": {
-      "src": "media/books/d7eaec3fbef5.jpg",
-      "stem": "《稻盛和夫的人生哲学》-稻盛和夫.jpg",
-      "douban": "https://book.douban.com/subject/34650267/"
-    },
     "533292880248": {
       "src": "media/books/533292880248.jpg",
       "stem": "《地宫绝响：曾侯乙墓与编钟（文化之美）》-乾坤鱼 蓝昕.jpg",
       "douban": "https://book.douban.com/subject/33436826/"
     },
+    "4559171978d1": {
+      "src": "media/books/4559171978d1.jpg",
+      "stem": "《地雷格力高》-青崎有吾.jpg",
+      "douban": "https://book.douban.com/subject/37938902/"
+    },
+    "866ed997286e": {
+      "src": "media/books/866ed997286e.jpg",
+      "stem": "《地铁站桩》-安默生.jpg",
+      "douban": "https://book.douban.com/subject/38996856/"
+    },
+    "30d2dda04edd": {
+      "src": "media/books/30d2dda04edd.jpg",
+      "stem": "《地铁站桩》-安默生.jpg",
+      "douban": "https://book.douban.com/subject/38996856/"
+    },
+    "626ae47e60dd": {
+      "src": "media/books/626ae47e60dd.jpg",
+      "stem": "《地下室手记》-陀思妥耶夫斯基.jpg",
+      "douban": ""
+    },
+    "f479ec695c16": {
+      "src": "media/books/f479ec695c16.jpg",
+      "stem": "《灯塔》-克里斯多夫·夏布特.jpg",
+      "douban": "https://book.douban.com/subject/26695174/"
+    },
     "c0c38c73315c": {
       "src": "media/books/c0c38c73315c.jpg",
       "stem": "《等风降临》-周晚欲.jpg",
       "douban": "https://book.douban.com/subject/35638071/"
+    },
+    "b14eb8b447f2": {
+      "src": "media/books/b14eb8b447f2.jpg",
+      "stem": "《等鸟来》-扫把.jpg",
+      "douban": "https://book.douban.com/subject/38414102/"
     },
     "1f940c380bb1": {
       "src": "media/books/1f940c380bb1.jpg",
@@ -1056,6 +1171,11 @@
       "src": "media/books/666931ec76b2.jpg",
       "stem": "《低风险高回报》-罗伯特·G·哈格斯特朗.jpg",
       "douban": "https://book.douban.com/subject/30296023/"
+    },
+    "632c44f6686e": {
+      "src": "media/books/632c44f6686e.jpg",
+      "stem": "《堤》-克里斯·马克.jpg",
+      "douban": "https://book.douban.com/subject/38521982/"
     },
     "c97bb4737f63": {
       "src": "media/books/c97bb4737f63.jpg",
@@ -1116,6 +1236,11 @@
       "src": "media/books/cf08f452bebc.jpg",
       "stem": "《定位》-艾·里斯.jpg",
       "douban": "https://book.douban.com/subject/1017180/"
+    },
+    "f1a62899c866": {
+      "src": "media/books/f1a62899c866.jpg",
+      "stem": "《冬牧场》-李娟.jpg",
+      "douban": ""
     },
     "f3d1bd9f09a5": {
       "src": "media/books/f3d1bd9f09a5.jpg",
@@ -1187,6 +1312,11 @@
       "stem": "《多样性红利》-斯科特·佩奇.jpg",
       "douban": "https://book.douban.com/subject/30326144/"
     },
+    "6e3ce46e4dfe": {
+      "src": "media/books/6e3ce46e4dfe.jpg",
+      "stem": "《二手时间》-S.A.阿列克谢耶维奇.jpg",
+      "douban": "https://book.douban.com/subject/26704403/"
+    },
     "10e508d1b2f5": {
       "src": "media/books/10e508d1b2f5.jpg",
       "stem": "《发现的乐趣》-理查德·费曼.jpg",
@@ -1197,8 +1327,8 @@
       "stem": "《发现你的管理优势》-伊查克·爱迪思.jpg",
       "douban": "https://book.douban.com/subject/34439599/"
     },
-    "25457a0e9da7": {
-      "src": "media/books/25457a0e9da7.jpg",
+    "538a2a77ce5c": {
+      "src": "media/books/538a2a77ce5c.jpg",
       "stem": "《发展心理学：人的毕生发展》-罗伯特·费尔德曼.jpg",
       "douban": "https://book.douban.com/subject/25726681/"
     },
@@ -1207,8 +1337,13 @@
       "stem": "《法医秦明：偷窥者》-法医秦明.jpg",
       "douban": "https://book.douban.com/subject/26934555/"
     },
-    "660c7f554f46": {
-      "src": "media/books/660c7f554f46.jpg",
+    "2b8d379469c7": {
+      "src": "media/books/2b8d379469c7.jpg",
+      "stem": "《法治及其本土资源》-朱苏力.jpg",
+      "douban": "https://book.douban.com/subject/1029794/"
+    },
+    "532ca72204c7": {
+      "src": "media/books/532ca72204c7.jpg",
       "stem": "《番茄工作法》-弗朗西斯科·西里洛.jpg",
       "douban": "https://book.douban.com/subject/34820460/"
     },
@@ -1287,11 +1422,6 @@
       "stem": "《非理性繁荣》-罗伯特·席勒.jpg",
       "douban": "https://book.douban.com/subject/1085935/"
     },
-    "842ca18f678f": {
-      "src": "media/books/842ca18f678f.jpg",
-      "stem": "《非洲三万里》-毕淑敏.jpg",
-      "douban": "https://book.douban.com/subject/26708780/"
-    },
     "0826ee79c4ad": {
       "src": "media/books/0826ee79c4ad.jpg",
       "stem": "《费曼学习法》-理查德·费曼.jpg",
@@ -1307,11 +1437,6 @@
       "stem": "《疯传》-乔纳·伯杰.jpg",
       "douban": "https://book.douban.com/subject/35035099/"
     },
-    "5be6b2b0669a": {
-      "src": "media/books/5be6b2b0669a.jpg",
-      "stem": "《冯唐诗百首》-冯唐.jpg",
-      "douban": "https://book.douban.com/subject/24856639/"
-    },
     "43faffe47637": {
       "src": "media/books/43faffe47637.jpg",
       "stem": "《凤凰架构：构建可靠的大型分布式系统》-周志明.jpg",
@@ -1321,6 +1446,11 @@
       "src": "media/books/4a287664e830.jpg",
       "stem": "《凤凰项目：一个IT运维的传奇故事》-金 贝尔 斯帕福德.jpg",
       "douban": "https://book.douban.com/subject/34820436/"
+    },
+    "442094460866": {
+      "src": "media/books/442094460866.jpg",
+      "stem": "《弗里达·卡罗日记》-弗里达·卡罗.jpg",
+      "douban": "https://book.douban.com/subject/38231374/"
     },
     "105ef0f64e28": {
       "src": "media/books/105ef0f64e28.jpg",
@@ -1407,6 +1537,11 @@
       "stem": "《甘地自传》-莫罕达斯·卡拉姆昌德·甘地.jpg",
       "douban": "https://book.douban.com/subject/26729408/"
     },
+    "4c41c33f5cab": {
+      "src": "media/books/4c41c33f5cab.jpg",
+      "stem": "《刚刚离开的世界》-金草叶.jpg",
+      "douban": "https://book.douban.com/subject/37447242/"
+    },
     "4491ff968ecc": {
       "src": "media/books/4491ff968ecc.jpg",
       "stem": "《钢琴教师》-艾尔芙蕾德·耶利内克.jpg",
@@ -1467,10 +1602,20 @@
       "stem": "《搞定Ⅰ：无压工作的艺术》-戴维·艾伦.jpg",
       "douban": "https://book.douban.com/subject/26612471/"
     },
+    "88cc6cfbf92d": {
+      "src": "media/books/88cc6cfbf92d.jpg",
+      "stem": "《告诉我》-金·阿多尼兹奥.jpg",
+      "douban": "https://book.douban.com/subject/37806066/"
+    },
     "3dd607f9e91f": {
       "src": "media/books/3dd607f9e91f.jpg",
       "stem": "《歌德谈话录》-未知.jpg",
       "douban": "https://book.douban.com/subject/35724858/"
+    },
+    "e87736a4f981": {
+      "src": "media/books/e87736a4f981.jpg",
+      "stem": "《阁楼》-玛尔伦·豪斯霍费尔.jpg",
+      "douban": "https://book.douban.com/subject/38442636/"
     },
     "15dacd661d13": {
       "src": "media/books/15dacd661d13.jpg",
@@ -1482,10 +1627,10 @@
       "stem": "《个人魅力完美私密教程》-埃德蒙·沙夫茨伯里.jpg",
       "douban": "https://book.douban.com/subject/26662895/"
     },
-    "63bd4eff54b9": {
-      "src": "media/books/63bd4eff54b9.jpg",
-      "stem": "《各美其美：北京中轴线与世界都市轴线对比》-吕舟.jpg",
-      "douban": "https://book.douban.com/subject/37422166/"
+    "112d5872584b": {
+      "src": "media/books/112d5872584b.jpg",
+      "stem": "《给一个未出生孩子的信》-奥丽娅娜·法拉奇.jpg",
+      "douban": "https://book.douban.com/subject/38401629/"
     },
     "875bc1585f2e": {
       "src": "media/books/875bc1585f2e.jpg",
@@ -1510,7 +1655,7 @@
     "0e96dc2b14b5": {
       "src": "media/books/0e96dc2b14b5.jpg",
       "stem": "《共产党宣言》-马克思 恩格斯.jpg",
-      "douban": "https://book.douban.com/subject/36586444/"
+      "douban": ""
     },
     "7042ab2ae344": {
       "src": "media/books/7042ab2ae344.jpg",
@@ -1577,6 +1722,16 @@
       "stem": "《故事经济学》-罗伯特·麦基.jpg",
       "douban": "https://book.douban.com/subject/30217981/"
     },
+    "91dffe483820": {
+      "src": "media/books/91dffe483820.jpg",
+      "stem": "《故纸浮生 1-2》-儿岛青.jpg",
+      "douban": "https://book.douban.com/subject/37648813/"
+    },
+    "74388cad9617": {
+      "src": "media/books/74388cad9617.jpg",
+      "stem": "《刮风下雨》-李静睿.jpg",
+      "douban": "https://book.douban.com/subject/38240709/"
+    },
     "573ba320c958": {
       "src": "media/books/573ba320c958.jpg",
       "stem": "《乖，摸摸头》-大冰.jpg",
@@ -1617,20 +1772,25 @@
       "stem": "《管理成就生活》-弗雷德蒙德·马利克.jpg",
       "douban": "https://book.douban.com/subject/3253861/"
     },
-    "2a3eee56a7a6": {
-      "src": "media/books/2a3eee56a7a6.jpg",
+    "8c2b8bc661d7": {
+      "src": "media/books/8c2b8bc661d7.jpg",
       "stem": "《规模》-杰弗里·韦斯特.jpg",
-      "douban": "https://book.douban.com/subject/30244461/"
+      "douban": ""
+    },
+    "15572bee2a9f": {
+      "src": "media/books/15572bee2a9f.jpg",
+      "stem": "《滚动的车轮》-黄子懿等.jpg",
+      "douban": "https://book.douban.com/subject/38219563/"
     },
     "afe7ffd53ccc": {
       "src": "media/books/afe7ffd53ccc.jpg",
       "stem": "《国富论》-亚当·斯密.jpg",
       "douban": "https://book.douban.com/subject/1261560/"
     },
-    "9b0db75fb02f": {
-      "src": "media/books/9b0db75fb02f.jpg",
+    "c7b5ada68fd6": {
+      "src": "media/books/c7b5ada68fd6.jpg",
       "stem": "《国家竞争优势》-迈克尔·波特.jpg",
-      "douban": "https://book.douban.com/subject/6753831/"
+      "douban": ""
     },
     "9ca7f671ccd6": {
       "src": "media/books/9ca7f671ccd6.jpg",
@@ -1692,6 +1852,16 @@
       "stem": "《哈佛商业评论》-哈佛商业评论中文版.jpg",
       "douban": "https://book.douban.com/subject/1822494/"
     },
+    "34d096586539": {
+      "src": "media/books/34d096586539.jpg",
+      "stem": "《哈利波特》-J.K.罗琳.jpg",
+      "douban": ""
+    },
+    "32f3ec4c858a": {
+      "src": "media/books/32f3ec4c858a.jpg",
+      "stem": "《哈萨比斯：谷歌AI之脑》-塞巴斯蒂安·马拉比.jpg",
+      "douban": "https://book.douban.com/subject/38357884/"
+    },
     "6142fcc09f96": {
       "src": "media/books/6142fcc09f96.jpg",
       "stem": "《蛤蟆先生去看心理医生》-罗伯特·戴博德.jpg",
@@ -1702,6 +1872,16 @@
       "stem": "《海狼：维京人的恐惧与荣耀（The Sea Wolves）读书笔记》-未知.jpg",
       "douban": "https://book.douban.com/subject/1085018/"
     },
+    "8cde6aaf9e2f": {
+      "src": "media/books/8cde6aaf9e2f.jpg",
+      "stem": "《海鸥耶丁》-乔·凯斯勒.jpg",
+      "douban": "https://book.douban.com/subject/38228861/"
+    },
+    "840a8d9bce42": {
+      "src": "media/books/840a8d9bce42.jpg",
+      "stem": "《海上无航标》-薇塔·萨克维尔-韦斯特.jpg",
+      "douban": "https://book.douban.com/subject/37511282/"
+    },
     "ba119b18da7e": {
       "src": "media/books/ba119b18da7e.jpg",
       "stem": "《韩非子》-韩非.jpg",
@@ -1711,6 +1891,11 @@
       "src": "media/books/8c630bea34ef.jpg",
       "stem": "《汉森马拉松训练法》-汉森兄弟.jpg",
       "douban": "https://book.douban.com/subject/26852290/"
+    },
+    "f891aa4e8a14": {
+      "src": "media/books/f891aa4e8a14.jpg",
+      "stem": "《旱船》-朱朱.jpg",
+      "douban": "https://book.douban.com/subject/38615971/"
     },
     "a8a407301e41": {
       "src": "media/books/a8a407301e41.jpg",
@@ -1772,10 +1957,20 @@
       "stem": "《黑天鹅》-纳西姆·尼古拉斯·塔勒布.jpg",
       "douban": "https://book.douban.com/subject/30422558/"
     },
-    "6861badeda04": {
-      "src": "media/books/6861badeda04.jpg",
+    "71d24863b203": {
+      "src": "media/books/71d24863b203.jpg",
       "stem": "《红楼梦》-曹雪芹.jpg",
       "douban": "https://book.douban.com/subject/1007305/"
+    },
+    "930b3756b645": {
+      "src": "media/books/930b3756b645.jpg",
+      "stem": "《红玫瑰与白玫瑰》-张爱玲.jpg",
+      "douban": "https://book.douban.com/subject/1014278/"
+    },
+    "9db3e4625639": {
+      "src": "media/books/9db3e4625639.jpg",
+      "stem": "《红星照耀中国》-埃德加·斯诺.jpg",
+      "douban": ""
     },
     "3cc31758fcf2": {
       "src": "media/books/3cc31758fcf2.jpg",
@@ -1847,6 +2042,11 @@
       "stem": "《灰犀牛》-米歇尔·渥克.jpg",
       "douban": "https://book.douban.com/subject/26961851/"
     },
+    "ce20d6082a9a": {
+      "src": "media/books/ce20d6082a9a.jpg",
+      "stem": "《灰质》-西奥多·H.施瓦茨.jpg",
+      "douban": "https://book.douban.com/subject/38232273/"
+    },
     "523b600c1858": {
       "src": "media/books/523b600c1858.jpg",
       "stem": "《回归故里》-迪迪埃·埃里蓬.jpg",
@@ -1882,8 +2082,8 @@
       "stem": "《活出最乐观的自己》-塞利格曼.jpg",
       "douban": "https://book.douban.com/subject/4934590/"
     },
-    "be5d0242968f": {
-      "src": "media/books/be5d0242968f.jpg",
+    "50677fdd956a": {
+      "src": "media/books/50677fdd956a.jpg",
       "stem": "《活水》-罗伯特·麦克法伦.jpg",
       "douban": "https://book.douban.com/subject/38495054/"
     },
@@ -1917,6 +2117,11 @@
       "stem": "《机器学习》-周志华.jpg",
       "douban": "https://book.douban.com/subject/26708119/"
     },
+    "1590355c826f": {
+      "src": "media/books/1590355c826f.jpg",
+      "stem": "《基督山伯爵》-大仲马.jpg",
+      "douban": ""
+    },
     "0153c8c9362a": {
       "src": "media/books/0153c8c9362a.jpg",
       "stem": "《基业长青》-吉姆·柯林斯.jpg",
@@ -1932,10 +2137,10 @@
       "stem": "《极速写作》-剑飞.jpg",
       "douban": "https://book.douban.com/subject/30306452/"
     },
-    "3574e054afbb": {
-      "src": "media/books/3574e054afbb.jpg",
+    "d95bfb65e782": {
+      "src": "media/books/d95bfb65e782.jpg",
       "stem": "《集体记忆》-莫里斯·哈布瓦赫.jpg",
-      "douban": "https://book.douban.com/subject/1077717/"
+      "douban": ""
     },
     "afded8abe7a0": {
       "src": "media/books/afded8abe7a0.jpg",
@@ -1945,7 +2150,7 @@
     "819c218063b3": {
       "src": "media/books/819c218063b3.jpg",
       "stem": "《技术的本质》-布莱恩·阿瑟.jpg",
-      "douban": "https://book.douban.com/subject/36453849/"
+      "douban": ""
     },
     "298c239b3e05": {
       "src": "media/books/298c239b3e05.jpg",
@@ -1985,7 +2190,7 @@
     "6c63a864c12d": {
       "src": "media/books/6c63a864c12d.jpg",
       "stem": "《架构师启示录》-灵犀.jpg",
-      "douban": "https://book.douban.com/subject/36865874/"
+      "douban": ""
     },
     "9abc9698aaeb": {
       "src": "media/books/9abc9698aaeb.jpg",
@@ -2022,8 +2227,8 @@
       "stem": "《健身营养书：让增肌减脂变简单》-仰望尾迹云 杨昌林.jpg",
       "douban": "https://book.douban.com/subject/35250219/"
     },
-    "635a01f819a9": {
-      "src": "media/books/635a01f819a9.jpg",
+    "c940e819cd83": {
+      "src": "media/books/c940e819cd83.jpg",
       "stem": "《箭术与禅心》-奥根·赫立格尔.jpg",
       "douban": "https://book.douban.com/subject/26869026/"
     },
@@ -2042,10 +2247,10 @@
       "stem": "《街角的老北京》-卢文龙.jpg",
       "douban": "https://book.douban.com/subject/26579735/"
     },
-    "52da1e356a14": {
-      "src": "media/books/52da1e356a14.jpg",
+    "9c92f6a88492": {
+      "src": "media/books/9c92f6a88492.jpg",
       "stem": "《解密AI绘画与修图》-王岩.jpg",
-      "douban": "https://book.douban.com/subject/37207332/"
+      "douban": ""
     },
     "4541199ab670": {
       "src": "media/books/4541199ab670.jpg",
@@ -2062,20 +2267,25 @@
       "stem": "《金刚经》-南怀瑾.jpg",
       "douban": "https://book.douban.com/subject/26785340/"
     },
-    "96c393b0d33e": {
-      "src": "media/books/96c393b0d33e.jpg",
+    "73f9500fd1bc": {
+      "src": "media/books/73f9500fd1bc.jpg",
       "stem": "《金刚经说什么》-南怀瑾著述.jpg",
-      "douban": "https://book.douban.com/subject/26785340/"
+      "douban": ""
     },
     "f67fe3514d4c": {
       "src": "media/books/f67fe3514d4c.jpg",
       "stem": "《金花的秘密》-荣格.jpg",
       "douban": "https://book.douban.com/subject/26849476/"
     },
-    "baa02b29f787": {
-      "src": "media/books/baa02b29f787.jpg",
+    "ef0272d2c784": {
+      "src": "media/books/ef0272d2c784.jpg",
       "stem": "《金瓶梅》-兰陵笑笑生.jpg",
       "douban": "https://book.douban.com/subject/1597987/"
+    },
+    "825ccfe809dd": {
+      "src": "media/books/825ccfe809dd.jpg",
+      "stem": "《金钱博弈》-单伟建.jpg",
+      "douban": "https://book.douban.com/subject/38395958/"
     },
     "d876bd606119": {
       "src": "media/books/d876bd606119.jpg",
@@ -2137,11 +2347,6 @@
       "stem": "《京味儿食足》-崔岱远.jpg",
       "douban": "https://book.douban.com/subject/20379785/"
     },
-    "031df86587ae": {
-      "src": "media/books/031df86587ae.jpg",
-      "stem": "《经济学原理》-曼昆.jpg",
-      "douban": "https://book.douban.com/subject/35005103/"
-    },
     "dce6f52e0fd3": {
       "src": "media/books/dce6f52e0fd3.jpg",
       "stem": "《精力管理手册》-张萌.jpg",
@@ -2152,8 +2357,8 @@
       "stem": "《精要主义》-格雷格·麦吉沃恩.jpg",
       "douban": "https://book.douban.com/subject/26761859/"
     },
-    "ce83039ef7c2": {
-      "src": "media/books/ce83039ef7c2.jpg",
+    "2c38d086c45f": {
+      "src": "media/books/2c38d086c45f.jpg",
       "stem": "《精益创业》-埃里克·莱斯.jpg",
       "douban": "https://book.douban.com/subject/10945606/"
     },
@@ -2167,15 +2372,15 @@
       "stem": "《精准努力：刘媛媛的逆袭课》-刘媛媛.jpg",
       "douban": "https://book.douban.com/subject/34845754/"
     },
+    "ea4a2355f16a": {
+      "src": "media/books/ea4a2355f16a.jpg",
+      "stem": "《鲸落与白光》-杰克·洛曼.jpg",
+      "douban": "https://book.douban.com/subject/38177624/"
+    },
     "eee6217bcb62": {
       "src": "media/books/eee6217bcb62.jpg",
       "stem": "《竞争战略》-迈克尔·波特.jpg",
       "douban": "https://book.douban.com/subject/25905229/"
-    },
-    "1d9763b17203": {
-      "src": "media/books/1d9763b17203.jpg",
-      "stem": "《静坐修道与长生不老》-南怀瑾著述.jpg",
-      "douban": "https://book.douban.com/subject/1160733/"
     },
     "931a42826ff3": {
       "src": "media/books/931a42826ff3.jpg",
@@ -2207,15 +2412,30 @@
       "stem": "《菊与刀》-鲁思·本尼迪克特.jpg",
       "douban": "https://book.douban.com/subject/1022238/"
     },
+    "1547d165c67f": {
+      "src": "media/books/1547d165c67f.jpg",
+      "stem": "《榉之木》-内海隆一郎.jpg",
+      "douban": "https://book.douban.com/subject/37448155/"
+    },
     "401b89807dc8": {
       "src": "media/books/401b89807dc8.jpg",
       "stem": "《巨人的工具》-蒂姆·费里斯.jpg",
       "douban": "https://book.douban.com/subject/30400712/"
     },
-    "5f099815a019": {
-      "src": "media/books/5f099815a019.jpg",
+    "13d96ab3f84c": {
+      "src": "media/books/13d96ab3f84c.jpg",
+      "stem": "《巨人的陨落》-肯·福莱特.jpg",
+      "douban": "https://book.douban.com/subject/26698660/"
+    },
+    "aa4df39a6272": {
+      "src": "media/books/aa4df39a6272.jpg",
       "stem": "《决胜B端：产品经理升级之路》-杨堃.jpg",
       "douban": "https://book.douban.com/subject/36436108/"
+    },
+    "37165c5754cc": {
+      "src": "media/books/37165c5754cc.jpg",
+      "stem": "《绝望者的练习》-E.M.齐奥朗.jpg",
+      "douban": "https://book.douban.com/subject/37808423/"
     },
     "87174027a43e": {
       "src": "media/books/87174027a43e.jpg",
@@ -2232,6 +2452,16 @@
       "stem": "《咖啡变冷之前》-川口俊和.jpg",
       "douban": "https://book.douban.com/subject/37210923/"
     },
+    "b36b1854b5a0": {
+      "src": "media/books/b36b1854b5a0.jpg",
+      "stem": "《卡夫卡传》-莱纳·施塔赫.jpg",
+      "douban": "https://book.douban.com/subject/37648005/"
+    },
+    "77d35261f5ad": {
+      "src": "media/books/77d35261f5ad.jpg",
+      "stem": "《凯罗斯》-燕妮·埃彭贝克.jpg",
+      "douban": "https://book.douban.com/subject/37825000/"
+    },
     "a7cc4d582b78": {
       "src": "media/books/a7cc4d582b78.jpg",
       "stem": "《看见：电影中的哲学》-孙卫卫.jpg",
@@ -2241,11 +2471,6 @@
       "src": "media/books/12b48e8eff99.jpg",
       "stem": "《看见》-柴静.jpg",
       "douban": "https://book.douban.com/subject/30539780/"
-    },
-    "be27cb47508a": {
-      "src": "media/books/be27cb47508a.jpg",
-      "stem": "《看图学葡萄酒（大师典藏版）》-玛德琳·帕克特 贾斯汀·海默克.jpg",
-      "douban": "https://book.douban.com/subject/34844383/"
     },
     "a2dcd4dc31e5": {
       "src": "media/books/a2dcd4dc31e5.jpg",
@@ -2287,6 +2512,16 @@
       "stem": "《可复制的沟通力：樊登的10堂表达课》-樊登.jpg",
       "douban": "https://book.douban.com/subject/35065103/"
     },
+    "659d0e7d03af": {
+      "src": "media/books/659d0e7d03af.jpg",
+      "stem": "《可怜的东西》-阿拉斯代尔·格雷.jpg",
+      "douban": "https://book.douban.com/subject/37651737/"
+    },
+    "3455ef0c3363": {
+      "src": "media/books/3455ef0c3363.jpg",
+      "stem": "《渴望》-西尔维娅·普拉斯.jpg",
+      "douban": "https://book.douban.com/subject/38179610/"
+    },
     "e365c7359554": {
       "src": "media/books/e365c7359554.jpg",
       "stem": "《渴望生活：梵高传》-欧文·斯通.jpg",
@@ -2297,8 +2532,18 @@
       "stem": "《克拉拉与太阳》-石黑一雄.jpg",
       "douban": "https://book.douban.com/subject/35315153/"
     },
+    "05083a826297": {
+      "src": "media/books/05083a826297.jpg",
+      "stem": "《克旗羊倌》-马伯庸.jpg",
+      "douban": "https://book.douban.com/subject/38219559/"
+    },
     "8491480fd7b2": {
       "src": "media/books/8491480fd7b2.jpg",
+      "stem": "《刻意练习》-安德斯·艾利克森.jpg",
+      "douban": "https://book.douban.com/subject/26895993/"
+    },
+    "d7c2accf7046": {
+      "src": "media/books/d7c2accf7046.jpg",
       "stem": "《刻意练习》-安德斯·艾利克森.jpg",
       "douban": "https://book.douban.com/subject/26895993/"
     },
@@ -2306,6 +2551,16 @@
       "src": "media/books/707876989e58.jpg",
       "stem": "《刻意练习》-安德斯·艾利克森.jpg",
       "douban": "https://book.douban.com/subject/26895993/"
+    },
+    "e65a1677661d": {
+      "src": "media/books/e65a1677661d.jpg",
+      "stem": "《空地》-李颖迪.jpg",
+      "douban": "https://book.douban.com/subject/38613720/"
+    },
+    "230676ce28b0": {
+      "src": "media/books/230676ce28b0.jpg",
+      "stem": "《恐惧》-斯蒂芬·茨威格.jpg",
+      "douban": "https://book.douban.com/subject/38510363/"
     },
     "a1990a3a0eda": {
       "src": "media/books/a1990a3a0eda.jpg",
@@ -2337,15 +2592,15 @@
       "stem": "《困学纪闻》-王应麟.jpg",
       "douban": "https://book.douban.com/subject/3391909/"
     },
+    "069961858eea": {
+      "src": "media/books/069961858eea.jpg",
+      "stem": "《蝲蛄吟唱的地方》-迪莉娅·欧文斯.jpg",
+      "douban": ""
+    },
     "1d7d7adbd6ed": {
       "src": "media/books/1d7d7adbd6ed.jpg",
       "stem": "《朗读者》-董卿.jpg",
       "douban": "https://book.douban.com/subject/10583781/"
-    },
-    "82f4bb39ba49": {
-      "src": "media/books/82f4bb39ba49.jpg",
-      "stem": "《浪潮之巅》-吴军.jpg",
-      "douban": "https://book.douban.com/subject/6709783/"
     },
     "edc92f3e8235": {
       "src": "media/books/edc92f3e8235.jpg",
@@ -2397,8 +2652,8 @@
       "stem": "《礼记·月令》-佚名.jpg",
       "douban": "https://book.douban.com/subject/5397831/"
     },
-    "373ef63d6b6a": {
-      "src": "media/books/373ef63d6b6a.jpg",
+    "0ae3474dca1a": {
+      "src": "media/books/0ae3474dca1a.jpg",
       "stem": "《李光耀观天下》-李光耀.jpg",
       "douban": "https://book.douban.com/subject/26413154/"
     },
@@ -2437,15 +2692,15 @@
       "stem": "《力量训练计划》-马克·瑞比托.jpg",
       "douban": "https://book.douban.com/subject/30189666/"
     },
-    "2851fed19a12": {
-      "src": "media/books/2851fed19a12.jpg",
-      "stem": "《历史的教训》-威尔·杜兰特.jpg",
-      "douban": "https://book.douban.com/subject/26279878/"
-    },
     "60aed3ce9eba": {
       "src": "media/books/60aed3ce9eba.jpg",
       "stem": "《笠翁对韵》-李渔.jpg",
       "douban": "https://book.douban.com/subject/33426466/"
+    },
+    "8c580ad0759f": {
+      "src": "media/books/8c580ad0759f.jpg",
+      "stem": "《莲花》-安妮宝贝.jpg",
+      "douban": "https://book.douban.com/subject/1529893/"
     },
     "330b4244299c": {
       "src": "media/books/330b4244299c.jpg",
@@ -2482,6 +2737,11 @@
       "stem": "《两晋悲歌（全三册）》-渤海小吏.jpg",
       "douban": "https://book.douban.com/subject/36580731/"
     },
+    "34ce6b953c27": {
+      "src": "media/books/34ce6b953c27.jpg",
+      "stem": "《亮剑》-都梁.jpg",
+      "douban": ""
+    },
     "43cf2e521ff0": {
       "src": "media/books/43cf2e521ff0.jpg",
       "stem": "《列奥纳多·达·芬奇传》-沃尔特·艾萨克森.jpg",
@@ -2491,6 +2751,11 @@
       "src": "media/books/b8bf4c7b0331.jpg",
       "stem": "《列子》-列御寇.jpg",
       "douban": "https://book.douban.com/subject/6534690/"
+    },
+    "8879437bedc2": {
+      "src": "media/books/8879437bedc2.jpg",
+      "stem": "《伶仃世》-索耳.jpg",
+      "douban": "https://book.douban.com/subject/37518663/"
     },
     "2047eed92985": {
       "src": "media/books/2047eed92985.jpg",
@@ -2507,6 +2772,11 @@
       "stem": "《领域驱动设计：软件核心复杂性应对之道》-Eric Evans.jpg",
       "douban": "https://book.douban.com/subject/26819666/"
     },
+    "c5ea1fe65cf0": {
+      "src": "media/books/c5ea1fe65cf0.jpg",
+      "stem": "《另一个国度》-杨潇.jpg",
+      "douban": "https://book.douban.com/subject/38447083/"
+    },
     "19a342e0482b": {
       "src": "media/books/19a342e0482b.jpg",
       "stem": "《流量池》-杨飞.jpg",
@@ -2515,7 +2785,12 @@
     "bb7c15508910": {
       "src": "media/books/bb7c15508910.jpg",
       "stem": "《琉璃厂杂记》-周肇祥.jpg",
-      "douban": "https://book.douban.com/subject/26848025/"
+      "douban": ""
+    },
+    "a2655135bf22": {
+      "src": "media/books/a2655135bf22.jpg",
+      "stem": "《六经责我开生面》-刘和平.jpg",
+      "douban": "https://book.douban.com/subject/38427428/"
     },
     "f9051673e106": {
       "src": "media/books/f9051673e106.jpg",
@@ -2540,7 +2815,7 @@
     "84a8ed3aa1aa": {
       "src": "media/books/84a8ed3aa1aa.jpg",
       "stem": "《旅行的艺术》-阿兰·德波顿.jpg",
-      "douban": "https://book.douban.com/subject/11505636/"
+      "douban": ""
     },
     "04a574e26543": {
       "src": "media/books/04a574e26543.jpg",
@@ -2551,6 +2826,11 @@
       "src": "media/books/7d4048cea197.jpg",
       "stem": "《绿灯》-马修·麦康纳.jpg",
       "douban": "https://book.douban.com/subject/36448678/"
+    },
+    "3d21d6e442d8": {
+      "src": "media/books/3d21d6e442d8.jpg",
+      "stem": "《绿山墙的安妮》-蒙哥马利.jpg",
+      "douban": ""
     },
     "bd2a8612569a": {
       "src": "media/books/bd2a8612569a.jpg",
@@ -2587,6 +2867,11 @@
       "stem": "《罗辑思维：成大事者不纠结》-罗振宇.jpg",
       "douban": "https://book.douban.com/subject/35273308/"
     },
+    "52d7c2c09093": {
+      "src": "media/books/52d7c2c09093.jpg",
+      "stem": "《罗杰疑案》-阿加莎·克里斯蒂.jpg",
+      "douban": ""
+    },
     "a550d7ac5f4b": {
       "src": "media/books/a550d7ac5f4b.jpg",
       "stem": "《罗素论幸福》-伯特兰·罗素.jpg",
@@ -2597,18 +2882,38 @@
       "stem": "《逻辑哲学论》-维特根斯坦.jpg",
       "douban": "https://book.douban.com/subject/1005354/"
     },
+    "682d0438ab4f": {
+      "src": "media/books/682d0438ab4f.jpg",
+      "stem": "《骆驼祥子》-老舍.jpg",
+      "douban": ""
+    },
+    "c0a6f1a53d99": {
+      "src": "media/books/c0a6f1a53d99.jpg",
+      "stem": "《落在我身上的雨》-陆庆屹.jpg",
+      "douban": "https://book.douban.com/subject/38461487/"
+    },
     "562793ba9753": {
       "src": "media/books/562793ba9753.jpg",
       "stem": "《马拉松终极训练指南》-霍尔·希格登.jpg",
       "douban": "https://book.douban.com/subject/26586894/"
+    },
+    "a15bdc5e0cb5": {
+      "src": "media/books/a15bdc5e0cb5.jpg",
+      "stem": "《马桥词典》-韩少功.jpg",
+      "douban": "https://book.douban.com/subject/1012592/"
+    },
+    "f6abbe2435b5": {
+      "src": "media/books/f6abbe2435b5.jpg",
+      "stem": "《马斯克：重回太空》-艾瑞克·伯格.jpg",
+      "douban": "https://book.douban.com/subject/38385777/"
     },
     "45bb07c64e5f": {
       "src": "media/books/45bb07c64e5f.jpg",
       "stem": "《马斯克传》-沃尔特·艾萨克森.jpg",
       "douban": "https://book.douban.com/subject/36518892/"
     },
-    "84337103a382": {
-      "src": "media/books/84337103a382.jpg",
+    "4c111eda8a0d": {
+      "src": "media/books/4c111eda8a0d.jpg",
       "stem": "《马斯克原理》-埃里克·乔根森.jpg",
       "douban": "https://book.douban.com/subject/38446077/"
     },
@@ -2667,10 +2972,20 @@
       "stem": "《漫步华尔街》-伯顿·马尔基尔.jpg",
       "douban": "https://book.douban.com/subject/37220253/"
     },
+    "55d5bf865fc5": {
+      "src": "media/books/55d5bf865fc5.jpg",
+      "stem": "《漫长的播放》-汤姆·加蒂.jpg",
+      "douban": "https://book.douban.com/subject/37301030/"
+    },
     "399fd65693e9": {
       "src": "media/books/399fd65693e9.jpg",
       "stem": "《芒格之道》-查理·芒格.jpg",
       "douban": "https://book.douban.com/subject/36438791/"
+    },
+    "02815325cde8": {
+      "src": "media/books/02815325cde8.jpg",
+      "stem": "《芒果街上的小屋》-桑德拉·希斯内罗丝.jpg",
+      "douban": "https://book.douban.com/subject/1794620/"
     },
     "ed59e02f212b": {
       "src": "media/books/ed59e02f212b.jpg",
@@ -2691,11 +3006,6 @@
       "src": "media/books/cb6df44dd015.jpg",
       "stem": "《每个人的OKR》-姚琼.jpg",
       "douban": "https://book.douban.com/subject/34993001/"
-    },
-    "691e7d31b4c0": {
-      "src": "media/books/691e7d31b4c0.jpg",
-      "stem": "《每天都是比赛日》-马克·沃斯特根 皮特·威廉姆斯.jpg",
-      "douban": "https://book.douban.com/subject/26731999/"
     },
     "a65627497c59": {
       "src": "media/books/a65627497c59.jpg",
@@ -2722,10 +3032,15 @@
       "stem": "《美学散步》-宗白华.jpg",
       "douban": "https://book.douban.com/subject/1017238/"
     },
-    "31106d36035f": {
-      "src": "media/books/31106d36035f.jpg",
+    "91ac3ce87b11": {
+      "src": "media/books/91ac3ce87b11.jpg",
       "stem": "《蒙田随笔》-蒙田.jpg",
       "douban": "https://book.douban.com/subject/25774839/"
+    },
+    "702efc3b3153": {
+      "src": "media/books/702efc3b3153.jpg",
+      "stem": "《蒙田随笔全集（全三册）》-蒙田.jpg",
+      "douban": "https://book.douban.com/subject/1077196/"
     },
     "72a7056f282a": {
       "src": "media/books/72a7056f282a.jpg",
@@ -2757,10 +3072,20 @@
       "stem": "《秘密：爱、健康与金钱》-朗达·拜恩.jpg",
       "douban": "https://book.douban.com/subject/3266968/"
     },
+    "a29c9aee82ca": {
+      "src": "media/books/a29c9aee82ca.jpg",
+      "stem": "《面孔》-里卡尔多·法尔奇内利.jpg",
+      "douban": "https://book.douban.com/subject/37890148/"
+    },
     "e03a5b625cc3": {
       "src": "media/books/e03a5b625cc3.jpg",
       "stem": "《名画日历·2020》-顾爷.jpg",
       "douban": "https://book.douban.com/subject/34808035/"
+    },
+    "f9d06e88f778": {
+      "src": "media/books/f9d06e88f778.jpg",
+      "stem": "《明朝那些事儿.第1部 洪武大帝》-当年明月.jpg",
+      "douban": "https://book.douban.com/subject/1873231/"
     },
     "5b6c630f0f31": {
       "src": "media/books/5b6c630f0f31.jpg",
@@ -2782,8 +3107,8 @@
       "stem": "《明天又要上班了》-卡丽娜·马格加.jpg",
       "douban": "https://book.douban.com/subject/36511561/"
     },
-    "4199ee2e08f3": {
-      "src": "media/books/4199ee2e08f3.jpg",
+    "3874a76a0185": {
+      "src": "media/books/3874a76a0185.jpg",
       "stem": "《冥想，是放松的开始》-张漫.jpg",
       "douban": "https://book.douban.com/subject/10740849/"
     },
@@ -2802,6 +3127,11 @@
       "stem": "《目标》-埃利亚胡·戈德拉特.jpg",
       "douban": "https://book.douban.com/subject/10582496/"
     },
+    "39c57280d1df": {
+      "src": "media/books/39c57280d1df.jpg",
+      "stem": "《穆旦诗全集》-穆旦.jpg",
+      "douban": "https://book.douban.com/subject/1018881/"
+    },
     "d9115604a00b": {
       "src": "media/books/d9115604a00b.jpg",
       "stem": "《穆斯林的葬礼》-霍达.jpg",
@@ -2812,18 +3142,13 @@
       "stem": "《呐喊》-辜鸿铭.jpg",
       "douban": "https://book.douban.com/subject/1449351/"
     },
-    "37b3cc76192d": {
-      "src": "media/books/37b3cc76192d.jpg",
-      "stem": "《纳瓦尔宝典》-埃里克·乔根森.jpg",
-      "douban": "https://book.douban.com/subject/35876121/"
-    },
     "169b74ff78dd": {
       "src": "media/books/169b74ff78dd.jpg",
       "stem": "《纳瓦尔宝典》-埃里克·乔根森.jpg",
       "douban": "https://book.douban.com/subject/35876121/"
     },
-    "737c61b301d0": {
-      "src": "media/books/737c61b301d0.jpg",
+    "86cef760e5b1": {
+      "src": "media/books/86cef760e5b1.jpg",
       "stem": "《耐力：另外20%的每一步》-亚历克斯·哈钦森.jpg",
       "douban": "https://book.douban.com/subject/27046359/"
     },
@@ -2836,6 +3161,11 @@
       "src": "media/books/8491af9993c2.jpg",
       "stem": "《男人那点坏，女人那点爱》-茅侃侃.jpg",
       "douban": "https://book.douban.com/subject/10863395/"
+    },
+    "41795e28ba3e": {
+      "src": "media/books/41795e28ba3e.jpg",
+      "stem": "《难缠的女人》-海伦·刘易斯.jpg",
+      "douban": "https://book.douban.com/subject/37808372/"
     },
     "2e710f23e07f": {
       "src": "media/books/2e710f23e07f.jpg",
@@ -2927,10 +3257,10 @@
       "stem": "《年龄革命》-谢尔盖·扬.jpg",
       "douban": "https://book.douban.com/subject/36477473/"
     },
-    "ab7da4c89057": {
-      "src": "media/books/ab7da4c89057.jpg",
-      "stem": "《念念远山》-罗伯特•麦克法伦.jpg",
-      "douban": "https://book.douban.com/subject/36676418/"
+    "0b06cc7b0f5e": {
+      "src": "media/books/0b06cc7b0f5e.jpg",
+      "stem": "《年轻医生手记》-米哈伊尔·布尔加科夫.jpg",
+      "douban": "https://book.douban.com/subject/37900003/"
     },
     "0890bd877431": {
       "src": "media/books/0890bd877431.jpg",
@@ -2947,10 +3277,10 @@
       "stem": "《牛马游戏：硅谷大厂如何驯服工程师》-吴桐雨.jpg",
       "douban": "https://book.douban.com/subject/37464426/"
     },
-    "991391aef131": {
-      "src": "media/books/991391aef131.jpg",
-      "stem": "《欧洲之旅》-余秋雨.jpg",
-      "douban": "https://book.douban.com/subject/1083465/"
+    "b0c96d162832": {
+      "src": "media/books/b0c96d162832.jpg",
+      "stem": "《拍摄人间》-马宏杰.jpg",
+      "douban": "https://book.douban.com/subject/38434721/"
     },
     "d71bd4e61dff": {
       "src": "media/books/d71bd4e61dff.jpg",
@@ -2977,13 +3307,13 @@
       "stem": "《跑步圣经》-乔治·希恩.jpg",
       "douban": "https://book.douban.com/subject/2340062/"
     },
-    "b581aa5d0e26": {
-      "src": "media/books/b581aa5d0e26.jpg",
+    "2b821921408d": {
+      "src": "media/books/2b821921408d.jpg",
       "stem": "《跑步时该如何呼吸》-巴德·科茨 克莱尔·科瓦奇克.jpg",
       "douban": "https://book.douban.com/subject/25912333/"
     },
-    "663a6ea3af18": {
-      "src": "media/books/663a6ea3af18.jpg",
+    "461a81fec563": {
+      "src": "media/books/461a81fec563.jpg",
       "stem": "《跑步损伤的预防和恢复》-乔丹·D. 梅茨尔.jpg",
       "douban": "https://book.douban.com/subject/27000676/"
     },
@@ -3017,6 +3347,11 @@
       "stem": "《贫穷的本质》-阿比吉特·班纳吉、埃斯特·迪弗洛.jpg",
       "douban": "https://book.douban.com/subject/37885481/"
     },
+    "38ad5827a998": {
+      "src": "media/books/38ad5827a998.jpg",
+      "stem": "《品味与阶层》-蒂菲娜·里维埃尔.jpg",
+      "douban": "https://book.douban.com/subject/37491978/"
+    },
     "0f39d340f600": {
       "src": "media/books/0f39d340f600.jpg",
       "stem": "《平“语”近人——习近平总书记用典》-中共中央宣传部 中央广播电视总台.jpg",
@@ -3026,6 +3361,11 @@
       "src": "media/books/59bcc07ea500.jpg",
       "stem": "《平凡的世界》-路遥.jpg",
       "douban": "https://book.douban.com/subject/10517238/"
+    },
+    "bcb2354ec671": {
+      "src": "media/books/bcb2354ec671.jpg",
+      "stem": "《平原上的摩西》-双雪涛.jpg",
+      "douban": "https://book.douban.com/subject/26803179/"
     },
     "c6c1a987009d": {
       "src": "media/books/c6c1a987009d.jpg",
@@ -3047,8 +3387,18 @@
       "stem": "《普通心理学》-廖波.jpg",
       "douban": "https://book.douban.com/subject/35897952/"
     },
-    "104ab6268ce5": {
-      "src": "media/books/104ab6268ce5.jpg",
+    "cd5df1351462": {
+      "src": "media/books/cd5df1351462.jpg",
+      "stem": "《普通炎症》-脱脱不花.jpg",
+      "douban": "https://book.douban.com/subject/38543160/"
+    },
+    "90365f5f4c8e": {
+      "src": "media/books/90365f5f4c8e.jpg",
+      "stem": "《七堂极简物理课》-卡洛·罗韦利.jpg",
+      "douban": "https://book.douban.com/subject/26772731/"
+    },
+    "a762daf34975": {
+      "src": "media/books/a762daf34975.jpg",
       "stem": "《其实你很好》-考拉小巫.jpg",
       "douban": "https://book.douban.com/subject/30457258/"
     },
@@ -3062,20 +3412,30 @@
       "stem": "《奇特的一生》-格拉宁.jpg",
       "douban": "https://book.douban.com/subject/36638526/"
     },
-    "bfc851f2dbd6": {
-      "src": "media/books/bfc851f2dbd6.jpg",
+    "64720d2449bc": {
+      "src": "media/books/64720d2449bc.jpg",
+      "stem": "《脐带纪事》-金蕨.jpg",
+      "douban": "https://book.douban.com/subject/37923597/"
+    },
+    "e2d880c10f6c": {
+      "src": "media/books/e2d880c10f6c.jpg",
       "stem": "《骑行川藏》-大旗猎猎.jpg",
       "douban": "https://book.douban.com/subject/5432534/"
-    },
-    "c76af1cc23df": {
-      "src": "media/books/c76af1cc23df.jpg",
-      "stem": "《企业生命周期》-伊查克·爱迪思.jpg",
-      "douban": "https://book.douban.com/subject/27155410/"
     },
     "066cabf81dfe": {
       "src": "media/books/066cabf81dfe.jpg",
       "stem": "《炁体源流》-张至顺.jpg",
       "douban": "https://book.douban.com/subject/20442309/"
+    },
+    "a77c5621feb8": {
+      "src": "media/books/a77c5621feb8.jpg",
+      "stem": "《契诃夫的一生》-伊莱娜·内米洛夫斯基.jpg",
+      "douban": "https://book.douban.com/subject/37899097/"
+    },
+    "b55c82dd19d9": {
+      "src": "media/books/b55c82dd19d9.jpg",
+      "stem": "《千分之一的你》-朱宝.jpg",
+      "douban": ""
     },
     "6935951223a2": {
       "src": "media/books/6935951223a2.jpg",
@@ -3095,32 +3455,22 @@
     "12e28e34f2ac": {
       "src": "media/books/12e28e34f2ac.jpg",
       "stem": "《千字文》-周兴嗣.jpg",
-      "douban": "https://book.douban.com/subject/1659346/"
+      "douban": ""
     },
     "0f51c6f5868c": {
       "src": "media/books/0f51c6f5868c.jpg",
       "stem": "《钱从哪里来》-香帅.jpg",
       "douban": "https://book.douban.com/subject/37941658/"
     },
+    "6dead6358590": {
+      "src": "media/books/6dead6358590.jpg",
+      "stem": "《潜入沉船》-艾德里安娜·里奇.jpg",
+      "douban": "https://book.douban.com/subject/38190173/"
+    },
     "4c410e2f6917": {
       "src": "media/books/4c410e2f6917.jpg",
       "stem": "《枪炮、病菌与钢铁》-贾雷德·戴蒙德.jpg",
       "douban": "https://book.douban.com/subject/1813841/"
-    },
-    "1648f1088089": {
-      "src": "media/books/1648f1088089.jpg",
-      "stem": "《枪炮、病菌与钢铁》-贾雷德·戴蒙德.jpg",
-      "douban": "https://book.douban.com/subject/1813841/"
-    },
-    "f13f4ef153f9": {
-      "src": "media/books/f13f4ef153f9.jpg",
-      "stem": "《强风吹拂》-三浦紫苑.jpg",
-      "douban": "https://book.douban.com/subject/26210487/"
-    },
-    "68b03d550ba0": {
-      "src": "media/books/68b03d550ba0.jpg",
-      "stem": "《强风吹拂》-三浦紫苑.jpg",
-      "douban": "https://book.douban.com/subject/26210487/"
     },
     "5f6ad28d5370": {
       "src": "media/books/5f6ad28d5370.jpg",
@@ -3141,11 +3491,6 @@
       "src": "media/books/2fa8548faa34.jpg",
       "stem": "《桥本氏甲状腺炎的自我疗愈》-伊莎贝拉·温兹.jpg",
       "douban": "https://book.douban.com/subject/35292266/"
-    },
-    "e99a391dc9d7": {
-      "src": "media/books/e99a391dc9d7.jpg",
-      "stem": "《亲密关系》-罗兰·米勒.jpg",
-      "douban": "https://book.douban.com/subject/26585065/"
     },
     "2fb5b239ea59": {
       "src": "media/books/2fb5b239ea59.jpg",
@@ -3212,11 +3557,6 @@
       "stem": "《晴耕雨读，得闲饮茶》-季羡林 汪曾祺 梁实秋.jpg",
       "douban": "https://book.douban.com/subject/36285095/"
     },
-    "b8d27b8cde3d": {
-      "src": "media/books/b8d27b8cde3d.jpg",
-      "stem": "《穷爸爸富爸爸》-罗伯特·清崎.jpg",
-      "douban": "https://book.douban.com/subject/1033778/"
-    },
     "d42dcdebd5ca": {
       "src": "media/books/d42dcdebd5ca.jpg",
       "stem": "《穷查理宝典》-彼得·考夫曼.jpg",
@@ -3262,15 +3602,15 @@
       "stem": "《躯干跑步法》-金哲彦.jpg",
       "douban": "https://book.douban.com/subject/26840456/"
     },
+    "0aaa441909fc": {
+      "src": "media/books/0aaa441909fc.jpg",
+      "stem": "《躯干跑步法》-金哲彦.jpg",
+      "douban": "https://book.douban.com/subject/26840456/"
+    },
     "30966da121de": {
       "src": "media/books/30966da121de.jpg",
       "stem": "《趋势》-丹尼尔·平克.jpg",
       "douban": "https://book.douban.com/subject/27069088/"
-    },
-    "751e4eea8bd8": {
-      "src": "media/books/751e4eea8bd8.jpg",
-      "stem": "《去，你的旅行》-阿Sam.jpg",
-      "douban": "https://book.douban.com/subject/6845414/"
     },
     "0e97252a221e": {
       "src": "media/books/0e97252a221e.jpg",
@@ -3282,10 +3622,10 @@
       "stem": "《全球通史》-斯塔夫里阿诺斯.jpg",
       "douban": "https://book.douban.com/subject/36609039/"
     },
-    "1fdaa1a35b24": {
-      "src": "media/books/1fdaa1a35b24.jpg",
+    "8260a5ed1e69": {
+      "src": "media/books/8260a5ed1e69.jpg",
       "stem": "《人才管理》-戴夫·尤里奇.jpg",
-      "douban": "https://book.douban.com/subject/24325150/"
+      "douban": ""
     },
     "a737e7159775": {
       "src": "media/books/a737e7159775.jpg",
@@ -3311,6 +3651,11 @@
       "src": "media/books/e2f55a0e4eef.jpg",
       "stem": "《人间词话》-王国维.jpg",
       "douban": "https://book.douban.com/subject/1203426/"
+    },
+    "b1b5ba942d16": {
+      "src": "media/books/b1b5ba942d16.jpg",
+      "stem": "《人间告白》-金鱼酱.jpg",
+      "douban": ""
     },
     "b0a3f3fb80f8": {
       "src": "media/books/b0a3f3fb80f8.jpg",
@@ -3352,11 +3697,6 @@
       "stem": "《人类简史：从动物到上帝》-尤瓦尔·赫拉利.jpg",
       "douban": "https://book.douban.com/subject/25985021/"
     },
-    "8ad9c70cf242": {
-      "src": "media/books/8ad9c70cf242.jpg",
-      "stem": "《人类简史：从动物到上帝》-尤瓦尔·赫拉利.jpg",
-      "douban": "https://book.douban.com/subject/25985021/"
-    },
     "f11fad66111a": {
       "src": "media/books/f11fad66111a.jpg",
       "stem": "《人类简史》-尤瓦尔·赫拉利.jpg",
@@ -3382,15 +3722,15 @@
       "stem": "《人脉是设计出来的》-张超.jpg",
       "douban": "https://book.douban.com/subject/6758610/"
     },
-    "0a9a0307f835": {
-      "src": "media/books/0a9a0307f835.jpg",
-      "stem": "《人人都是产品经理》-苏杰.jpg",
-      "douban": "https://book.douban.com/subject/4723970/"
-    },
     "5972e7c1a319": {
       "src": "media/books/5972e7c1a319.jpg",
       "stem": "《人生，不需要每一次都赢》-未知.jpg",
       "douban": "https://book.douban.com/subject/37898179/"
+    },
+    "35a3ade75339": {
+      "src": "media/books/35a3ade75339.jpg",
+      "stem": "《人生》-路遥.jpg",
+      "douban": ""
     },
     "24c375b1e068": {
       "src": "media/books/24c375b1e068.jpg",
@@ -3485,7 +3825,7 @@
     "1b6be44f1c37": {
       "src": "media/books/1b6be44f1c37.jpg",
       "stem": "《人月神话》-Frederick Brooks.jpg",
-      "douban": "https://book.douban.com/subject/36459444/"
+      "douban": ""
     },
     "c61dc7fecba6": {
       "src": "media/books/c61dc7fecba6.jpg",
@@ -3494,6 +3834,11 @@
     },
     "bf551879104f": {
       "src": "media/books/bf551879104f.jpg",
+      "stem": "《认知觉醒：开启自我改变的原动力》-周岭.jpg",
+      "douban": "https://book.douban.com/subject/35193035/"
+    },
+    "25d178ba6d3a": {
+      "src": "media/books/25d178ba6d3a.jpg",
       "stem": "《认知觉醒：开启自我改变的原动力》-周岭.jpg",
       "douban": "https://book.douban.com/subject/35193035/"
     },
@@ -3507,8 +3852,8 @@
       "stem": "《认知心理学》-罗伯特·索尔所.jpg",
       "douban": "https://book.douban.com/subject/38462750/"
     },
-    "5516e41800a5": {
-      "src": "media/books/5516e41800a5.jpg",
+    "d1409be9f53c": {
+      "src": "media/books/d1409be9f53c.jpg",
       "stem": "《认知行为疗法：基础与应用》-朱迪斯·贝克.jpg",
       "douban": "https://book.douban.com/subject/36815051/"
     },
@@ -3537,8 +3882,8 @@
       "stem": "《荣宝斋》-都梁.jpg",
       "douban": "https://book.douban.com/subject/3236977/"
     },
-    "f6da82395825": {
-      "src": "media/books/f6da82395825.jpg",
+    "075ca2c37918": {
+      "src": "media/books/075ca2c37918.jpg",
       "stem": "《荣格自传：回忆·梦·思考》-卡尔·荣格.jpg",
       "douban": "https://book.douban.com/subject/35088137/"
     },
@@ -3547,8 +3892,8 @@
       "stem": "《容斋随笔》-洪迈.jpg",
       "douban": "https://book.douban.com/subject/26426745/"
     },
-    "773d2a481b76": {
-      "src": "media/books/773d2a481b76.jpg",
+    "84c736ab4695": {
+      "src": "media/books/84c736ab4695.jpg",
       "stem": "《如果我们的语言是威士忌》-村上春树.jpg",
       "douban": "https://book.douban.com/subject/25743459/"
     },
@@ -3595,7 +3940,7 @@
     "3237dc904543": {
       "src": "media/books/3237dc904543.jpg",
       "stem": "《软件方法（上）：业务建模和需求》-潘加宇.jpg",
-      "douban": "https://book.douban.com/subject/25755508/"
+      "douban": ""
     },
     "ea563607dbe7": {
       "src": "media/books/ea563607dbe7.jpg",
@@ -3617,35 +3962,55 @@
       "stem": "《弱滋味》-林裕森.jpg",
       "douban": "https://book.douban.com/subject/24871688/"
     },
+    "92b17cb8335f": {
+      "src": "media/books/92b17cb8335f.jpg",
+      "stem": "《撒哈拉的故事》-三毛.jpg",
+      "douban": "https://book.douban.com/subject/1060068/"
+    },
     "2a8bac102771": {
       "src": "media/books/2a8bac102771.jpg",
       "stem": "《三车秘旨》-李西月.jpg",
       "douban": "https://book.douban.com/subject/4026608/"
     },
-    "cbc783798fff": {
-      "src": "media/books/cbc783798fff.jpg",
-      "stem": "《三体》-刘慈欣.jpg",
-      "douban": "https://book.douban.com/subject/2567698/"
+    "1c1aadbe75c8": {
+      "src": "media/books/1c1aadbe75c8.jpg",
+      "stem": "《三国演义》-罗贯中.jpg",
+      "douban": ""
     },
     "6721fb8ec3b6": {
       "src": "media/books/6721fb8ec3b6.jpg",
       "stem": "《球状闪电》-刘慈欣.jpg",
       "douban": "https://book.douban.com/subject/26856061/"
     },
+    "3155a9f0d828": {
+      "src": "media/books/3155a9f0d828.jpg",
+      "stem": "《杀死一只知更鸟》-哈珀·李.jpg",
+      "douban": "https://book.douban.com/subject/26879778/"
+    },
     "cb66d212effe": {
       "src": "media/books/cb66d212effe.jpg",
       "stem": "《莎士比亚全集》-威廉·莎士比亚.jpg",
       "douban": "https://book.douban.com/subject/26436991/"
+    },
+    "6205fee0ea07": {
+      "src": "media/books/6205fee0ea07.jpg",
+      "stem": "《山》-刘慈欣.jpg",
+      "douban": ""
     },
     "e79443c512ff": {
       "src": "media/books/e79443c512ff.jpg",
       "stem": "《山海经》-于江山.jpg",
       "douban": "https://book.douban.com/subject/36315215/"
     },
-    "bd97534d9396": {
-      "src": "media/books/bd97534d9396.jpg",
-      "stem": "《闪电增肌》-仰望尾迹云.jpg",
-      "douban": "https://book.douban.com/subject/37501426/"
+    "3cb5d0911fde": {
+      "src": "media/books/3cb5d0911fde.jpg",
+      "stem": "《山河民众之学》-张承志.jpg",
+      "douban": "https://book.douban.com/subject/38407012/"
+    },
+    "eebf988fad27": {
+      "src": "media/books/eebf988fad27.jpg",
+      "stem": "《山间游乐场（全两册）》-杨凯芩.jpg",
+      "douban": "https://book.douban.com/subject/37890589/"
     },
     "feb9ec274fdd": {
       "src": "media/books/feb9ec274fdd.jpg",
@@ -3662,18 +4027,33 @@
       "stem": "《熵减：华为活力之源》-华为大学.jpg",
       "douban": "https://book.douban.com/subject/34460484/"
     },
+    "8138f53da176": {
+      "src": "media/books/8138f53da176.jpg",
+      "stem": "《上帝掷骰子吗》-曹天元.jpg",
+      "douban": "https://book.douban.com/subject/1467022/"
+    },
+    "7f0e4961b4f0": {
+      "src": "media/books/7f0e4961b4f0.jpg",
+      "stem": "《上学记》-何兆武等.jpg",
+      "douban": "https://book.douban.com/subject/1859140/"
+    },
     "2cc286ceb02c": {
       "src": "media/books/2cc286ceb02c.jpg",
       "stem": "《上瘾》-尼尔·艾亚尔.jpg",
       "douban": "https://book.douban.com/subject/27030507/"
+    },
+    "4e254826dafe": {
+      "src": "media/books/4e254826dafe.jpg",
+      "stem": "《烧纸》-李沧东.jpg",
+      "douban": "https://book.douban.com/subject/37281710/"
     },
     "fe1291572d11": {
       "src": "media/books/fe1291572d11.jpg",
       "stem": "《少年维特之烦恼》-歌德.jpg",
       "douban": "https://book.douban.com/subject/2221902/"
     },
-    "f7b9f1113c41": {
-      "src": "media/books/f7b9f1113c41.jpg",
+    "4972d184ce8b": {
+      "src": "media/books/4972d184ce8b.jpg",
       "stem": "《少有人走的路：心智成熟的旅程》-M.斯科特·派克.jpg",
       "douban": "https://book.douban.com/subject/1775691/"
     },
@@ -3696,6 +4076,11 @@
       "src": "media/books/1017d185b69c.jpg",
       "stem": "《设计数据密集型应用》-马丁·克莱普曼.jpg",
       "douban": "https://book.douban.com/subject/27154352/"
+    },
+    "34c2ff2ff776": {
+      "src": "media/books/34c2ff2ff776.jpg",
+      "stem": "《设计中的设计》-原研哉.jpg",
+      "douban": "https://book.douban.com/subject/1941558/"
     },
     "80b8dd39a975": {
       "src": "media/books/80b8dd39a975.jpg",
@@ -3727,10 +4112,20 @@
       "stem": "《社会学概论》-郑杭生.jpg",
       "douban": "https://book.douban.com/subject/30430909/"
     },
+    "5a6ebaf5f250": {
+      "src": "media/books/5a6ebaf5f250.jpg",
+      "stem": "《社会作为判决》-迪迪埃·埃里蓬.jpg",
+      "douban": "https://book.douban.com/subject/38210721/"
+    },
     "fdbfffe7f206": {
       "src": "media/books/fdbfffe7f206.jpg",
       "stem": "《社交天性：人类社交的三大驱动力》-马修·利伯曼 贾拥民.jpg",
       "douban": "https://book.douban.com/subject/26806961/"
+    },
+    "449dc1760fdf": {
+      "src": "media/books/449dc1760fdf.jpg",
+      "stem": "《涉过意识之流》-杜布拉夫卡·乌格雷西奇.jpg",
+      "douban": "https://book.douban.com/subject/37455862/"
     },
     "df82b755ee84": {
       "src": "media/books/df82b755ee84.jpg",
@@ -3769,6 +4164,11 @@
     },
     "bb4d4243dc4b": {
       "src": "media/books/bb4d4243dc4b.jpg",
+      "stem": "《深度工作》-卡尔·纽波特.jpg",
+      "douban": "https://book.douban.com/subject/27056409/"
+    },
+    "09f4146a481a": {
+      "src": "media/books/09f4146a481a.jpg",
       "stem": "《深度工作》-卡尔·纽波特.jpg",
       "douban": "https://book.douban.com/subject/27056409/"
     },
@@ -3842,18 +4242,23 @@
       "stem": "《生活在裂隙》-立雯.jpg",
       "douban": "https://book.douban.com/subject/35268560/"
     },
-    "d998d9122a93": {
-      "src": "media/books/d998d9122a93.jpg",
+    "7700df16b5e6": {
+      "src": "media/books/7700df16b5e6.jpg",
       "stem": "《生命3.0》-迈克斯·泰格马克.jpg",
       "douban": "https://book.douban.com/subject/30262617/"
+    },
+    "ab8950d80c63": {
+      "src": "media/books/ab8950d80c63.jpg",
+      "stem": "《生命的灿烂之书》-哈罗德·布鲁姆.jpg",
+      "douban": "https://book.douban.com/subject/37650721/"
     },
     "79ce22e284f6": {
       "src": "media/books/79ce22e284f6.jpg",
       "stem": "《生命的重建》-露易丝·海 谢丽尔·理查森.jpg",
       "douban": "https://book.douban.com/subject/1105890/"
     },
-    "1f3da5993642": {
-      "src": "media/books/1f3da5993642.jpg",
+    "859070ef715f": {
+      "src": "media/books/859070ef715f.jpg",
       "stem": "《生命是什么》-薛定谔.jpg",
       "douban": "https://book.douban.com/subject/1317485/"
     },
@@ -3862,10 +4267,15 @@
       "stem": "《生命周期投资法》-艾尔斯&纳莱巴夫.jpg",
       "douban": "https://book.douban.com/subject/27093897/"
     },
+    "cabb19153816": {
+      "src": "media/books/cabb19153816.jpg",
+      "stem": "《生死疲劳》-莫言.jpg",
+      "douban": "https://book.douban.com/subject/35587028/"
+    },
     "67bec6f3aed7": {
       "src": "media/books/67bec6f3aed7.jpg",
       "stem": "《声律启蒙》-车万育.jpg",
-      "douban": "https://book.douban.com/subject/26864166/"
+      "douban": ""
     },
     "50399c7652ff": {
       "src": "media/books/50399c7652ff.jpg",
@@ -3877,6 +4287,11 @@
       "stem": "《失落的致富经典》-华莱士·沃特尔斯.jpg",
       "douban": "https://book.douban.com/subject/3513006/"
     },
+    "f164ec7af34c": {
+      "src": "media/books/f164ec7af34c.jpg",
+      "stem": "《诗的开端》-张定浩.jpg",
+      "douban": "https://book.douban.com/subject/37336937/"
+    },
     "5bd4332539d0": {
       "src": "media/books/5bd4332539d0.jpg",
       "stem": "《诗经》-佚名.jpg",
@@ -3886,11 +4301,6 @@
       "src": "media/books/04b1c55aa95e.jpg",
       "stem": "《施瓦辛格健身全书》-阿诺德·施瓦辛格.jpg",
       "douban": "https://book.douban.com/subject/7067916/"
-    },
-    "3416daa129ae": {
-      "src": "media/books/3416daa129ae.jpg",
-      "stem": "《十分钟冥想》-安迪·普迪科姆.jpg",
-      "douban": "https://book.douban.com/subject/34888157/"
     },
     "e0fbbb6c7822": {
       "src": "media/books/e0fbbb6c7822.jpg",
@@ -3917,20 +4327,10 @@
       "stem": "《时间简史》-史蒂芬·霍金.jpg",
       "douban": "https://book.douban.com/subject/1034282/"
     },
-    "607e912115a3": {
-      "src": "media/books/607e912115a3.jpg",
+    "328bc537a0bc": {
+      "src": "media/books/328bc537a0bc.jpg",
       "stem": "《食话食说》-谢天.jpg",
       "douban": "https://book.douban.com/subject/26602638/"
-    },
-    "04bd64c2b6a7": {
-      "src": "media/books/04bd64c2b6a7.jpg",
-      "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森.jpg",
-      "douban": "https://book.douban.com/subject/6798611/"
-    },
-    "dbd79ff6359a": {
-      "src": "media/books/dbd79ff6359a.jpg",
-      "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森.jpg",
-      "douban": "https://book.douban.com/subject/6798611/"
     },
     "cbd6714a7636": {
       "src": "media/books/cbd6714a7636.jpg",
@@ -3946,6 +4346,11 @@
       "src": "media/books/58e289485ffc.jpg",
       "stem": "《世间生活：冯骥才生活散文精选》-冯骥才.jpg",
       "douban": "https://book.douban.com/subject/34743027/"
+    },
+    "9d005f95c2c0": {
+      "src": "media/books/9d005f95c2c0.jpg",
+      "stem": "《世界诞生之日》-厄休拉·勒古恩.jpg",
+      "douban": "https://book.douban.com/subject/38552193/"
     },
     "54222e3ef176": {
       "src": "media/books/54222e3ef176.jpg",
@@ -3977,11 +4382,6 @@
       "stem": "《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊.jpg",
       "douban": "https://book.douban.com/subject/35655701/"
     },
-    "837025fe8f62": {
-      "src": "media/books/837025fe8f62.jpg",
-      "stem": "《世界是什么》-卡尔·萨根.jpg",
-      "douban": "https://book.douban.com/subject/34926621/"
-    },
     "d3f9d6289f50": {
       "src": "media/books/d3f9d6289f50.jpg",
       "stem": "《世界喧嚣，我很好》-梁实秋.jpg",
@@ -4012,6 +4412,11 @@
       "stem": "《视觉思维》-郑珍好.jpg",
       "douban": "https://book.douban.com/subject/1626948/"
     },
+    "e75d32a190dd": {
+      "src": "media/books/e75d32a190dd.jpg",
+      "stem": "《收留》-克莱尔·吉根.jpg",
+      "douban": "https://book.douban.com/subject/37835911/"
+    },
     "e5a3ca069860": {
       "src": "media/books/e5a3ca069860.jpg",
       "stem": "《手把手教你读财报》-唐朝.jpg",
@@ -4032,6 +4437,11 @@
       "stem": "《狩猎财富：沈南鹏向左，熊晓鸽向右》-梁素娟.jpg",
       "douban": "https://book.douban.com/subject/3863681/"
     },
+    "60a6fe1025d2": {
+      "src": "media/books/60a6fe1025d2.jpg",
+      "stem": "《书的形式》-扬·奇肖尔德.jpg",
+      "douban": "https://book.douban.com/subject/38431581/"
+    },
     "427cfe10b78f": {
       "src": "media/books/427cfe10b78f.jpg",
       "stem": "《鼠疫》-加缪.jpg",
@@ -4045,7 +4455,7 @@
     "17cf08791047": {
       "src": "media/books/17cf08791047.jpg",
       "stem": "《数据密集型应用系统设计》-Martin Kleppmann.jpg",
-      "douban": "https://book.douban.com/subject/38665651/"
+      "douban": ""
     },
     "6577b0fadbca": {
       "src": "media/books/6577b0fadbca.jpg",
@@ -4062,6 +4472,11 @@
       "stem": "《数学觉醒：学会更清晰地思考》-戴维·贝西.jpg",
       "douban": "https://book.douban.com/subject/38368705/"
     },
+    "308110ba7357": {
+      "src": "media/books/308110ba7357.jpg",
+      "stem": "《数学觉醒》-戴维·贝西.jpg",
+      "douban": "https://book.douban.com/subject/38368705/"
+    },
     "b1b00e59018e": {
       "src": "media/books/b1b00e59018e.jpg",
       "stem": "《数字政府2.0》-张建锋.jpg",
@@ -4076,6 +4491,11 @@
       "src": "media/books/56b9c711ad38.jpg",
       "stem": "《双城记》-查尔斯·狄更斯.jpg",
       "douban": "https://book.douban.com/subject/26915894/"
+    },
+    "a8069ee087bb": {
+      "src": "media/books/a8069ee087bb.jpg",
+      "stem": "《双天至尊》-马家辉.jpg",
+      "douban": "https://book.douban.com/subject/38395128/"
     },
     "47917af3e2dd": {
       "src": "media/books/47917af3e2dd.jpg",
@@ -4096,11 +4516,6 @@
       "src": "media/books/e0c8de2c44bf.jpg",
       "stem": "《丝绸之路：一部全新的世界史》-彼得·弗兰科潘.jpg",
       "douban": "https://book.douban.com/subject/26853835/"
-    },
-    "945e913e390d": {
-      "src": "media/books/945e913e390d.jpg",
-      "stem": "《思辨与立场》-理查德·保罗.jpg",
-      "douban": "https://book.douban.com/subject/26872634/"
     },
     "67bfa2261f98": {
       "src": "media/books/67bfa2261f98.jpg",
@@ -4167,6 +4582,16 @@
       "stem": "《斯坦福大学人生设计课》-常青笔记（下）.jpg",
       "douban": "https://book.douban.com/subject/27601926/"
     },
+    "75463ef1ee46": {
+      "src": "media/books/75463ef1ee46.jpg",
+      "stem": "《斯通纳》-约翰·威廉斯.jpg",
+      "douban": "https://book.douban.com/subject/26425831/"
+    },
+    "48e2792ee658": {
+      "src": "media/books/48e2792ee658.jpg",
+      "stem": "《死亡之前的十五秒》-榊林铭.jpg",
+      "douban": "https://book.douban.com/subject/37444748/"
+    },
     "c341c1a947dd": {
       "src": "media/books/c341c1a947dd.jpg",
       "stem": "《四季之歌：梭罗日记选（梭罗文集）》-亨利·戴维·梭罗.jpg",
@@ -4177,8 +4602,8 @@
       "stem": "《四库全书总目提要》-纪昀.jpg",
       "douban": "https://book.douban.com/subject/2191477/"
     },
-    "d3a2d9db08a2": {
-      "src": "media/books/d3a2d9db08a2.jpg",
+    "731281d9b45c": {
+      "src": "media/books/731281d9b45c.jpg",
       "stem": "《四世同堂》-老舍.jpg",
       "douban": "https://book.douban.com/subject/3183775/"
     },
@@ -4217,6 +4642,11 @@
       "stem": "《苏东坡全传》-秦晓.jpg",
       "douban": "https://book.douban.com/subject/35622832/"
     },
+    "b66ff98b7512": {
+      "src": "media/books/b66ff98b7512.jpg",
+      "stem": "《苏菲的世界》-乔斯坦·贾德.jpg",
+      "douban": "https://book.douban.com/subject/27172839/"
+    },
     "c732d203a19a": {
       "src": "media/books/c732d203a19a.jpg",
       "stem": "《苏格拉底》-色诺芬.jpg",
@@ -4227,8 +4657,8 @@
       "stem": "《苏轼传》-王水照 崔铭.jpg",
       "douban": "https://book.douban.com/subject/33372437/"
     },
-    "f8700c55f679": {
-      "src": "media/books/f8700c55f679.jpg",
+    "f876b8be83a2": {
+      "src": "media/books/f876b8be83a2.jpg",
       "stem": "《苏轼词集》-苏轼.jpg",
       "douban": "https://book.douban.com/subject/3993392/"
     },
@@ -4236,6 +4666,11 @@
       "src": "media/books/0336126f788c.jpg",
       "stem": "《素女经》-佚名.jpg",
       "douban": "https://book.douban.com/subject/25902105/"
+    },
+    "261ad3064e56": {
+      "src": "media/books/261ad3064e56.jpg",
+      "stem": "《素水》-安妮·卡森.jpg",
+      "douban": "https://book.douban.com/subject/37434517/"
     },
     "105e9c9689cd": {
       "src": "media/books/105e9c9689cd.jpg",
@@ -4252,8 +4687,38 @@
       "stem": "《孙子兵法》-华杉.jpg",
       "douban": "https://book.douban.com/subject/26917969/"
     },
-    "f7a4d9d6685e": {
-      "src": "media/books/f7a4d9d6685e.jpg",
+    "7aa2065999ce": {
+      "src": "media/books/7aa2065999ce.jpg",
+      "stem": "《榫卯》-刘妍.jpg",
+      "douban": "https://book.douban.com/subject/37383495/"
+    },
+    "e03286de8f16": {
+      "src": "media/books/e03286de8f16.jpg",
+      "stem": "《她的病痛，总被当作幻觉》-伊丽莎白·科曼.jpg",
+      "douban": "https://book.douban.com/subject/37506652/"
+    },
+    "07dd395df0b0": {
+      "src": "media/books/07dd395df0b0.jpg",
+      "stem": "《她和她的决心》-东来.jpg",
+      "douban": "https://book.douban.com/subject/38178826/"
+    },
+    "dae22b31c8a9": {
+      "src": "media/books/dae22b31c8a9.jpg",
+      "stem": "《她们的西南联大岁月》-郑绩.jpg",
+      "douban": "https://book.douban.com/subject/37897740/"
+    },
+    "3aabda88a0dc": {
+      "src": "media/books/3aabda88a0dc.jpg",
+      "stem": "《苔藓图鉴》-张力.jpg",
+      "douban": "https://book.douban.com/subject/37799927/"
+    },
+    "cd6753bdd708": {
+      "src": "media/books/cd6753bdd708.jpg",
+      "stem": "《太白金星有点烦》-马伯庸.jpg",
+      "douban": "https://book.douban.com/subject/36328704/"
+    },
+    "35ce0155bb55": {
+      "src": "media/books/35ce0155bb55.jpg",
       "stem": "《太傻天书》-太傻.jpg",
       "douban": "https://book.douban.com/subject/6794015/"
     },
@@ -4271,6 +4736,11 @@
       "src": "media/books/e8a83a5f5f1d.jpg",
       "stem": "《泰阿泰德篇》-柏拉图.jpg",
       "douban": "https://book.douban.com/subject/26907949/"
+    },
+    "9b61bbd97137": {
+      "src": "media/books/9b61bbd97137.jpg",
+      "stem": "《坍塌》-胡迁.jpg",
+      "douban": "https://book.douban.com/subject/38218956/"
     },
     "f5a496b222d6": {
       "src": "media/books/f5a496b222d6.jpg",
@@ -4312,10 +4782,10 @@
       "stem": "《韬晦术》-未知.jpg",
       "douban": "https://book.douban.com/subject/1044854/"
     },
-    "47af7f67feef": {
-      "src": "media/books/47af7f67feef.jpg",
-      "stem": "《逃不开的经济周期》-拉斯·特维德.jpg",
-      "douban": "https://book.douban.com/subject/20272113/"
+    "9c7f7e59c7f1": {
+      "src": "media/books/9c7f7e59c7f1.jpg",
+      "stem": "《藤子 · F · 不二雄奇想故事集》-藤子·F·不二雄.jpg",
+      "douban": "https://book.douban.com/subject/38202508/"
     },
     "64cebd26cd74": {
       "src": "media/books/64cebd26cd74.jpg",
@@ -4332,15 +4802,10 @@
       "stem": "《天地中和》-北京市文物局.jpg",
       "douban": "https://book.douban.com/subject/36315838/"
     },
-    "59f10b967363": {
-      "src": "media/books/59f10b967363.jpg",
-      "stem": "《天空不设限》-杰夫·霍金斯.jpg",
-      "douban": "https://book.douban.com/subject/37356655/"
-    },
-    "149e9c762a23": {
-      "src": "media/books/149e9c762a23.jpg",
-      "stem": "《天生就会跑》-克里斯托弗·麦克杜格尔.jpg",
-      "douban": "https://book.douban.com/subject/11542577/"
+    "b523f7cedc9c": {
+      "src": "media/books/b523f7cedc9c.jpg",
+      "stem": "《天色已晚》-克莱尔·吉根.jpg",
+      "douban": "https://book.douban.com/subject/37890167/"
     },
     "5cca82aee3d4": {
       "src": "media/books/5cca82aee3d4.jpg",
@@ -4372,10 +4837,20 @@
       "stem": "《痛并快乐着》-白岩松.jpg",
       "douban": "https://book.douban.com/subject/5404058/"
     },
+    "4d25a29a0a70": {
+      "src": "media/books/4d25a29a0a70.jpg",
+      "stem": "《投资的纪律》-朱宝.jpg",
+      "douban": ""
+    },
     "ce9fcb2246b3": {
       "src": "media/books/ce9fcb2246b3.jpg",
       "stem": "《投资第1课》-孟岩.jpg",
       "douban": "https://book.douban.com/subject/36295222/"
+    },
+    "270867b4d48f": {
+      "src": "media/books/270867b4d48f.jpg",
+      "stem": "《投资中，我相信的事》-孟岩.jpg",
+      "douban": "https://book.douban.com/subject/38394684/"
     },
     "f71188b1340c": {
       "src": "media/books/f71188b1340c.jpg",
@@ -4400,10 +4875,10 @@
     "6fd675ee8b87": {
       "src": "media/books/6fd675ee8b87.jpg",
       "stem": "《突破平面Photoshop+AIGC摄影与修图剖析》-未知.jpg",
-      "douban": "https://book.douban.com/subject/37080985/"
+      "douban": ""
     },
-    "e991574bee78": {
-      "src": "media/books/e991574bee78.jpg",
+    "7cf070ffdd39": {
+      "src": "media/books/7cf070ffdd39.jpg",
       "stem": "《突然就走到了西藏》-陈坤.jpg",
       "douban": "https://book.douban.com/subject/7064313/"
     },
@@ -4412,15 +4887,15 @@
       "stem": "《图解男性中医养生》-高鹏翔.jpg",
       "douban": "https://book.douban.com/subject/3619874/"
     },
-    "633c3465e0b5": {
-      "src": "media/books/633c3465e0b5.jpg",
+    "82cec4b235fb": {
+      "src": "media/books/82cec4b235fb.jpg",
       "stem": "《图解易经（白话图解速断版）》-高永平.jpg",
       "douban": "https://book.douban.com/subject/10550515/"
     },
     "5e922781b3cc": {
       "src": "media/books/5e922781b3cc.jpg",
       "stem": "《图说北京古城变迁史》-岳升阳.jpg",
-      "douban": "https://book.douban.com/subject/36157389/"
+      "douban": ""
     },
     "f9a391a663d6": {
       "src": "media/books/f9a391a663d6.jpg",
@@ -4432,15 +4907,15 @@
       "stem": "《徒步百科：户外徒步实战指南》-未知.jpg",
       "douban": "https://book.douban.com/subject/37536789/"
     },
-    "cc7d49180f23": {
-      "src": "media/books/cc7d49180f23.jpg",
-      "stem": "《推开红酒的门》-王胜寒.jpg",
-      "douban": "https://book.douban.com/subject/35300454/"
-    },
     "626a1d8f2748": {
       "src": "media/books/626a1d8f2748.jpg",
       "stem": "《推开红酒的门》-王胜寒.jpg",
       "douban": "https://book.douban.com/subject/35300454/"
+    },
+    "f25247287181": {
+      "src": "media/books/f25247287181.jpg",
+      "stem": "《托尔斯泰小传》-安德烈·佐林.jpg",
+      "douban": "https://book.douban.com/subject/37941320/"
     },
     "00b07ed2ccad": {
       "src": "media/books/00b07ed2ccad.jpg",
@@ -4482,10 +4957,20 @@
       "stem": "《万历十五年》-黄仁宇.jpg",
       "douban": "https://book.douban.com/subject/1041482/"
     },
-    "6e03a5675384": {
-      "src": "media/books/6e03a5675384.jpg",
+    "d01dc9654475": {
+      "src": "media/books/d01dc9654475.jpg",
+      "stem": "《万王之王》-雷沙德·卡普希钦斯基.jpg",
+      "douban": "https://book.douban.com/subject/38574975/"
+    },
+    "3f27f113625b": {
+      "src": "media/books/3f27f113625b.jpg",
       "stem": "《万物·生命：当代北京的养生》-冯珠娣.jpg",
       "douban": "https://book.douban.com/subject/33411305/"
+    },
+    "323cf308a2be": {
+      "src": "media/books/323cf308a2be.jpg",
+      "stem": "《万延元年的足球队》-大江健三郎.jpg",
+      "douban": "https://book.douban.com/subject/1062476/"
     },
     "72d6819be42c": {
       "src": "media/books/72d6819be42c.jpg",
@@ -4522,8 +5007,8 @@
       "stem": "《微服务架构设计模式》-Chris Richardson.jpg",
       "douban": "https://book.douban.com/subject/33425123/"
     },
-    "5b19342d856e": {
-      "src": "media/books/5b19342d856e.jpg",
+    "1ac472f0ba63": {
+      "src": "media/books/1ac472f0ba63.jpg",
       "stem": "《微服务治理：体系、架构及实践》-李鑫.jpg",
       "douban": "https://book.douban.com/subject/35092430/"
     },
@@ -4536,11 +5021,6 @@
       "src": "media/books/20635c443791.jpg",
       "stem": "《微信小程序入门指南》-知晓程序.jpg",
       "douban": "https://book.douban.com/subject/27060677/"
-    },
-    "3680f230f36b": {
-      "src": "media/books/3680f230f36b.jpg",
-      "stem": "《微醺正好：葡萄酒的时光》-苏雅.jpg",
-      "douban": "https://book.douban.com/subject/26364780/"
     },
     "d8daa058e34c": {
       "src": "media/books/d8daa058e34c.jpg",
@@ -4577,6 +5057,11 @@
       "stem": "《伟大的人物》-戴尔·卡耐基.jpg",
       "douban": "https://book.douban.com/subject/1490613/"
     },
+    "f43c6e79c7d1": {
+      "src": "media/books/f43c6e79c7d1.jpg",
+      "stem": "《为父则刚》-杨雨坤.jpg",
+      "douban": "https://book.douban.com/subject/38491107/"
+    },
     "94371d386f1a": {
       "src": "media/books/94371d386f1a.jpg",
       "stem": "《为什么睡不着：睡眠如何决定你的激素与寿命》-马修·沃克.jpg",
@@ -4607,10 +5092,10 @@
       "stem": "《未来学校：重新定义教育》-朱永新.jpg",
       "douban": "https://book.douban.com/subject/33463980/"
     },
-    "d87c575f75a3": {
-      "src": "media/books/d87c575f75a3.jpg",
+    "8335a67c3365": {
+      "src": "media/books/8335a67c3365.jpg",
       "stem": "《味道的历史》-保罗·弗里德曼.jpg",
-      "douban": "https://book.douban.com/subject/26596235/"
+      "douban": ""
     },
     "4c8f37e0a89e": {
       "src": "media/books/4c8f37e0a89e.jpg",
@@ -4621,6 +5106,11 @@
       "src": "media/books/f1979c4d1776.jpg",
       "stem": "《魏斯曼的演讲大师课（全三册）》-杰瑞·魏斯曼.jpg",
       "douban": "https://book.douban.com/subject/34999695/"
+    },
+    "fa0ae0f21550": {
+      "src": "media/books/fa0ae0f21550.jpg",
+      "stem": "《温柔的讲述者》-奥尔加·托卡尔丘克.jpg",
+      "douban": "https://book.douban.com/subject/37447239/"
     },
     "fd2df03c0b58": {
       "src": "media/books/fd2df03c0b58.jpg",
@@ -4672,6 +5162,11 @@
       "stem": "《我的爱情观》-李银河.jpg",
       "douban": "https://book.douban.com/subject/36505984/"
     },
+    "6afcfaed02d7": {
+      "src": "media/books/6afcfaed02d7.jpg",
+      "stem": "《我的奥兰多》-弗吉尼亚·伍尔夫等.jpg",
+      "douban": "https://book.douban.com/subject/38644515/"
+    },
     "7c636f4ae7cd": {
       "src": "media/books/7c636f4ae7cd.jpg",
       "stem": "《我的第一本人生规划手册》-柏永辉.jpg",
@@ -4682,10 +5177,10 @@
       "stem": "《我的读书方法》-老舍.jpg",
       "douban": "https://book.douban.com/subject/35413565/"
     },
-    "12fda22eb5db": {
-      "src": "media/books/12fda22eb5db.jpg",
-      "stem": "《我的经验与教训》-苏世民.jpg",
-      "douban": "https://book.douban.com/subject/34952676/"
+    "b0ed9a61160b": {
+      "src": "media/books/b0ed9a61160b.jpg",
+      "stem": "《我的风暴，我的庇护所》-阿兰达蒂·洛伊.jpg",
+      "douban": "https://book.douban.com/subject/38901091/"
     },
     "1ce0dfc323b4": {
       "src": "media/books/1ce0dfc323b4.jpg",
@@ -4697,6 +5192,11 @@
       "stem": "《我的空姐生涯》-李若狐.jpg",
       "douban": "https://book.douban.com/subject/30335725/"
     },
+    "b0fd0ae5fc5e": {
+      "src": "media/books/b0fd0ae5fc5e.jpg",
+      "stem": "《我的名字叫红》-奥尔罕·帕慕克.jpg",
+      "douban": "https://book.douban.com/subject/1851385/"
+    },
     "4f2aa3a1beb1": {
       "src": "media/books/4f2aa3a1beb1.jpg",
       "stem": "《我的天才女友》-埃莱娜·费兰特.jpg",
@@ -4706,11 +5206,6 @@
       "src": "media/books/dde643480130.jpg",
       "stem": "《我的职业是小说家》-村上春树.jpg",
       "douban": "https://book.douban.com/subject/26889236/"
-    },
-    "a0c6498c6b8d": {
-      "src": "media/books/a0c6498c6b8d.jpg",
-      "stem": "《我的最后一本减肥书》-仰望尾迹云.jpg",
-      "douban": "https://book.douban.com/subject/36103172/"
     },
     "4d51499061d3": {
       "src": "media/books/4d51499061d3.jpg",
@@ -4722,10 +5217,20 @@
       "stem": "《我看见的世界》-李飞飞.jpg",
       "douban": "https://book.douban.com/subject/36672955/"
     },
+    "2f597985ce73": {
+      "src": "media/books/2f597985ce73.jpg",
+      "stem": "《我恋禾谷》-玉珍.jpg",
+      "douban": "https://book.douban.com/subject/37819327/"
+    },
     "6df81c2f77e6": {
       "src": "media/books/6df81c2f77e6.jpg",
       "stem": "《我们还能获得幸福吗？》-伯特兰·罗素.jpg",
       "douban": "https://book.douban.com/subject/37107574/"
+    },
+    "1a759afab004": {
+      "src": "media/books/1a759afab004.jpg",
+      "stem": "《我们如何理解这个世界》-齐格蒙特·鲍曼等.jpg",
+      "douban": "https://book.douban.com/subject/37930972/"
     },
     "6c7d28ce8493": {
       "src": "media/books/6c7d28ce8493.jpg",
@@ -4747,20 +5252,35 @@
       "stem": "《我所相信的生活》-伯特兰·罗素.jpg",
       "douban": "https://book.douban.com/subject/38408805/"
     },
+    "5871b0d6dab2": {
+      "src": "media/books/5871b0d6dab2.jpg",
+      "stem": "《我要做好孩子》-黄蓓佳.jpg",
+      "douban": "https://book.douban.com/subject/1115397/"
+    },
     "f52ce7b29de3": {
       "src": "media/books/f52ce7b29de3.jpg",
       "stem": "《我与地坛》-史铁生.jpg",
       "douban": "https://book.douban.com/subject/5910656/"
+    },
+    "f8e608db9dc6": {
+      "src": "media/books/f8e608db9dc6.jpg",
+      "stem": "《我在电诈园区当卧底》-没药花园.jpg",
+      "douban": "https://book.douban.com/subject/39001999/"
     },
     "659651cb4ffa": {
       "src": "media/books/659651cb4ffa.jpg",
       "stem": "《我在精神病院抗抑郁》-左灯.jpg",
       "douban": "https://book.douban.com/subject/30449449/"
     },
-    "6042d499181d": {
-      "src": "media/books/6042d499181d.jpg",
+    "1972e704b63b": {
+      "src": "media/books/1972e704b63b.jpg",
       "stem": "《我在印度的701天》-郭菲.jpg",
       "douban": "https://book.douban.com/subject/30177716/"
+    },
+    "fe23ade69d54": {
+      "src": "media/books/fe23ade69d54.jpg",
+      "stem": "《我住长江尾》-段志强.jpg",
+      "douban": "https://book.douban.com/subject/38590318/"
     },
     "f8b25000dc4d": {
       "src": "media/books/f8b25000dc4d.jpg",
@@ -4782,8 +5302,8 @@
       "stem": "《无年龄的人：一个人类学家对自我、时间与意义的研究》-莎朗·考夫曼.jpg",
       "douban": "https://book.douban.com/subject/38603049/"
     },
-    "4d10ca806f9a": {
-      "src": "media/books/4d10ca806f9a.jpg",
+    "65e4a477aba7": {
+      "src": "media/books/65e4a477aba7.jpg",
       "stem": "《无啤不欢：100款世界好啤酒》-赵云志 尹毅.jpg",
       "douban": "https://book.douban.com/subject/30146748/"
     },
@@ -4792,8 +5312,18 @@
       "stem": "《无穷的开始》-戴维·多伊奇.jpg",
       "douban": "https://book.douban.com/subject/26184242/"
     },
+    "74131a037fdc": {
+      "src": "media/books/74131a037fdc.jpg",
+      "stem": "《无人观看》-刘天昭.jpg",
+      "douban": "https://book.douban.com/subject/38591073/"
+    },
     "59551d147c4d": {
       "src": "media/books/59551d147c4d.jpg",
+      "stem": "《无伤跑法》-戴剑松.jpg",
+      "douban": "https://book.douban.com/subject/30394949/"
+    },
+    "3722ad3ad920": {
+      "src": "media/books/3722ad3ad920.jpg",
       "stem": "《无伤跑法》-戴剑松.jpg",
       "douban": "https://book.douban.com/subject/30394949/"
     },
@@ -4862,10 +5392,20 @@
       "stem": "《西山永定河——血脉根基》-吴文涛.jpg",
       "douban": "https://book.douban.com/subject/36977175/"
     },
+    "2d5499e728a0": {
+      "src": "media/books/2d5499e728a0.jpg",
+      "stem": "《西塔》-宋念申.jpg",
+      "douban": "https://book.douban.com/subject/38067357/"
+    },
     "9ff80438ede8": {
       "src": "media/books/9ff80438ede8.jpg",
       "stem": "《西西弗神话》-阿尔贝·加缪.jpg",
       "douban": "https://book.douban.com/subject/35271657/"
+    },
+    "9fd406f27724": {
+      "src": "media/books/9fd406f27724.jpg",
+      "stem": "《西游记》-吴承恩.jpg",
+      "douban": ""
     },
     "46335bc006e3": {
       "src": "media/books/46335bc006e3.jpg",
@@ -4882,25 +5422,35 @@
       "stem": "《习惯的力量》-查尔斯·杜希格.jpg",
       "douban": "https://book.douban.com/subject/27045616/"
     },
-    "1594aad069c9": {
-      "src": "media/books/1594aad069c9.jpg",
+    "847e105c639c": {
+      "src": "media/books/847e105c639c.jpg",
+      "stem": "《戏外之戏》-吴存存.jpg",
+      "douban": "https://book.douban.com/subject/38196503/"
+    },
+    "a30ac0cd5060": {
+      "src": "media/books/a30ac0cd5060.jpg",
       "stem": "《系统思考》-丹尼斯·舍伍德.jpg",
       "douban": "https://book.douban.com/subject/1156866/"
     },
     "ca7a52e68675": {
       "src": "media/books/ca7a52e68675.jpg",
       "stem": "《系统之美》-德内拉·梅多斯.jpg",
-      "douban": "https://book.douban.com/subject/11528220/"
+      "douban": "https://book.douban.com/subject/36675575/"
     },
     "879ef7abab0d": {
       "src": "media/books/879ef7abab0d.jpg",
       "stem": "《系统之美》-德内拉·梅多斯.jpg",
-      "douban": "https://book.douban.com/subject/11528220/"
+      "douban": "https://book.douban.com/subject/36675575/"
+    },
+    "ea79cd52b174": {
+      "src": "media/books/ea79cd52b174.jpg",
+      "stem": "《系统之美》-德内拉·梅多斯.jpg",
+      "douban": "https://book.douban.com/subject/36675575/"
     },
     "fee23d2c0e4e": {
       "src": "media/books/fee23d2c0e4e.jpg",
       "stem": "《系统之美》-德内拉·梅多斯.jpg",
-      "douban": "https://book.douban.com/subject/11528220/"
+      "douban": "https://book.douban.com/subject/36675575/"
     },
     "77cab261b126": {
       "src": "media/books/77cab261b126.jpg",
@@ -4922,6 +5472,16 @@
       "stem": "《闲情偶寄》-李渔.jpg",
       "douban": "https://book.douban.com/subject/1007196/"
     },
+    "471f6313602f": {
+      "src": "media/books/471f6313602f.jpg",
+      "stem": "《闲暇时分的男人》-安妮·卡森.jpg",
+      "douban": "https://book.douban.com/subject/38929993/"
+    },
+    "f7d68ffcd118": {
+      "src": "media/books/f7d68ffcd118.jpg",
+      "stem": "《咸的玩笑》-刘震云.jpg",
+      "douban": "https://book.douban.com/subject/37833272/"
+    },
     "6c1a82f68e5b": {
       "src": "media/books/6c1a82f68e5b.jpg",
       "stem": "《显微镜下的大明》-马伯庸.jpg",
@@ -4931,6 +5491,11 @@
       "src": "media/books/9057a10ee78f.jpg",
       "stem": "《县中的孩子：中国县域教育生态》-林小英.jpg",
       "douban": "https://book.douban.com/subject/36407364/"
+    },
+    "e46785919215": {
+      "src": "media/books/e46785919215.jpg",
+      "stem": "《献给阿尔吉侬的花束》-丹尼尔·凯斯.jpg",
+      "douban": ""
     },
     "7d471c1032a0": {
       "src": "media/books/7d471c1032a0.jpg",
@@ -4951,6 +5516,16 @@
       "src": "media/books/7dcb90785695.jpg",
       "stem": "《象与骑象人》-乔纳森·海特.jpg",
       "douban": "https://book.douban.com/subject/3116096/"
+    },
+    "939a7b259ac0": {
+      "src": "media/books/939a7b259ac0.jpg",
+      "stem": "《像女孩那样丢球》-艾丽斯·玛丽恩·杨.jpg",
+      "douban": "https://book.douban.com/subject/37126780/"
+    },
+    "adf6406c7b8c": {
+      "src": "media/books/adf6406c7b8c.jpg",
+      "stem": "《消失的蜜蜂》-吕陈生.jpg",
+      "douban": "https://book.douban.com/subject/37897342/"
     },
     "7411174f136a": {
       "src": "media/books/7411174f136a.jpg",
@@ -4987,6 +5562,11 @@
       "stem": "《小狗钱钱》-博多·舍费尔.jpg",
       "douban": "https://book.douban.com/subject/35295592/"
     },
+    "bb86bc2398d8": {
+      "src": "media/books/bb86bc2398d8.jpg",
+      "stem": "《小家，越住越大》-逯薇.jpg",
+      "douban": "https://book.douban.com/subject/26775466/"
+    },
     "7eeec512352b": {
       "src": "media/books/7eeec512352b.jpg",
       "stem": "《小强升职记》-吴伯凡.jpg",
@@ -4997,10 +5577,25 @@
       "stem": "《小王子》-安托万·德·圣埃克苏佩里.jpg",
       "douban": "https://book.douban.com/subject/20443559/"
     },
+    "17a33ef11851": {
+      "src": "media/books/17a33ef11851.jpg",
+      "stem": "《小巷人家》-大米.jpg",
+      "douban": ""
+    },
     "309881d4033f": {
       "src": "media/books/309881d4033f.jpg",
       "stem": "《笑傲牛熊》-斯坦·温斯坦.jpg",
       "douban": "https://book.douban.com/subject/35382215/"
+    },
+    "e2e26004da09": {
+      "src": "media/books/e2e26004da09.jpg",
+      "stem": "《啸风山庄》-艾米莉·勃朗特.jpg",
+      "douban": "https://book.douban.com/subject/38568894/"
+    },
+    "e6fb176c19ba": {
+      "src": "media/books/e6fb176c19ba.jpg",
+      "stem": "《鞋帮》-黄子懿.jpg",
+      "douban": "https://book.douban.com/subject/38176718/"
     },
     "eb55bc8b1120": {
       "src": "media/books/eb55bc8b1120.jpg",
@@ -5047,6 +5642,11 @@
       "stem": "《心理咨询与治疗的理论及实践》-杰拉德·科里.jpg",
       "douban": "https://book.douban.com/subject/35309273/"
     },
+    "602e731df567": {
+      "src": "media/books/602e731df567.jpg",
+      "stem": "《心理罪》-雷米.jpg",
+      "douban": ""
+    },
     "b027cf651db8": {
       "src": "media/books/b027cf651db8.jpg",
       "stem": "《心灵激荡：老俞对谈录》-俞敏洪.jpg",
@@ -5086,6 +5686,11 @@
       "src": "media/books/f408dfebd80a.jpg",
       "stem": "《行动变现：如何让我们的拼搏更有价值》-杨小米.jpg",
       "douban": "https://book.douban.com/subject/30259025/"
+    },
+    "edc692e6a8c5": {
+      "src": "media/books/edc692e6a8c5.jpg",
+      "stem": "《形而上学导论》-海德格尔.jpg",
+      "douban": "https://book.douban.com/subject/1439792/"
     },
     "997054926e7f": {
       "src": "media/books/997054926e7f.jpg",
@@ -5172,6 +5777,11 @@
       "stem": "《学习之道》-芭芭拉·奥克利.jpg",
       "douban": "https://book.douban.com/subject/26895988/"
     },
+    "d4d2342bbcc8": {
+      "src": "media/books/d4d2342bbcc8.jpg",
+      "stem": "《雪人》-尤·奈斯博.jpg",
+      "douban": "https://book.douban.com/subject/26729776/"
+    },
     "4af162e120a4": {
       "src": "media/books/4af162e120a4.jpg",
       "stem": "《荀子》-荀子.jpg",
@@ -5180,7 +5790,7 @@
     "3e5ec78ef5a2": {
       "src": "media/books/3e5ec78ef5a2.jpg",
       "stem": "《训蒙骈句》-司守谦.jpg",
-      "douban": "https://book.douban.com/subject/2231515/"
+      "douban": ""
     },
     "9c22475cad06": {
       "src": "media/books/9c22475cad06.jpg",
@@ -5227,8 +5837,8 @@
       "stem": "《养老人生：新机遇，再出发》-钱理群.jpg",
       "douban": "https://book.douban.com/subject/37136070/"
     },
-    "61d63adacc64": {
-      "src": "media/books/61d63adacc64.jpg",
+    "bb8f739c60ec": {
+      "src": "media/books/bb8f739c60ec.jpg",
       "stem": "《养生要养根：同仁堂特聘专家马必生的长寿之道》-马必生.jpg",
       "douban": "https://book.douban.com/subject/5257472/"
     },
@@ -5247,11 +5857,6 @@
       "stem": "《养育女孩》-史蒂夫·比达尔夫.jpg",
       "douban": "https://book.douban.com/subject/25919714/"
     },
-    "cf81f5d72a05": {
-      "src": "media/books/cf81f5d72a05.jpg",
-      "stem": "《遥远的救世主》-豆豆.jpg",
-      "douban": "https://book.douban.com/subject/1322455/"
-    },
     "d7daedba6501": {
       "src": "media/books/d7daedba6501.jpg",
       "stem": "《要钱还是要生活》-维姬·罗宾.jpg",
@@ -5262,18 +5867,23 @@
       "stem": "《也许你该找个人聊聊》-洛莉·戈特利布.jpg",
       "douban": "https://book.douban.com/subject/35481512/"
     },
-    "634fa251ca5a": {
-      "src": "media/books/634fa251ca5a.jpg",
-      "stem": "《野蛮进化》-蒂姆·格罗弗.jpg",
-      "douban": "https://book.douban.com/subject/25901055/"
-    },
     "70732ff0ffd5": {
       "src": "media/books/70732ff0ffd5.jpg",
       "stem": "《业务连续性计划和管理》-德勤企业风险管理服务部.jpg",
       "douban": "https://book.douban.com/subject/10761520/"
     },
-    "571123e440e8": {
-      "src": "media/books/571123e440e8.jpg",
+    "9767e3442bf4": {
+      "src": "media/books/9767e3442bf4.jpg",
+      "stem": "《夜》-安妮·卡森.jpg",
+      "douban": "https://book.douban.com/subject/38180393/"
+    },
+    "d261f5741efa": {
+      "src": "media/books/d261f5741efa.jpg",
+      "stem": "《夜晚的潜水艇》-陈春成.jpg",
+      "douban": ""
+    },
+    "0e4f32367534": {
+      "src": "media/books/0e4f32367534.jpg",
       "stem": "《一次旅行》-庆山.jpg",
       "douban": "https://book.douban.com/subject/36622135/"
     },
@@ -5287,10 +5897,30 @@
       "stem": "《一分钟经理人（新版）》-肯·布兰佳 斯宾塞·约翰逊.jpg",
       "douban": "https://book.douban.com/subject/1082725/"
     },
+    "87a7847be998": {
+      "src": "media/books/87a7847be998.jpg",
+      "stem": "《一个叫欧维的男人决定去死》-弗雷德里克·巴克曼.jpg",
+      "douban": "https://book.douban.com/subject/26672693/"
+    },
+    "8b235d7df0e9": {
+      "src": "media/books/8b235d7df0e9.jpg",
+      "stem": "《一个女人认为自己是行星》-安·范德米尔等.jpg",
+      "douban": "https://book.douban.com/subject/37430704/"
+    },
+    "5d52a31dc3f3": {
+      "src": "media/books/5d52a31dc3f3.jpg",
+      "stem": "《一个人的地球派对》-徐雯.jpg",
+      "douban": "https://book.douban.com/subject/38649814/"
+    },
     "91f4f247de0e": {
       "src": "media/books/91f4f247de0e.jpg",
       "stem": "《一个人的好天气》-青山七惠.jpg",
       "douban": "https://book.douban.com/subject/2250587/"
+    },
+    "4a4555d91232": {
+      "src": "media/books/4a4555d91232.jpg",
+      "stem": "《一个野生动物向导的非洲大草原观察笔记》-太田结花.jpg",
+      "douban": "https://book.douban.com/subject/38365215/"
     },
     "ad899278e8c1": {
       "src": "media/books/ad899278e8c1.jpg",
@@ -5332,15 +5962,40 @@
       "stem": "《一线架构师实践指南》-温昱.jpg",
       "douban": "https://book.douban.com/subject/4031899/"
     },
-    "589de9ba7a42": {
-      "src": "media/books/589de9ba7a42.jpg",
+    "f11c8fee9ad3": {
+      "src": "media/books/f11c8fee9ad3.jpg",
+      "stem": "《一直在场》-雅典娜·唐纳德.jpg",
+      "douban": "https://book.douban.com/subject/37562563/"
+    },
+    "7e14cdee71f4": {
+      "src": "media/books/7e14cdee71f4.jpg",
       "stem": "《一只特立独行的猪》-王小波.jpg",
       "douban": "https://book.douban.com/subject/1767945/"
+    },
+    "56cafd1854ea": {
+      "src": "media/books/56cafd1854ea.jpg",
+      "stem": "《伊豆的舞女》-川端康成.jpg",
+      "douban": "https://book.douban.com/subject/1069251/"
+    },
+    "2f45328b7e48": {
+      "src": "media/books/2f45328b7e48.jpg",
+      "stem": "《伊加利亚的女儿们》-格德·布兰腾伯格.jpg",
+      "douban": "https://book.douban.com/subject/38192362/"
+    },
+    "d323fdca9446": {
+      "src": "media/books/d323fdca9446.jpg",
+      "stem": "《伊拉克访古行记》-刘拓.jpg",
+      "douban": "https://book.douban.com/subject/37660643/"
     },
     "88f1cd01faf7": {
       "src": "media/books/88f1cd01faf7.jpg",
       "stem": "《伊利亚特》-荷马.jpg",
       "douban": "https://book.douban.com/subject/25897683/"
+    },
+    "a7932d2eb88b": {
+      "src": "media/books/a7932d2eb88b.jpg",
+      "stem": "《伊藤润二自选杰作集》-伊藤润二.jpg",
+      "douban": "https://book.douban.com/subject/37524456/"
     },
     "596134426d7f": {
       "src": "media/books/596134426d7f.jpg",
@@ -5372,20 +6027,10 @@
       "stem": "《议会如何工作》-罗伯特·罗杰斯、罗德尼·沃尔特斯.jpg",
       "douban": "https://book.douban.com/subject/27186085/"
     },
-    "bc42c27f6475": {
-      "src": "media/books/bc42c27f6475.jpg",
+    "68b2e588e797": {
+      "src": "media/books/68b2e588e797.jpg",
       "stem": "《易经新说：我在美国讲易经》-吴怡.jpg",
       "douban": "https://book.douban.com/subject/35178087/"
-    },
-    "59577afcd26a": {
-      "src": "media/books/59577afcd26a.jpg",
-      "stem": "《易经与现代生活》-刘君祖.jpg",
-      "douban": "https://book.douban.com/subject/35141014/"
-    },
-    "3466f9036583": {
-      "src": "media/books/3466f9036583.jpg",
-      "stem": "《易经真的很容易》-曾仕强 刘君政.jpg",
-      "douban": "https://book.douban.com/subject/3759916/"
     },
     "d1f925f250ff": {
       "src": "media/books/d1f925f250ff.jpg",
@@ -5402,15 +6047,25 @@
       "stem": "《银河帝国（全套15册）》-艾萨克·阿西莫夫.jpg",
       "douban": "https://book.douban.com/subject/26389895/"
     },
+    "e5504b836edc": {
+      "src": "media/books/e5504b836edc.jpg",
+      "stem": "《蟫》-崔欣.jpg",
+      "douban": "https://book.douban.com/subject/37830736/"
+    },
     "b6fb2914d092": {
       "src": "media/books/b6fb2914d092.jpg",
       "stem": "《引爆点》-马尔科姆·格拉德威尔.jpg",
       "douban": "https://book.douban.com/subject/1473323/"
     },
-    "11e83dcb4014": {
-      "src": "media/books/11e83dcb4014.jpg",
+    "8f8e1564bc62": {
+      "src": "media/books/8f8e1564bc62.jpg",
       "stem": "《饮食与中国文化》-赵荣光.jpg",
-      "douban": "https://book.douban.com/subject/36079453/"
+      "douban": ""
+    },
+    "af67c6012d4e": {
+      "src": "media/books/af67c6012d4e.jpg",
+      "stem": "《隐蔽嫌疑人》-陈浩基.jpg",
+      "douban": "https://book.douban.com/subject/37147122/"
     },
     "90d2e996d8ce": {
       "src": "media/books/90d2e996d8ce.jpg",
@@ -5430,7 +6085,7 @@
     "f07da9b755dc": {
       "src": "media/books/f07da9b755dc.jpg",
       "stem": "《楹联丛话》-梁章钜.jpg",
-      "douban": "https://book.douban.com/subject/1910469/"
+      "douban": ""
     },
     "c0dafe11cad0": {
       "src": "media/books/c0dafe11cad0.jpg",
@@ -5452,13 +6107,13 @@
       "stem": "《硬派健身》-斌卡.jpg",
       "douban": "https://book.douban.com/subject/26359758/"
     },
-    "646cd4828a0d": {
-      "src": "media/books/646cd4828a0d.jpg",
+    "8cdf2e55b8d1": {
+      "src": "media/books/8cdf2e55b8d1.jpg",
       "stem": "《硬派健身》-热门批注.jpg",
       "douban": "https://book.douban.com/subject/26359758/"
     },
-    "1210100a0e33": {
-      "src": "media/books/1210100a0e33.jpg",
+    "dddaa180c88a": {
+      "src": "media/books/dddaa180c88a.jpg",
       "stem": "《用户力：需求驱动的产品、运营和商业模式》-郝志中.jpg",
       "douban": "https://book.douban.com/subject/26685458/"
     },
@@ -5472,6 +6127,11 @@
       "stem": "《由浅入深学习SAP财务》-高林旭.jpg",
       "douban": "https://book.douban.com/subject/34943844/"
     },
+    "6280a8e6e3c4": {
+      "src": "media/books/6280a8e6e3c4.jpg",
+      "stem": "《油炸绿番茄》-范妮·弗拉格.jpg",
+      "douban": ""
+    },
     "683bb8eaa4aa": {
       "src": "media/books/683bb8eaa4aa.jpg",
       "stem": "《有底气》-冯唐.jpg",
@@ -5481,11 +6141,6 @@
       "src": "media/books/f7f8c444d6ed.jpg",
       "stem": "《有钱人》-哈维·艾克.jpg",
       "douban": "https://book.douban.com/subject/27045965/"
-    },
-    "4363d57fe8e9": {
-      "src": "media/books/4363d57fe8e9.jpg",
-      "stem": "《有钱人和你想的不一样》-哈维·艾克.jpg",
-      "douban": "https://book.douban.com/subject/38226186/"
     },
     "c7b0a8042f06": {
       "src": "media/books/c7b0a8042f06.jpg",
@@ -5497,15 +6152,10 @@
       "stem": "《有限与无限的游戏》-詹姆斯·卡斯.jpg",
       "douban": "https://book.douban.com/subject/33438841/"
     },
-    "e869954fc1df": {
-      "src": "media/books/e869954fc1df.jpg",
-      "stem": "《俞军产品方法论》-俞军.jpg",
-      "douban": "https://book.douban.com/subject/34907971/"
-    },
-    "f733cf60368b": {
-      "src": "media/books/f733cf60368b.jpg",
-      "stem": "《瑜伽经》-钵颠阇利.jpg",
-      "douban": "https://book.douban.com/subject/26875414/"
+    "6e3ca62f1a91": {
+      "src": "media/books/6e3ca62f1a91.jpg",
+      "stem": "《鱼水》-张天翼.jpg",
+      "douban": "https://book.douban.com/subject/38427320/"
     },
     "0026a21cf99e": {
       "src": "media/books/0026a21cf99e.jpg",
@@ -5541,6 +6191,11 @@
       "src": "media/books/47f248af0e5b.jpg",
       "stem": "《宇宙》-卡尔·萨根.jpg",
       "douban": "https://book.douban.com/subject/35490038/"
+    },
+    "1f58771febdc": {
+      "src": "media/books/1f58771febdc.jpg",
+      "stem": "《羽蛇的天空》-宝树.jpg",
+      "douban": "https://book.douban.com/subject/38434156/"
     },
     "fee7258dc6eb": {
       "src": "media/books/fee7258dc6eb.jpg",
@@ -5584,6 +6239,11 @@
     },
     "3780024fea88": {
       "src": "media/books/3780024fea88.jpg",
+      "stem": "《原则》-瑞·达利欧.jpg",
+      "douban": "https://book.douban.com/subject/27608239/"
+    },
+    "758081ab0f71": {
+      "src": "media/books/758081ab0f71.jpg",
       "stem": "《原则》-瑞·达利欧.jpg",
       "douban": "https://book.douban.com/subject/27608239/"
     },
@@ -5702,8 +6362,8 @@
       "stem": "《云上的中国：激荡的数智化未来》-吴晓波 王坤祚 钱跃东.jpg",
       "douban": "https://book.douban.com/subject/35398543/"
     },
-    "3377b7bd77e6": {
-      "src": "media/books/3377b7bd77e6.jpg",
+    "76d038a1ef88": {
+      "src": "media/books/76d038a1ef88.jpg",
       "stem": "《云原生：运用容器、函数计算和数据构建下一代应用》-鲍里斯·肖勒 特伦特·斯旺森 彼得·加索维奇.jpg",
       "douban": "https://book.douban.com/subject/34438220/"
     },
@@ -5731,11 +6391,6 @@
       "src": "media/books/019513126896.jpg",
       "stem": "《运动改造大脑》-约翰·瑞迪.jpg",
       "douban": "https://book.douban.com/subject/36418973/"
-    },
-    "a7b206f4d679": {
-      "src": "media/books/a7b206f4d679.jpg",
-      "stem": "《运动生理学》-封飞虎 凌波.jpg",
-      "douban": "https://book.douban.com/subject/7058979/"
     },
     "66c16347226c": {
       "src": "media/books/66c16347226c.jpg",
@@ -5777,11 +6432,6 @@
       "stem": "《造彩虹的人》-未知.jpg",
       "douban": "https://book.douban.com/subject/27037149/"
     },
-    "e7127b7f74fa": {
-      "src": "media/books/e7127b7f74fa.jpg",
-      "stem": "《噪声》-丹尼尔·卡尼曼.jpg",
-      "douban": "https://book.douban.com/subject/35541399/"
-    },
     "71744144f823": {
       "src": "media/books/71744144f823.jpg",
       "stem": "《增长黑客》-肖恩·埃利斯.jpg",
@@ -5817,8 +6467,8 @@
       "stem": "《张文襄幕府纪闻》-辜鸿铭.jpg",
       "douban": "https://book.douban.com/subject/35015295/"
     },
-    "a358953484e5": {
-      "src": "media/books/a358953484e5.jpg",
+    "1a7f04bb0774": {
+      "src": "media/books/1a7f04bb0774.jpg",
       "stem": "《张至顺道家养生智慧》-金莲田.jpg",
       "douban": "https://book.douban.com/subject/35323316/"
     },
@@ -5917,10 +6567,25 @@
       "stem": "《真实世界的脉络》-戴维·多伊奇.jpg",
       "douban": "https://book.douban.com/subject/26736122/"
     },
+    "5a05aa20176d": {
+      "src": "media/books/5a05aa20176d.jpg",
+      "stem": "《真实与虚幻》-厄休拉·勒古恩.jpg",
+      "douban": "https://book.douban.com/subject/38431581/"
+    },
+    "99e4b8161da4": {
+      "src": "media/books/99e4b8161da4.jpg",
+      "stem": "《真事隐》-孙立天.jpg",
+      "douban": "https://book.douban.com/subject/37920184/"
+    },
     "0b7c026df201": {
       "src": "media/books/0b7c026df201.jpg",
       "stem": "《真原医：21世纪完整的预防医学》-杨定一.jpg",
       "douban": "https://book.douban.com/subject/25761492/"
+    },
+    "711cfd87b92e": {
+      "src": "media/books/711cfd87b92e.jpg",
+      "stem": "《枕鱼》-panpanya.jpg",
+      "douban": "https://book.douban.com/subject/37532254/"
     },
     "e03b684251a5": {
       "src": "media/books/e03b684251a5.jpg",
@@ -5932,8 +6597,8 @@
       "stem": "《正面管教》-简·尼尔森.jpg",
       "douban": "https://book.douban.com/subject/3420606/"
     },
-    "65c011f98ae7": {
-      "src": "media/books/65c011f98ae7.jpg",
+    "d0f4d6ec3481": {
+      "src": "media/books/d0f4d6ec3481.jpg",
       "stem": "《正念的革命》-唐纳德·阿尔特曼.jpg",
       "douban": "https://book.douban.com/subject/26900544/"
     },
@@ -5962,6 +6627,11 @@
       "stem": "《知识的边界》-大卫·爱泼斯坦.jpg",
       "douban": "https://book.douban.com/subject/26279954/"
     },
+    "1ddecb3e57ea": {
+      "src": "media/books/1ddecb3e57ea.jpg",
+      "stem": "《知识库工程学》-朱宝.jpg",
+      "douban": ""
+    },
     "01949ee80bae": {
       "src": "media/books/01949ee80bae.jpg",
       "stem": "《知晓我姓名》-香特尔·米勒.jpg",
@@ -5982,10 +6652,20 @@
       "stem": "《职业道德与职业指导》-杨明娜 张弘.jpg",
       "douban": "https://book.douban.com/subject/2972325/"
     },
+    "eb9fd9ce794c": {
+      "src": "media/books/eb9fd9ce794c.jpg",
+      "stem": "《只剩你一个》-赖利·塞杰.jpg",
+      "douban": "https://book.douban.com/subject/37648911/"
+    },
     "731b89364ca2": {
       "src": "media/books/731b89364ca2.jpg",
       "stem": "《只是为了好玩》-莱纳斯.jpg",
       "douban": "https://book.douban.com/subject/36303640/"
+    },
+    "6a3e672352bc": {
+      "src": "media/books/6a3e672352bc.jpg",
+      "stem": "《纸路》-穆尔克.jpg",
+      "douban": "https://book.douban.com/subject/38426352/"
     },
     "8d787dbbfc49": {
       "src": "media/books/8d787dbbfc49.jpg",
@@ -6011,6 +6691,11 @@
       "src": "media/books/600ba8391af7.jpg",
       "stem": "《致富的科学》-华莱士·沃特尔斯.jpg",
       "douban": "https://book.douban.com/subject/4010180/"
+    },
+    "e1de75cd5385": {
+      "src": "media/books/e1de75cd5385.jpg",
+      "stem": "《智能》-曾鸣.jpg",
+      "douban": "https://book.douban.com/subject/38553944/"
     },
     "6332d83c7b51": {
       "src": "media/books/6332d83c7b51.jpg",
@@ -6097,8 +6782,8 @@
       "stem": "《中国最美的语文》-夏昆.jpg",
       "douban": "https://book.douban.com/subject/26589303/"
     },
-    "6815e114e88d": {
-      "src": "media/books/6815e114e88d.jpg",
+    "9fee939765d0": {
+      "src": "media/books/9fee939765d0.jpg",
       "stem": "《中国最美古诗词：你应该熟读的中国古诗+你应该熟读的中国古词+你应该熟读的中国古文》-陈引驰.jpg",
       "douban": "https://book.douban.com/subject/30336867/"
     },
@@ -6112,8 +6797,8 @@
       "stem": "《中年之路》-詹姆斯·霍利斯.jpg",
       "douban": "https://book.douban.com/subject/36139391/"
     },
-    "6a9aba4af588": {
-      "src": "media/books/6a9aba4af588.jpg",
+    "6100069c0d22": {
+      "src": "media/books/6100069c0d22.jpg",
       "stem": "《中台产品经理宝典：从业务建模到中台设计全攻略》-刘天.jpg",
       "douban": "https://book.douban.com/subject/35093361/"
     },
@@ -6151,6 +6836,16 @@
       "src": "media/books/f48b44c565a3.jpg",
       "stem": "《钟吕传道集》-钟离权.jpg",
       "douban": "https://book.douban.com/subject/26709074/"
+    },
+    "ea351f668ff3": {
+      "src": "media/books/ea351f668ff3.jpg",
+      "stem": "《仲夏日》-马克·科克尔.jpg",
+      "douban": "https://book.douban.com/subject/38571706/"
+    },
+    "473c6968101c": {
+      "src": "media/books/473c6968101c.jpg",
+      "stem": "《众神》-尼尔·麦格雷戈.jpg",
+      "douban": "https://book.douban.com/subject/37125313/"
     },
     "7a2490df09ed": {
       "src": "media/books/7a2490df09ed.jpg",
@@ -6192,15 +6887,15 @@
       "stem": "《周易参同契》-魏伯阳.jpg",
       "douban": "https://book.douban.com/subject/25916901/"
     },
-    "56c5adee8077": {
-      "src": "media/books/56c5adee8077.jpg",
-      "stem": "《周易大师》-程小程.jpg",
-      "douban": "https://book.douban.com/subject/4840209/"
-    },
-    "ed3136bae775": {
-      "src": "media/books/ed3136bae775.jpg",
+    "7baed60c2d6c": {
+      "src": "media/books/7baed60c2d6c.jpg",
       "stem": "《周易古经入门讲稿》-张国明.jpg",
       "douban": "https://book.douban.com/subject/6084497/"
+    },
+    "a650580f8bd4": {
+      "src": "media/books/a650580f8bd4.jpg",
+      "stem": "《逐鹿》-张诗坪.jpg",
+      "douban": "https://book.douban.com/subject/38392887/"
     },
     "e9ab9463c313": {
       "src": "media/books/e9ab9463c313.jpg",
@@ -6217,11 +6912,6 @@
       "stem": "《庄子》-庄周.jpg",
       "douban": "https://book.douban.com/subject/4917251/"
     },
-    "63babf168193": {
-      "src": "media/books/63babf168193.jpg",
-      "stem": "《庄子》-庄周.jpg",
-      "douban": "https://book.douban.com/subject/4917251/"
-    },
     "6d5ef181694d": {
       "src": "media/books/6d5ef181694d.jpg",
       "stem": "《庄子》-庄周.jpg",
@@ -6231,6 +6921,11 @@
       "src": "media/books/ece769b90b5c.jpg",
       "stem": "《庄子的读法（独家首发）》-吴怡.jpg",
       "douban": "https://book.douban.com/subject/36414266/"
+    },
+    "c4c9d55563f0": {
+      "src": "media/books/c4c9d55563f0.jpg",
+      "stem": "《追风筝的人》-卡勒德·胡赛尼.jpg",
+      "douban": "https://book.douban.com/subject/1770782/"
     },
     "1047d0688729": {
       "src": "media/books/1047d0688729.jpg",
@@ -6252,13 +6947,13 @@
       "stem": "《咨询的奥秘：寻求和提出建议的智慧》-Gerald M.Weinberg.jpg",
       "douban": "https://book.douban.com/subject/25785829/"
     },
-    "2e2509d125da": {
-      "src": "media/books/2e2509d125da.jpg",
+    "3e53f2b29e5d": {
+      "src": "media/books/3e53f2b29e5d.jpg",
       "stem": "《姿势跑法》-尼古拉斯·罗曼诺夫 约翰·罗伯逊.jpg",
       "douban": "https://book.douban.com/subject/33420596/"
     },
-    "3e53f2b29e5d": {
-      "src": "media/books/3e53f2b29e5d.jpg",
+    "2e2509d125da": {
+      "src": "media/books/2e2509d125da.jpg",
       "stem": "《姿势跑法》-尼古拉斯·罗曼诺夫 约翰·罗伯逊.jpg",
       "douban": "https://book.douban.com/subject/33420596/"
     },
@@ -6272,10 +6967,10 @@
       "stem": "《资治通鉴》-司马光.jpg",
       "douban": "https://book.douban.com/subject/6790302/"
     },
-    "59ae1ed05450": {
-      "src": "media/books/59ae1ed05450.jpg",
+    "4b6405ba56d3": {
+      "src": "media/books/4b6405ba56d3.jpg",
       "stem": "《紫金陈：高智商犯罪》-紫金陈.jpg",
-      "douban": "https://book.douban.com/subject/26923390/"
+      "douban": ""
     },
     "f85f9a403ecf": {
       "src": "media/books/f85f9a403ecf.jpg",
@@ -6367,11 +7062,6 @@
       "stem": "《最强身心》-山田知生.jpg",
       "douban": "https://book.douban.com/subject/37013960/"
     },
-    "ba3b54656ea0": {
-      "src": "media/books/ba3b54656ea0.jpg",
-      "stem": "《最小阻力之路》-罗伯特·弗里茨.jpg",
-      "douban": "https://book.douban.com/subject/35449832/"
-    },
     "849b9a5410d6": {
       "src": "media/books/849b9a5410d6.jpg",
       "stem": "《最优解人生：如何花钱，才能无憾》-比尔·帕金斯.jpg",
@@ -6411,11 +7101,6 @@
       "src": "media/books/3c92c8e0ac90.jpg",
       "stem": "《坐忘论》-司马承祯.jpg",
       "douban": "https://book.douban.com/subject/1364669/"
-    },
-    "efaa23698d7b": {
-      "src": "media/books/efaa23698d7b.jpg",
-      "stem": "《做最擅长的事：沈南鹏传》-张笑恒.jpg",
-      "douban": "https://book.douban.com/subject/26834459/"
     },
     "d0214531baea": {
       "src": "media/books/d0214531baea.jpg",
@@ -6457,6 +7142,11 @@
       "stem": "《AI产品经理手册》-待定.jpg",
       "douban": "https://book.douban.com/subject/37106842/"
     },
+    "fee924d83f9a": {
+      "src": "media/books/fee924d83f9a.jpg",
+      "stem": "《AI帝国》-郝珂灵.jpg",
+      "douban": "https://book.douban.com/subject/38391951/"
+    },
     "ffd231859ed4": {
       "src": "media/books/ffd231859ed4.jpg",
       "stem": "《AI极简经济学》-Ajay Agrawal.jpg",
@@ -6467,15 +7157,20 @@
       "stem": "《AI摄影绘画与PS优化从入门到精通》-楚天.jpg",
       "douban": "https://book.douban.com/subject/36604468/"
     },
+    "c611f96484e9": {
+      "src": "media/books/c611f96484e9.jpg",
+      "stem": "《AI时代，如何真正学会》-朱宝.jpg",
+      "douban": ""
+    },
     "6d68440082aa": {
       "src": "media/books/6d68440082aa.jpg",
       "stem": "《Ansible自动化运维：技术与最佳实践》-陈金窗 沈灿 刘政委.jpg",
       "douban": "https://book.douban.com/subject/26834737/"
     },
-    "2123041ba6b5": {
-      "src": "media/books/2123041ba6b5.jpg",
-      "stem": "《Apache SkyWalking实战》-吴晟.jpg",
-      "douban": "https://book.douban.com/subject/35148417/"
+    "bcd2275c2175": {
+      "src": "media/books/bcd2275c2175.jpg",
+      "stem": "《Artificial_Intelligence_The_Very_Idea》-Haugeland.jpg",
+      "douban": ""
     },
     "27d5e62e6e7c": {
       "src": "media/books/27d5e62e6e7c.jpg",
@@ -6492,8 +7187,18 @@
       "stem": "《Building Microservices》-Sam Newman.jpg",
       "douban": "https://book.douban.com/subject/25881698/"
     },
-    "5c5cf86d4731": {
-      "src": "media/books/5c5cf86d4731.jpg",
+    "d6646bcd06b2": {
+      "src": "media/books/d6646bcd06b2.jpg",
+      "stem": "《Building_Machines_That_Learn_and_Think_Like_People》-Lake.jpg",
+      "douban": ""
+    },
+    "cf43813282b1": {
+      "src": "media/books/cf43813282b1.jpg",
+      "stem": "《Digital Photography After AI》-Amanda Wasielewski.jpg",
+      "douban": ""
+    },
+    "6c42fdd03159": {
+      "src": "media/books/6c42fdd03159.jpg",
       "stem": "《Elastic Stack应用宝典》-田雪松.jpg",
       "douban": "https://book.douban.com/subject/34874972/"
     },
@@ -6502,8 +7207,8 @@
       "stem": "《ERP原理·设计·实施》-罗鸿.jpg",
       "douban": "https://book.douban.com/subject/1311714/"
     },
-    "4feddfbff106": {
-      "src": "media/books/4feddfbff106.jpg",
+    "aa10f08499a5": {
+      "src": "media/books/aa10f08499a5.jpg",
       "stem": "《Flink入门与实战》-徐葳.jpg",
       "douban": "https://book.douban.com/subject/34855891/"
     },
@@ -6532,23 +7237,33 @@
       "stem": "《Kali Linux高级渗透测试》-维杰·库马尔·维卢 罗伯特·贝格斯.jpg",
       "douban": "https://book.douban.com/subject/30364673/"
     },
+    "78b678288b06": {
+      "src": "media/books/78b678288b06.jpg",
+      "stem": "《Knowledge_Representation》-Sowa.jpg",
+      "douban": ""
+    },
+    "498c245ec195": {
+      "src": "media/books/498c245ec195.jpg",
+      "stem": "《Life Force》-彼得·戴曼迪斯.jpg",
+      "douban": "https://book.douban.com/subject/35796029/"
+    },
     "68dd9730dbb4": {
       "src": "media/books/68dd9730dbb4.jpg",
       "stem": "《Longevity Guidebook》-彼得·戴曼迪斯.jpg",
       "douban": "https://book.douban.com/subject/37816561/"
     },
-    "14870480a75d": {
-      "src": "media/books/14870480a75d.jpg",
+    "5b2318d150d9": {
+      "src": "media/books/5b2318d150d9.jpg",
       "stem": "《Odoo快速入门与实战：Python开发ERP指南》-刘金亮.jpg",
       "douban": "https://book.douban.com/subject/33460061/"
     },
-    "696b78611a1f": {
-      "src": "media/books/696b78611a1f.jpg",
+    "531b10332595": {
+      "src": "media/books/531b10332595.jpg",
       "stem": "《PostgreSQL修炼之道：从小工到专家》-唐成.jpg",
       "douban": "https://book.douban.com/subject/26389922/"
     },
-    "7e8055eceaed": {
-      "src": "media/books/7e8055eceaed.jpg",
+    "3146dccef0b6": {
+      "src": "media/books/3146dccef0b6.jpg",
       "stem": "《Prometheus监控实战》-詹姆斯·特恩布尔.jpg",
       "douban": "https://book.douban.com/subject/34801408/"
     },
@@ -6557,8 +7272,8 @@
       "stem": "《Prometheus云原生监控：运维与开发实战》-朱政科.jpg",
       "douban": "https://book.douban.com/subject/35239877/"
     },
-    "da72991b96d5": {
-      "src": "media/books/da72991b96d5.jpg",
+    "8b2f325945fd": {
+      "src": "media/books/8b2f325945fd.jpg",
       "stem": "《Prompt Engineering for LLMs》-未知.jpg",
       "douban": "https://book.douban.com/subject/37129740/"
     },
@@ -6592,15 +7307,15 @@
       "stem": "《4分钟极速减脂》-刘洹.jpg",
       "douban": "https://book.douban.com/subject/35116613/"
     },
+    "8b6e65a9521c": {
+      "src": "media/books/8b6e65a9521c.jpg",
+      "stem": "《5000天后的世界》-凯文·凯利.jpg",
+      "douban": "https://book.douban.com/subject/36331624/"
+    },
     "c0664b2c3f3b": {
       "src": "media/books/c0664b2c3f3b.jpg",
       "stem": "《爱你就像爱生命》-王小波.jpg",
       "douban": "https://book.douban.com/subject/3071717/"
-    },
-    "01a64f9e729f": {
-      "src": "media/books/01a64f9e729f.jpg",
-      "stem": "《奥森日记》-黑龙.jpg",
-      "douban": "https://book.douban.com/subject/35028079/"
     },
     "f49c48330763": {
       "src": "media/books/f49c48330763.jpg",
@@ -6611,6 +7326,16 @@
       "src": "media/books/09ea0b46b3e2.jpg",
       "stem": "《白夜行》-东野圭吾.jpg",
       "douban": "https://book.douban.com/subject/10554308/"
+    },
+    "d0bf32e23215": {
+      "src": "media/books/d0bf32e23215.jpg",
+      "stem": "《百岁人生》-琳达·格拉顿.jpg",
+      "douban": "https://book.douban.com/subject/30245089/"
+    },
+    "9e8e2e287d73": {
+      "src": "media/books/9e8e2e287d73.jpg",
+      "stem": "《币安人生》-无名氏.jpg",
+      "douban": "https://book.douban.com/subject/38414641/"
     },
     "681bab647106": {
       "src": "media/books/681bab647106.jpg",
@@ -6626,6 +7351,16 @@
       "src": "media/books/720d5928a687.jpg",
       "stem": "《别逗了，费曼先生》-理查德·费曼.jpg",
       "douban": "https://book.douban.com/subject/34466721/"
+    },
+    "643de64026d0": {
+      "src": "media/books/643de64026d0.jpg",
+      "stem": "《财富自由之路》-博多·舍费尔.jpg",
+      "douban": "https://book.douban.com/subject/27094706/"
+    },
+    "eeb5432db129": {
+      "src": "media/books/eeb5432db129.jpg",
+      "stem": "《禅与摩托车维修艺术》-罗伯特·皮尔西格.jpg",
+      "douban": "https://book.douban.com/subject/6811366/"
     },
     "15686a54b365": {
       "src": "media/books/15686a54b365.jpg",
@@ -6657,6 +7392,21 @@
       "stem": "《城南旧事》-林海音.jpg",
       "douban": "https://book.douban.com/subject/3057333/"
     },
+    "6ce43a40ef01": {
+      "src": "media/books/6ce43a40ef01.jpg",
+      "stem": "《聪明的投资者》-本杰明·格雷厄姆.jpg",
+      "douban": "https://book.douban.com/subject/26752026/"
+    },
+    "4b681532ae9a": {
+      "src": "media/books/4b681532ae9a.jpg",
+      "stem": "《达摩流浪者》-杰克·凯鲁亚克.jpg",
+      "douban": "https://book.douban.com/subject/3151990/"
+    },
+    "0ea611a2e4f7": {
+      "src": "media/books/0ea611a2e4f7.jpg",
+      "stem": "《打造第二大脑》-蒂亚戈·福特.jpg",
+      "douban": "https://book.douban.com/subject/36636224/"
+    },
     "1f53d9461b5b": {
       "src": "media/books/1f53d9461b5b.jpg",
       "stem": "《大败局》-吴晓波.jpg",
@@ -6671,6 +7421,31 @@
       "src": "media/books/67d8f468b875.jpg",
       "stem": "《带上她的眼睛》-刘慈欣.jpg",
       "douban": "https://book.douban.com/subject/26423329/"
+    },
+    "54546a7fd816": {
+      "src": "media/books/54546a7fd816.jpg",
+      "stem": "《戴老师魔性诗词课》-戴建业.jpg",
+      "douban": "https://book.douban.com/subject/34996974/"
+    },
+    "cf663701f3a0": {
+      "src": "media/books/cf663701f3a0.jpg",
+      "stem": "《当我谈跑步时，我谈些什么》-村上春树.jpg",
+      "douban": "https://book.douban.com/subject/3369600/"
+    },
+    "41c47b1f071b": {
+      "src": "media/books/41c47b1f071b.jpg",
+      "stem": "《道德经》-老子.jpg",
+      "douban": "https://book.douban.com/subject/35461183/"
+    },
+    "69e3e5f3b87b": {
+      "src": "media/books/69e3e5f3b87b.jpg",
+      "stem": "《稻盛和夫的人生哲学》-稻盛和夫.jpg",
+      "douban": "https://book.douban.com/subject/34650267/"
+    },
+    "002badbd558b": {
+      "src": "media/books/002badbd558b.jpg",
+      "stem": "《地铁站桩》-安默生.jpg",
+      "douban": "https://book.douban.com/subject/38996856/"
     },
     "5c2052e72bbc": {
       "src": "media/books/5c2052e72bbc.jpg",
@@ -6707,6 +7482,11 @@
       "stem": "《法治的细节》-罗翔.jpg",
       "douban": "https://book.douban.com/subject/35635639/"
     },
+    "c12b179fe3df": {
+      "src": "media/books/c12b179fe3df.jpg",
+      "stem": "《非洲三万里》-毕淑敏.jpg",
+      "douban": "https://book.douban.com/subject/26708780/"
+    },
     "f5e01c2ef217": {
       "src": "media/books/f5e01c2ef217.jpg",
       "stem": "《丰乳肥臀》-莫言.jpg",
@@ -6717,6 +7497,16 @@
       "stem": "《冯唐成事心法》-冯唐.jpg",
       "douban": "https://book.douban.com/subject/35267458/"
     },
+    "ed645ad16eb0": {
+      "src": "media/books/ed645ad16eb0.jpg",
+      "stem": "《冯唐诗百首》-冯唐.jpg",
+      "douban": "https://book.douban.com/subject/24856639/"
+    },
+    "7f448ba849e0": {
+      "src": "media/books/7f448ba849e0.jpg",
+      "stem": "《富爸爸穷爸爸》-罗伯特·清崎.jpg",
+      "douban": "https://book.douban.com/subject/1033778/"
+    },
     "97f99b1803db": {
       "src": "media/books/97f99b1803db.jpg",
       "stem": "《钢铁是怎样炼成的》-尼古拉·奥斯特洛夫斯基.jpg",
@@ -6726,6 +7516,11 @@
       "src": "media/books/8fb651c4258f.jpg",
       "stem": "《高难度谈话》-道格拉斯·斯通.jpg",
       "douban": "https://book.douban.com/subject/26824855/"
+    },
+    "e49b6c108aa9": {
+      "src": "media/books/e49b6c108aa9.jpg",
+      "stem": "《各美其美：北京中轴线与世界都市轴线对比》-吕舟.jpg",
+      "douban": "https://book.douban.com/subject/37422166/"
     },
     "2f63567440b8": {
       "src": "media/books/2f63567440b8.jpg",
@@ -6757,11 +7552,6 @@
       "stem": "《过于喧嚣的孤独》-博胡米尔·赫拉巴尔.jpg",
       "douban": "https://book.douban.com/subject/6781794/"
     },
-    "c40f37111a5d": {
-      "src": "media/books/c40f37111a5d.jpg",
-      "stem": "《哈萨比斯：谷歌AI之脑》-塞巴斯蒂安·马拉比.jpg",
-      "douban": "https://book.douban.com/subject/38357884/"
-    },
     "a347d32b6f5d": {
       "src": "media/books/a347d32b6f5d.jpg",
       "stem": "《浩荡两千年：中国企业公元前7世纪~1869年（十年典藏版）》-吴晓波.jpg",
@@ -6791,6 +7581,11 @@
       "src": "media/books/56cd9fd36987.jpg",
       "stem": "《活着》-余华.jpg",
       "douban": "https://book.douban.com/subject/4913064/"
+    },
+    "63d258e8dd0b": {
+      "src": "media/books/63d258e8dd0b.jpg",
+      "stem": "《机器学习》-周志华.jpg",
+      "douban": "https://book.douban.com/subject/26708119/"
     },
     "98a6f471b647": {
       "src": "media/books/98a6f471b647.jpg",
@@ -6877,10 +7672,20 @@
       "stem": "《京西古道：西山秘径》-黑洞.jpg",
       "douban": "https://book.douban.com/subject/26327417/"
     },
+    "73272426023b": {
+      "src": "media/books/73272426023b.jpg",
+      "stem": "《经济学原理》-曼昆.jpg",
+      "douban": "https://book.douban.com/subject/35005103/"
+    },
     "d0e00198c640": {
       "src": "media/books/d0e00198c640.jpg",
       "stem": "《精进》-采铜.jpg",
       "douban": "https://book.douban.com/subject/26761696/"
+    },
+    "680850920d01": {
+      "src": "media/books/680850920d01.jpg",
+      "stem": "《静坐修道与长生不老》-南怀瑾著述.jpg",
+      "douban": "https://book.douban.com/subject/1160733/"
     },
     "c2355be942aa": {
       "src": "media/books/c2355be942aa.jpg",
@@ -6897,10 +7702,20 @@
       "stem": "《局外人》-阿尔贝·加缪.jpg",
       "douban": "https://book.douban.com/subject/4908885/"
     },
+    "827925dc5a6e": {
+      "src": "media/books/827925dc5a6e.jpg",
+      "stem": "《浪潮之巅》-吴军.jpg",
+      "douban": "https://book.douban.com/subject/6709783/"
+    },
     "475aace080a8": {
       "src": "media/books/475aace080a8.jpg",
       "stem": "《老而不衰的科学》-安德鲁·斯蒂尔.jpg",
       "douban": "https://book.douban.com/subject/36310683/"
+    },
+    "808b3fd9b0e3": {
+      "src": "media/books/808b3fd9b0e3.jpg",
+      "stem": "《历史的教训》-威尔·杜兰特.jpg",
+      "douban": "https://book.douban.com/subject/26279878/"
     },
     "84ee11c53546": {
       "src": "media/books/84ee11c53546.jpg",
@@ -6937,6 +7752,11 @@
       "stem": "《魔鬼约会学》-阮琦.jpg",
       "douban": "https://book.douban.com/subject/25839107/"
     },
+    "21f9fb8077f2": {
+      "src": "media/books/21f9fb8077f2.jpg",
+      "stem": "《纳瓦尔宝典》-埃里克·乔根森.jpg",
+      "douban": "https://book.douban.com/subject/35876121/"
+    },
     "26fd16f7878a": {
       "src": "media/books/26fd16f7878a.jpg",
       "stem": "《你是我的荣耀（杨洋、迪丽热巴主演）》-顾漫.jpg",
@@ -6952,25 +7772,35 @@
       "stem": "《如何解锁逆龄大脑》-乔伊斯·谢弗.jpg",
       "douban": "https://book.douban.com/subject/37932844/"
     },
-    "46a973c7b473": {
-      "src": "media/books/46a973c7b473.jpg",
+    "8268b6e9bb34": {
+      "src": "media/books/8268b6e9bb34.jpg",
       "stem": "《逆向投资心理学》-汉诺·贝克.jpg",
-      "douban": "https://book.douban.com/subject/35066452/"
+      "douban": ""
     },
     "aa063acddd6a": {
       "src": "media/books/aa063acddd6a.jpg",
       "stem": "《年少荒唐》-朱炫.jpg",
       "douban": "https://book.douban.com/subject/26609056/"
     },
+    "5147be71e15e": {
+      "src": "media/books/5147be71e15e.jpg",
+      "stem": "《念念远山》-罗伯特•麦克法伦.jpg",
+      "douban": "https://book.douban.com/subject/36676418/"
+    },
     "f3ae8b52399b": {
       "src": "media/books/f3ae8b52399b.jpg",
       "stem": "《牛奶可乐经济学（完整版）》-罗伯特·弗兰克.jpg",
       "douban": "https://book.douban.com/subject/5402682/"
     },
+    "6994f7008eef": {
+      "src": "media/books/6994f7008eef.jpg",
+      "stem": "《欧洲之旅》-余秋雨.jpg",
+      "douban": "https://book.douban.com/subject/1083465/"
+    },
     "a744f45e8556": {
       "src": "media/books/a744f45e8556.jpg",
       "stem": "B5-科技科普-跑步心理学_MSH_v3.jpg",
-      "douban": "https://book.douban.com/subject/1291958/"
+      "douban": ""
     },
     "5d30fe6c345c": {
       "src": "media/books/5d30fe6c345c.jpg",
@@ -6987,6 +7817,11 @@
       "stem": "《葡萄酒全书》-林裕森.jpg",
       "douban": "https://book.douban.com/subject/4194912/"
     },
+    "9d1aed896ec9": {
+      "src": "media/books/9d1aed896ec9.jpg",
+      "stem": "《企业生命周期》-伊查克·爱迪思.jpg",
+      "douban": "https://book.douban.com/subject/27155410/"
+    },
     "43f286e32a1b": {
       "src": "media/books/43f286e32a1b.jpg",
       "stem": "《强风吹拂》-三浦紫苑.jpg",
@@ -6996,6 +7831,11 @@
       "src": "media/books/9d223df064c0.jpg",
       "stem": "《轻断食：正在横扫全球的瘦身革命》-麦克尔·莫斯利 咪咪·史宾赛.jpg",
       "douban": "https://book.douban.com/subject/25882638/"
+    },
+    "ac8586ef266b": {
+      "src": "media/books/ac8586ef266b.jpg",
+      "stem": "《穷爸爸富爸爸》-罗伯特·清崎.jpg",
+      "douban": "https://book.douban.com/subject/1033778/"
     },
     "d62ffa6beab0": {
       "src": "media/books/d62ffa6beab0.jpg",
@@ -7007,10 +7847,25 @@
       "stem": "《躯干跑步法》-金哲彦.jpg",
       "douban": "https://book.douban.com/subject/26840456/"
     },
+    "bc1056a4fc03": {
+      "src": "media/books/bc1056a4fc03.jpg",
+      "stem": "《去，你的旅行》-阿Sam.jpg",
+      "douban": "https://book.douban.com/subject/6845414/"
+    },
     "a0d1173646ef": {
       "src": "media/books/a0d1173646ef.jpg",
       "stem": "《让我们灵魂激荡身体欢愉：一个男科医生的手记》-任黎明.jpg",
       "douban": "https://book.douban.com/subject/34459741/"
+    },
+    "c9d91ac4b2e7": {
+      "src": "media/books/c9d91ac4b2e7.jpg",
+      "stem": "《人类简史：从动物到上帝》-尤瓦尔·赫拉利.jpg",
+      "douban": "https://book.douban.com/subject/25985021/"
+    },
+    "7214440625ca": {
+      "src": "media/books/7214440625ca.jpg",
+      "stem": "《人人都是产品经理》-苏杰.jpg",
+      "douban": "https://book.douban.com/subject/4723970/"
     },
     "6d8cc6d05643": {
       "src": "media/books/6d8cc6d05643.jpg",
@@ -7022,6 +7877,11 @@
       "stem": "《人生的智慧》-叔本华.jpg",
       "douban": "https://book.douban.com/subject/25867570/"
     },
+    "530b0d88e0ed": {
+      "src": "media/books/530b0d88e0ed.jpg",
+      "stem": "《人生十二法则》-乔丹·彼得森.jpg",
+      "douban": "https://book.douban.com/subject/34870933/"
+    },
     "6f9abc26708b": {
       "src": "media/books/6f9abc26708b.jpg",
       "stem": "《认知驱动：做成一件对他人很有用的事》-周岭.jpg",
@@ -7032,15 +7892,15 @@
       "stem": "《如果没有今天，明天会不会有昨天？》-伊夫·博萨尔特.jpg",
       "douban": "https://book.douban.com/subject/26949210/"
     },
-    "ff5240ca8a02": {
-      "src": "media/books/ff5240ca8a02.jpg",
-      "stem": "《如果我们的语言是威士忌》-村上春树.jpg",
-      "douban": "https://book.douban.com/subject/25743459/"
-    },
     "86ecb10d09a8": {
       "src": "media/books/86ecb10d09a8.jpg",
       "stem": "《如何正确吵架》-朱迪斯·莱特 鲍勃·莱特.jpg",
       "douban": "https://book.douban.com/subject/30416747/"
+    },
+    "fb79669cd6d4": {
+      "src": "media/books/fb79669cd6d4.jpg",
+      "stem": "《三体》-刘慈欣.jpg",
+      "douban": "https://book.douban.com/subject/2567698/"
     },
     "e261bfd1c9b3": {
       "src": "media/books/e261bfd1c9b3.jpg",
@@ -7072,11 +7932,6 @@
       "stem": "《身体由我：关于了不起的女性身体的一切》-希拉·德利兹.jpg",
       "douban": "https://book.douban.com/subject/35643334/"
     },
-    "ac5b50877107": {
-      "src": "media/books/ac5b50877107.jpg",
-      "stem": "《生死疲劳》-莫言.jpg",
-      "douban": "https://book.douban.com/subject/35587028/"
-    },
     "2f5462750a56": {
       "src": "media/books/2f5462750a56.jpg",
       "stem": "B5-科技科普-失控_MSH_v3.jpg",
@@ -7087,40 +7942,45 @@
       "stem": "《失乐园》-渡边淳一.jpg",
       "douban": "https://book.douban.com/subject/25891771/"
     },
+    "9a50cdf04755": {
+      "src": "media/books/9a50cdf04755.jpg",
+      "stem": "《十分钟冥想》-安迪·普迪科姆.jpg",
+      "douban": "https://book.douban.com/subject/34888157/"
+    },
     "f41c2ac7a929": {
       "src": "media/books/f41c2ac7a929.jpg",
       "stem": "《时寒冰说：未来二十年，经济大趋势》-时寒冰.jpg",
       "douban": "https://book.douban.com/subject/25902226/"
     },
-    "b57fb4b905f2": {
-      "src": "media/books/b57fb4b905f2.jpg",
-      "stem": "《食话食说》-谢天.jpg",
-      "douban": "https://book.douban.com/subject/26602638/"
-    },
-    "8fa5ed110de2": {
-      "src": "media/books/8fa5ed110de2.jpg",
+    "2945e4a75654": {
+      "src": "media/books/2945e4a75654.jpg",
       "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森（第25-32章）.jpg",
       "douban": "https://book.douban.com/subject/6798611/"
     },
-    "269deaaf9764": {
-      "src": "media/books/269deaaf9764.jpg",
+    "9fce16485309": {
+      "src": "media/books/9fce16485309.jpg",
       "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森（第9-16章）.jpg",
       "douban": "https://book.douban.com/subject/6798611/"
     },
-    "229b299ed41f": {
-      "src": "media/books/229b299ed41f.jpg",
+    "ddeb5b558992": {
+      "src": "media/books/ddeb5b558992.jpg",
       "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森（第1-8章）.jpg",
       "douban": "https://book.douban.com/subject/6798611/"
     },
-    "9ce24c7dba25": {
-      "src": "media/books/9ce24c7dba25.jpg",
+    "3ff2ab30bf3b": {
+      "src": "media/books/3ff2ab30bf3b.jpg",
       "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森（第33-41章）.jpg",
       "douban": "https://book.douban.com/subject/6798611/"
     },
-    "32ee6d005c22": {
-      "src": "media/books/32ee6d005c22.jpg",
+    "90acffe20d37": {
+      "src": "media/books/90acffe20d37.jpg",
       "stem": "《史蒂夫·乔布斯传》-沃尔特·艾萨克森（第17-24章）.jpg",
       "douban": "https://book.douban.com/subject/6798611/"
+    },
+    "0d93dfa88785": {
+      "src": "media/books/0d93dfa88785.jpg",
+      "stem": "《世界是什么》-卡尔·萨根.jpg",
+      "douban": "https://book.douban.com/subject/34926621/"
     },
     "9fbbac7acc0b": {
       "src": "media/books/9fbbac7acc0b.jpg",
@@ -7132,6 +7992,11 @@
       "stem": "《衰老生物学》-罗杰·麦克唐纳.jpg",
       "douban": "https://book.douban.com/subject/26906987/"
     },
+    "d8942d0b8f0f": {
+      "src": "media/books/d8942d0b8f0f.jpg",
+      "stem": "《思辨与立场》-理查德·保罗.jpg",
+      "douban": "https://book.douban.com/subject/26872634/"
+    },
     "f64dd36678e4": {
       "src": "media/books/f64dd36678e4.jpg",
       "stem": "《思考的乐趣：Matrix67数学笔记》-顾森.jpg",
@@ -7142,10 +8007,10 @@
       "stem": "《苏东坡传》-林语堂.jpg",
       "douban": "https://book.douban.com/subject/30171389/"
     },
-    "1fa839f6f25b": {
-      "src": "media/books/1fa839f6f25b.jpg",
-      "stem": "《苏菲的世界》-乔斯坦·贾德.jpg",
-      "douban": "https://book.douban.com/subject/27172839/"
+    "a743c6d0bcb0": {
+      "src": "media/books/a743c6d0bcb0.jpg",
+      "stem": "《随机漫步的傻瓜》-纳西姆·尼古拉斯·塔勒布.jpg",
+      "douban": "https://book.douban.com/subject/10773362/"
     },
     "ac456d52a468": {
       "src": "media/books/ac456d52a468.jpg",
@@ -7162,6 +8027,21 @@
       "stem": "《檀香刑》-莫言.jpg",
       "douban": "https://book.douban.com/subject/26905337/"
     },
+    "b6cfce8d4278": {
+      "src": "media/books/b6cfce8d4278.jpg",
+      "stem": "《逃不开的经济周期》-拉斯·特维德.jpg",
+      "douban": "https://book.douban.com/subject/20272113/"
+    },
+    "d8d6faef2d67": {
+      "src": "media/books/d8d6faef2d67.jpg",
+      "stem": "《天空不设限》-杰夫·霍金斯.jpg",
+      "douban": "https://book.douban.com/subject/37356655/"
+    },
+    "b43d031b518c": {
+      "src": "media/books/b43d031b518c.jpg",
+      "stem": "《天生就会跑》-克里斯托弗·麦克杜格尔.jpg",
+      "douban": "https://book.douban.com/subject/11542577/"
+    },
     "07810fdd92e6": {
       "src": "media/books/07810fdd92e6.jpg",
       "stem": "《天堂向左，深圳往右》-慕容雪村.jpg",
@@ -7172,15 +8052,25 @@
       "stem": "《同名同姓受害者协会》-下村敦史.jpg",
       "douban": "https://book.douban.com/subject/35776311/"
     },
+    "4a4f74e9c2ef": {
+      "src": "media/books/4a4f74e9c2ef.jpg",
+      "stem": "《投资最重要的事》-霍华德·马克斯.jpg",
+      "douban": "https://book.douban.com/subject/10799082/"
+    },
     "43e50c8674e2": {
       "src": "media/books/43e50c8674e2.jpg",
       "stem": "《图解HTTP》-上野宣.jpg",
       "douban": "https://book.douban.com/subject/25863515/"
     },
+    "76c3d7df9e93": {
+      "src": "media/books/76c3d7df9e93.jpg",
+      "stem": "《徒步百科：户外徒步实战指南》-未知.jpg",
+      "douban": "https://book.douban.com/subject/37536789/"
+    },
     "895a71d8ccaf": {
       "src": "media/books/895a71d8ccaf.jpg",
       "stem": "《推荐系统实践》-项亮.jpg",
-      "douban": "https://book.douban.com/subject/10769749/"
+      "douban": ""
     },
     "5c1b858bc8d2": {
       "src": "media/books/5c1b858bc8d2.jpg",
@@ -7227,8 +8117,13 @@
       "stem": "《文城》-余华.jpg",
       "douban": "https://book.douban.com/subject/35335514/"
     },
-    "8fe4a1c200c2": {
-      "src": "media/books/8fe4a1c200c2.jpg",
+    "8b419cab826f": {
+      "src": "media/books/8b419cab826f.jpg",
+      "stem": "《我的经验与教训》-苏世民.jpg",
+      "douban": "https://book.douban.com/subject/34952676/"
+    },
+    "bdbc65e42c0c": {
+      "src": "media/books/bdbc65e42c0c.jpg",
       "stem": "《我的最后一本减肥书》-仰望尾迹云.jpg",
       "douban": "https://book.douban.com/subject/36103172/"
     },
@@ -7272,6 +8167,11 @@
       "stem": "《鞋狗》-菲尔·奈特.jpg",
       "douban": "https://book.douban.com/subject/26860776/"
     },
+    "ff148c2a374c": {
+      "src": "media/books/ff148c2a374c.jpg",
+      "stem": "《心流》-米哈里·契克森米哈赖.jpg",
+      "douban": "https://book.douban.com/subject/27186106/"
+    },
     "04e23bfc9b7b": {
       "src": "media/books/04e23bfc9b7b.jpg",
       "stem": "《信息简史》-詹姆斯·格雷克.jpg",
@@ -7307,6 +8207,21 @@
       "stem": "《演讲的力量》-克里斯·安德森.jpg",
       "douban": "https://book.douban.com/subject/26799348/"
     },
+    "3b01d657c3be": {
+      "src": "media/books/3b01d657c3be.jpg",
+      "stem": "《养老人生：新机遇，再出发》-钱理群.jpg",
+      "douban": "https://book.douban.com/subject/37136070/"
+    },
+    "5e3ed2bf9b73": {
+      "src": "media/books/5e3ed2bf9b73.jpg",
+      "stem": "《遥远的救世主》-豆豆.jpg",
+      "douban": "https://book.douban.com/subject/1322455/"
+    },
+    "b740df94b778": {
+      "src": "media/books/b740df94b778.jpg",
+      "stem": "《野蛮进化》-蒂姆·格罗弗.jpg",
+      "douban": "https://book.douban.com/subject/25901055/"
+    },
     "6626a0b974f2": {
       "src": "media/books/6626a0b974f2.jpg",
       "stem": "《一地鸡毛（典藏版）》-刘震云.jpg",
@@ -7317,10 +8232,25 @@
       "stem": "《一句顶一万句（典藏版）》-刘震云.jpg",
       "douban": "https://book.douban.com/subject/36062390/"
     },
+    "024519f93429": {
+      "src": "media/books/024519f93429.jpg",
+      "stem": "《艺术的故事》-贡布里希.jpg",
+      "douban": "https://book.douban.com/subject/3162991/"
+    },
+    "7e9e0e16ed10": {
+      "src": "media/books/7e9e0e16ed10.jpg",
+      "stem": "《周易》-廖名春.jpg",
+      "douban": "https://book.douban.com/subject/25782877/"
+    },
     "383ce1aff6c2": {
       "src": "media/books/383ce1aff6c2.jpg",
       "stem": "《易经与现代生活》-刘君祖.jpg",
       "douban": "https://book.douban.com/subject/35141014/"
+    },
+    "20e210c7af4d": {
+      "src": "media/books/20e210c7af4d.jpg",
+      "stem": "《易经真的很容易》-曾仕强 刘君政.jpg",
+      "douban": "https://book.douban.com/subject/3759916/"
     },
     "18dda8655f78": {
       "src": "media/books/18dda8655f78.jpg",
@@ -7332,20 +8262,45 @@
       "stem": "《有本事》-冯唐.jpg",
       "douban": "https://book.douban.com/subject/35496147/"
     },
+    "bc123d3e2d6c": {
+      "src": "media/books/bc123d3e2d6c.jpg",
+      "stem": "《有钱人和你想的不一样》-哈维·艾克.jpg",
+      "douban": "https://book.douban.com/subject/38226186/"
+    },
     "1fe454d7b3bc": {
       "src": "media/books/1fe454d7b3bc.jpg",
       "stem": "《有闲阶级论（译文经典）》-索尔斯坦·凡勃仑.jpg",
       "douban": "https://book.douban.com/subject/34785073/"
+    },
+    "e412a1bce44a": {
+      "src": "media/books/e412a1bce44a.jpg",
+      "stem": "《俞军产品方法论》-俞军.jpg",
+      "douban": "https://book.douban.com/subject/34907971/"
     },
     "4d4f57eaf7b5": {
       "src": "media/books/4d4f57eaf7b5.jpg",
       "stem": "《娱乐至死》-尼尔·波兹曼.jpg",
       "douban": "https://book.douban.com/subject/26319730/"
     },
+    "b66886d19cd2": {
+      "src": "media/books/b66886d19cd2.jpg",
+      "stem": "《瑜伽经》-钵颠阇利.jpg",
+      "douban": "https://book.douban.com/subject/26875414/"
+    },
     "b300f2397298": {
       "src": "media/books/b300f2397298.jpg",
       "stem": "《原谅我红尘颠倒》-慕容雪村.jpg",
       "douban": "https://book.douban.com/subject/3274851/"
+    },
+    "2ef3fe155fc6": {
+      "src": "media/books/2ef3fe155fc6.jpg",
+      "stem": "《原则》-瑞·达利欧.jpg",
+      "douban": "https://book.douban.com/subject/27608239/"
+    },
+    "cae80a710328": {
+      "src": "media/books/cae80a710328.jpg",
+      "stem": "《原则：应对变化中的世界秩序》-瑞·达利欧.jpg",
+      "douban": "https://book.douban.com/subject/27608239/"
     },
     "47aa6932a4fb": {
       "src": "media/books/47aa6932a4fb.jpg",
@@ -7361,6 +8316,11 @@
       "src": "media/books/743b48d4bcad.jpg",
       "stem": "《在细雨中呼喊》-余华.jpg",
       "douban": "https://book.douban.com/subject/20421947/"
+    },
+    "ddb644a228c7": {
+      "src": "media/books/ddb644a228c7.jpg",
+      "stem": "《噪声》-丹尼尔·卡尼曼.jpg",
+      "douban": "https://book.douban.com/subject/35541399/"
     },
     "db3f7c3bd42d": {
       "src": "media/books/db3f7c3bd42d.jpg",
@@ -7392,6 +8352,11 @@
       "stem": "《周鸿祎自述：我的互联网方法论》-周鸿祎.jpg",
       "douban": "https://book.douban.com/subject/25928983/"
     },
+    "6e8a0f7ecf73": {
+      "src": "media/books/6e8a0f7ecf73.jpg",
+      "stem": "《周期》-霍华德·马克斯.jpg",
+      "douban": "https://book.douban.com/subject/30443502/"
+    },
     "24cd15be9be4": {
       "src": "media/books/24cd15be9be4.jpg",
       "stem": "《周易大师》-程小程.jpg",
@@ -7401,11 +8366,6 @@
       "src": "media/books/8cf1b4709024.jpg",
       "stem": "《助推》-理查德·塞勒.jpg",
       "douban": "https://book.douban.com/subject/30128227/"
-    },
-    "fa94f295d9de": {
-      "src": "media/books/fa94f295d9de.jpg",
-      "stem": "《追风筝的人》-卡勒德·胡赛尼.jpg",
-      "douban": "https://book.douban.com/subject/1770782/"
     },
     "03a7022d577c": {
       "src": "media/books/03a7022d577c.jpg",
@@ -7422,15 +8382,40 @@
       "stem": "《最好的告别》-阿图·葛文德.jpg",
       "douban": "https://book.douban.com/subject/26576861/"
     },
+    "0eba30ce20cb": {
+      "src": "media/books/0eba30ce20cb.jpg",
+      "stem": "《最小阻力之路》-罗伯特·弗里茨.jpg",
+      "douban": "https://book.douban.com/subject/35449832/"
+    },
     "b9af4ed134ae": {
       "src": "media/books/b9af4ed134ae.jpg",
       "stem": "《最重要的事只有一件》-加里·凯勒.jpg",
       "douban": "https://book.douban.com/subject/26656532/"
     },
+    "023b9196c117": {
+      "src": "media/books/023b9196c117.jpg",
+      "stem": "《做最擅长的事：沈南鹏传》-张笑恒.jpg",
+      "douban": "https://book.douban.com/subject/26834459/"
+    },
+    "2480f4494cd9": {
+      "src": "media/books/2480f4494cd9.jpg",
+      "stem": "《AI Engineering：Building Applications with Foundation Models》-Chip Huyen.jpg",
+      "douban": "https://book.douban.com/subject/38236657/"
+    },
+    "b93c3db85c70": {
+      "src": "media/books/b93c3db85c70.jpg",
+      "stem": "《Apache SkyWalking实战》-吴晟.jpg",
+      "douban": "https://book.douban.com/subject/35148417/"
+    },
     "1460200e3bdc": {
       "src": "media/books/1460200e3bdc.jpg",
       "stem": "《Barolo and Barbaresco》-凯琳·奥基夫.jpg",
       "douban": "https://book.douban.com/subject/35749772/"
+    },
+    "829ce6525d8b": {
+      "src": "media/books/829ce6525d8b.jpg",
+      "stem": "《Build a Large Language Model (From Scratch)》-塞巴斯蒂安·拉施卡.jpg",
+      "douban": "https://book.douban.com/subject/36808317/"
     },
     "12b9467588a0": {
       "src": "media/books/12b9467588a0.jpg",
