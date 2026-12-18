@@ -13,3 +13,13 @@ export const BASE_NAME = `/${SITE_SLUG}`;
 
 /** vite.config.ts 的 base（带尾斜杠）。 */
 export const SITE_BASE = `${BASE_NAME}/`;
+
+/**
+ * 站点变现配置。刻意集中在一处、全部可选：
+ *   - supportUrl：赞赏/赞助页（爱发电、Buy Me a Coffee 等）。留空则不显示入口，
+ *     绝不放编造的链接；拿到账号后填一行即可全站生效。
+ *   - supportLabel：入口文案（默认「支持我」）。
+ * 订阅入口不需要配置：RSS 地址是构建期确定的（/uRead/rss.xml）。
+ */
+export const SUPPORT_URL = '';
+export const SUPPORT_LABEL = '支持我';
