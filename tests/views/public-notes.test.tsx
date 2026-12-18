@@ -74,7 +74,8 @@ const manifest = {
 beforeEach(() => {
   vi.stubGlobal('fetch', vi.fn(async (input: string) => {
     const url = String(input);
-    const body = url.includes('id-map.json') ? idMap
+    const body = url.includes('backlinks.json') ? { version: 'v1', links: { [noteA.slug]: [noteC.slug] } }
+      : url.includes('id-map.json') ? idMap
       : url.includes('slugs.json')
       ? { [noteA.slug]: noteA.content_hash, [noteB.slug]: noteB.content_hash }
       : url.includes('/detail/hash-aaaa.json') ? noteA
@@ -185,6 +186,16 @@ describe('公开笔记详情', () => {
     render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
     expect(await screen.findByRole('button', { name: '导出 CSV' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '导出全量 JSON' })).toBeInTheDocument();
+  });
+
+  it('显示反向链接：被哪些笔记引用', async () => {
+    renderDetail(noteA.slug);
+    expect(await screen.findByText('被 1 篇笔记引用')).toBeInTheDocument();
+    // 相关阅读区也可能列出同一本（同分类），只断言反链区里的链接指向永久 ID。
+    const section = screen.getByRole('region', { name: '被 1 篇笔记引用' })
+      ?? document.querySelector('[aria-labelledby="backlinks-title"]')?.parentElement;
+    const links = [...(section?.querySelectorAll('a') ?? [])];
+    expect(links.some((a) => a.getAttribute('href') === `/read/${noteC.note_id}`)).toBe(true);
   });
 
   it('永久 ID 地址直接渲染，不再跳转', async () => {
