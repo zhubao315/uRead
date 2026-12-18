@@ -178,6 +178,15 @@ describe('公开笔记详情', () => {
     expect(next?.getAttribute('href')).toBe(`/read/${noteC.note_id}`);
   });
 
+  it('详情页提供「导出 Markdown」，列表页提供档案导出', async () => {
+    renderDetail(noteA.slug);
+    expect(await screen.findByRole('button', { name: '导出 Markdown' })).toBeInTheDocument();
+    cleanup();
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    expect(await screen.findByRole('button', { name: '导出 CSV' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: '导出全量 JSON' })).toBeInTheDocument();
+  });
+
   it('永久 ID 地址直接渲染，不再跳转', async () => {
     render(
       <MemoryRouter initialEntries={[`/read/${noteA.note_id}`]}>
