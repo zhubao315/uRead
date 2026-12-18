@@ -132,6 +132,21 @@ export function watchPublicNotes(
 }
 
 /**
+ * 反向链接索引：目标 slug → 引用它的 slug 列表（sync-notes 生成 backlinks.json）。
+ * 详情页展示「被哪些笔记引用」——知识网络的回头路，模块级缓存只拉一次。
+ */
+let backlinksPromise: Promise<Record<string, string[]>> | null = null;
+export function loadBacklinks(): Promise<Record<string, string[]>> {
+  backlinksPromise ??= getJson<{ links?: Record<string, string[]> }>(`${SITE_BASE}notes/backlinks.json`)
+    .then((data) => data.links ?? {})
+    .catch((error) => {
+      backlinksPromise = null;
+      throw error;
+    });
+  return backlinksPromise;
+}
+
+/**
  * 全文搜索索引：slug → 去语法纯文本（sync-notes 生成的 search-text.json）。
  * 首次调用才下载，模块级缓存——只有真正搜索的人为它付流量。
  */
