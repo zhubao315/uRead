@@ -36,6 +36,7 @@ export interface PublicNoteRecord {
 
 export function parseFrontmatter(text: string): ParsedFrontmatter;
 export function slugFor(relativePath: string): string;
+export function wikilinkTargets(markdown: string): string[];
 export function publicNote(record: NoteRecord, relativePath: string, noteId?: string): PublicNoteRecord;
 export function narrationText(markdown: string): string;
 export function splitForTts(text: string, maxChars?: number): string[];
