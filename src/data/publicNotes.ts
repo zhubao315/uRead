@@ -89,6 +89,9 @@ export async function loadPublicNotes(): Promise<PublicNotesResult> {
 /**
  * 轮询 manifest。返回停止函数；组件卸载时必须调用，否则切页面仍在打网络。
  * 判据是 version 变化，不是「又拉了一次」——同一版本不回调，避免无意义的重渲染。
+ *
+ * 版本变化后重拉的是轻量索引（loadNoteIndexResult，~1.9MB），不是 26MB 的
+ * notes.json——列表/搜索只用索引字段，全文按需在详情页单篇加载。
  */
 export function watchPublicNotes(
   currentVersion: string,
@@ -106,7 +109,7 @@ export function watchPublicNotes(
       const manifest = await getJson<NotesManifest>(`${URLS.manifest}?t=${Date.now()}`);
       if (!stopped && manifest.version !== currentVersion) {
         currentVersion = manifest.version;
-        onChange(await loadPublicNotes());
+        onChange(await loadNoteIndexResult());
       }
     } catch {
       // 轮询失败不打扰正在阅读的人；下次再试。显式刷新由用户自己点。
@@ -128,14 +131,40 @@ export function watchPublicNotes(
   };
 }
 
-/** 正文搜索：标题、别名、标签、正文都算，空格分词取 AND。 */
-export function filterNotes(notes: PublicNote[], query: string): PublicNote[] {
+/**
+ * 全文搜索索引：slug → 去语法纯文本（sync-notes 生成的 search-text.json）。
+ * 首次调用才下载，模块级缓存——只有真正搜索的人为它付流量。
+ */
+let searchTextPromise: Promise<Record<string, string>> | null = null;
+export function loadSearchText(priority: 'high' | 'low' | 'auto' = 'auto'): Promise<Record<string, string>> {
+  searchTextPromise ??= (async () => {
+    const response = await fetch(`${SITE_BASE}notes/search-text.json`, { cache: 'no-store', priority });
+    if (!response.ok) throw new Error(`${response.status} search-text.json`);
+    const data = (await response.json()) as { entries?: Record<string, string> } | Record<string, string>;
+    return (data as { entries?: Record<string, string> }).entries ?? (data as Record<string, string>);
+  })().catch((error) => {
+    // 加载失败不缓存失败结果：下次输入关键词可以再试。
+    searchTextPromise = null;
+    throw error;
+  });
+  return searchTextPromise;
+}
+
+/**
+ * 正文搜索：标题、别名、标签、正文都算，空格分词取 AND。
+ * searchText 到位前用摘要兜底（body 字段此时是 excerpt），到位后是全文。
+ */
+export function filterNotes(
+  notes: PublicNote[],
+  query: string,
+  searchText?: Record<string, string> | null,
+): PublicNote[] {
   const words = query.trim().split(/\s+/).filter(Boolean);
   if (words.length === 0) {
     return notes;
   }
   const haystack = (note: PublicNote) =>
-    [note.title, note.author, ...note.aliases, ...note.tags, note.body].join('\n').toLowerCase();
+    [note.title, note.author, ...note.aliases, ...note.tags, searchText?.[note.slug] ?? note.body].join('\n').toLowerCase();
   return notes.filter((note) => {
     const text = haystack(note);
     return words.every((word) => text.includes(word.toLowerCase()));
