@@ -15,6 +15,8 @@ import { TagsIcon, ListIcon, BookOpenIcon } from '../components/icons';
 import { SITE_BASE } from '../config';
 import { filterNotes, loadNoteIndexResult, loadSearchText, watchPublicNotes, type PublicNotesResult } from '../data/publicNotes';
 import { noteHref } from '../data/noteRoutes';
+import { archiveToCsv, archiveToJson, downloadBlob, exportDate } from '../data/exportArchive';
+import { loadPublicNotes } from '../data/publicNotes';
 import { useNoteCovers } from '../hooks/useNoteCovers';
 
 /**
@@ -35,6 +37,36 @@ const PublicNotesView: React.FC = () => {
   // 全文搜索索引按需加载：用户真正输入关键词才开始下载，首屏不为搜索付流量。
   const [searchText, setSearchText] = useState<Record<string, string> | null>(null);
   const searchTextStarted = useRef(false);
+  // 全量 JSON 导出两步走：第一次点击只亮警示，再点才下载 26MB——不弹 confirm，可访问性更好。
+  const [confirmFullExport, setConfirmFullExport] = useState(false);
+  const [exportingFull, setExportingFull] = useState(false);
+
+  const exportCsv = () => {
+    const rows = (result?.notes ?? []).map((note) => ({
+      title: note.title,
+      author: note.author,
+      category: note.category,
+      updated: note.updated,
+      tags: note.tags,
+      noteId: note.note_id ?? '',
+      url: `https://zhubao315.github.io/uRead/read/${note.note_id || encodeURIComponent(note.slug)}`,
+    }));
+    downloadBlob(`uRead-reading-archive-${exportDate()}.csv`, archiveToCsv(rows), 'text/csv');
+  };
+
+  const exportFullJson = async () => {
+    if (!confirmFullExport || exportingFull) return;
+    setExportingFull(true);
+    try {
+      const snapshot = await loadPublicNotes();
+      if (snapshot.available) {
+        downloadBlob(`uRead-reading-archive-full-${exportDate()}.json`, archiveToJson(snapshot.notes), 'application/json');
+      }
+    } finally {
+      setExportingFull(false);
+      setConfirmFullExport(false);
+    }
+  };
 
   const refresh = async () => {
     setLoading(true);
@@ -158,6 +190,19 @@ const PublicNotesView: React.FC = () => {
             随手翻一篇
           </button>
         ) : null}
+        <div className="ml-auto flex items-center gap-2">
+          <button type="button" onClick={exportCsv}
+            title="导出当前列表为 CSV（书名/作者/分类/标签/永久地址），用已加载数据，不额外下载"
+            className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 hover:bg-gray-50">
+            导出 CSV
+          </button>
+          <button type="button" onClick={() => void exportFullJson()}
+            disabled={exportingFull}
+            title="下载全部笔记正文的完整备份（约 26MB），需要点两次确认"
+            className={`rounded-lg border px-3 py-2 text-sm ${confirmFullExport ? 'border-amber-400 bg-amber-50 text-amber-800' : 'border-gray-300 bg-white text-gray-700 hover:bg-gray-50'}`}>
+            {exportingFull ? '正在打包…' : confirmFullExport ? '确认下载全量 JSON（~26MB）' : '导出全量 JSON'}
+          </button>
+        </div>
       </div>
 
       <div className="mb-5 flex flex-wrap gap-2">
