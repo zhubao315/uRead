@@ -12,6 +12,7 @@
  * 客户端 hydration 后 document.title 会被视图接管，静态标签只服务爬虫与分享卡片。
  */
 
+import { closeSync, openSync, readSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -77,6 +78,48 @@ const plainExcerpt = (text, limit = 150) => String(text ?? '')
   .trim()
   .slice(0, limit);
 
+/** 从 JPEG 头部读真实像素尺寸（不整读文件，只取前 128KB 足够扫到 SOF 段）。 */
+const jpegSize = (() => {
+  const cache = new Map();
+  return (relPath) => {
+    if (cache.has(relPath)) return cache.get(relPath);
+    let size = null;
+    try {
+      const fd = openSync(path.join(ROOT, 'public', relPath), 'r');
+      try {
+        const buf = Buffer.alloc(128 * 1024);
+        const bytes = readSync(fd, buf, 0, buf.length, 0);
+        let i = 2;
+        while (i + 9 < bytes) {
+          if (buf[i] !== 0xff) { i += 1; continue; }
+          const marker = buf[i + 1];
+          if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+            size = { width: buf.readUInt16BE(i + 7), height: buf.readUInt16BE(i + 5) };
+            break;
+          }
+          if (marker === 0xd8 || (marker >= 0xd0 && marker <= 0xd9) || marker === 0x01) { i += 2; continue; }
+          i += 2 + buf.readUInt16BE(i + 2);
+        }
+      } finally {
+        closeSync(fd);
+      }
+    } catch {
+      size = null;
+    }
+    cache.set(relPath, size);
+    return size;
+  };
+})();
+
+/** 书名解析：《1984》-乔治·奥威尔 → 1984；无《》时去掉结尾的 -作者。 */
+const bookTitleOf = (note) => {
+  const title = String(note.title ?? '').trim();
+  const bracketed = title.match(/^《([^》]+)》/);
+  if (bracketed) return bracketed[1];
+  const suffix = note.author ? `-${note.author}` : '';
+  return suffix && title.endsWith(suffix) ? title.slice(0, -suffix.length) : title;
+};
+
 // 路由反查表：一次建好，避免每条 fallback 都线性扫全量笔记。
 const noteByRoute = new Map();
 for (const note of notes) {
@@ -103,12 +146,36 @@ const seoFor = (route) => {
     const canonical = `${SITE}/read/${note.note_id || encodeURIComponent(note.slug)}/`;
     const description = plainExcerpt(note.excerpt) || `《${note.title}》读书笔记：${note.author || '作者未标注'}。`;
     const cover = noteCovers[note.slug];
+    const dims = cover ? jpegSize(cover) : null;
+    const bookName = bookTitleOf(note);
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: note.title,
+      description,
+      url: canonical,
+      inLanguage: 'zh-CN',
+      ...(note.updated ? { dateModified: note.updated } : {}),
+      ...(cover ? { image: `${SITE}/${cover}` } : {}),
+      author: { '@type': 'Person', name: '朱宝' },
+      ...(bookName ? {
+        about: {
+          '@type': 'Book',
+          name: bookName,
+          ...(note.author ? { author: { '@type': 'Person', name: note.author } } : {}),
+        },
+      } : {}),
+    };
     return {
       title: `${note.title} · uRead 读书笔记`,
       description,
       canonical,
       type: 'article',
       image: cover ? `${SITE}/${cover}` : '',
+      imageWidth: dims?.width,
+      imageHeight: dims?.height,
+      imageAlt: `《${bookName}》读书笔记`,
+      jsonLd,
     };
   }
   // 改名历史里指向已消失笔记的旧地址：只能给 canonical，不编造标题摘要。
@@ -120,12 +187,31 @@ const seoFor = (route) => {
   if (collection) {
     const canonical = `${SITE}/${collection.section}/${collection.id}/`;
     const art = collectionArt[collection.id];
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: collection.title,
+      description: plainExcerpt(collection.description, 300) || collection.title,
+      url: canonical,
+      inLanguage: 'zh-CN',
+      numberOfItems: collection.book_count ?? (collection.books?.length ?? 0),
+      itemListElement: (collection.books ?? []).slice(0, 300).map((book, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: book.name,
+      })),
+    };
     return {
       title: `${collection.title} · uRead ${collection.kind}`,
       description: plainExcerpt(collection.description) || `${collection.title}：${collection.book_count ?? 0} 本。`,
       canonical,
       type: 'website',
       image: art ? `${SITE}/${art}` : '',
+      // 书单配图统一由 booklist-art 管线生成，实测全部 640x360。
+      imageWidth: art ? 640 : undefined,
+      imageHeight: art ? 360 : undefined,
+      imageAlt: `${collection.title}配图`,
+      jsonLd,
     };
   }
   return null;
@@ -143,12 +229,25 @@ const injectSeo = (html, seo) => {
   replaceTag(/<link rel="canonical" href="[^]*?"\s*\/?>/, `<link rel="canonical" href="${esc(seo.canonical)}" />`);
   replaceTag(/<meta property="og:title" content="[^]*?"\s*\/?>/, seo.title ? `<meta property="og:title" content="${esc(seo.title)}" />` : '');
   replaceTag(/<meta property="og:description" content="[^]*?"\s*\/?>/, seo.description ? `<meta property="og:description" content="${esc(seo.description)}" />` : '');
+  // og:url / og:type 原模板没有，插到 og:title 之后。
+  out = out.replace(/(<meta property="og:title"[^>]*>)/, `$1\n    <meta property="og:type" content="${esc(seo.type)}" />\n    <meta property="og:url" content="${esc(seo.canonical)}" />`);
   // 有封面就换成封面；没有就不动全站默认图。
   if (seo.image) {
     replaceTag(/<meta property="og:image" content="[^]*?"\s*\/?>/, `<meta property="og:image" content="${esc(seo.image)}" />`);
+    // 分享平台按真实尺寸排版卡片；尺寸拿不到就不写，不猜。
+    const imgMeta = [
+      seo.imageWidth ? `\n    <meta property="og:image:width" content="${seo.imageWidth}" />` : '',
+      seo.imageHeight ? `\n    <meta property="og:image:height" content="${seo.imageHeight}" />` : '',
+      `\n    <meta property="og:image:alt" content="${esc(seo.imageAlt ?? '')}" />`,
+    ].join('');
+    out = out.replace(/(<meta property="og:image"[^>]*>)/, `$1${imgMeta}`);
+    // 有图就用大图卡片。
+    replaceTag(/<meta name="twitter:card" content="summary"\s*\/?>/, '<meta name="twitter:card" content="summary_large_image" />');
   }
-  // og:url / og:type 原模板没有，插到 og:title 之后。
-  out = out.replace(/(<meta property="og:title"[^>]*>)/, `$1\n    <meta property="og:type" content="${esc(seo.type)}" />\n    <meta property="og:url" content="${esc(seo.canonical)}" />`);
+  // 结构化数据：爬虫与分享平台都读得懂「这是一篇关于某本书的笔记 / 一份书单」。
+  if (seo.jsonLd) {
+    out = out.replace('</head>', `    <script type="application/ld+json">${JSON.stringify(seo.jsonLd)}</script>\n  </head>`);
+  }
   return out;
 };
 
