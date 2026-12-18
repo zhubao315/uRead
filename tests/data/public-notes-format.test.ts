@@ -15,6 +15,7 @@ import {
   publicNote,
   slugFor,
   splitForTts,
+  wikilinkTargets,
 } from '../../scripts/notes-format.mjs';
 
 const SAMPLE = `---
@@ -143,5 +144,19 @@ describe('GitHub contents URL', () => {
     expect(url).toContain('/contents/07-SOURCES/71-%E4%B9%A6%E7%B1%8D/');
     expect(url).toContain('B1-%E6%96%87%E5%AD%A6%E8%99%9A%E6%9E%84');
     expect(url).toContain('?ref=main');
+  });
+});
+
+describe('wikilinkTargets：反向链接提取', () => {
+  it('取 [[目标|显示名]] 的目标部分，图片嵌入不算', () => {
+    const targets = wikilinkTargets('见 [[《三体》-刘慈欣|三体]] 与 [[裸链接]]，图 ![[封面.jpg]] 不算。');
+    expect(targets).toContain('《三体》-刘慈欣');
+    expect(targets).toContain('裸链接');
+    expect(targets).not.toContain('封面.jpg');
+  });
+
+  it('代码块里的双链不算，目标去重', () => {
+    const targets = wikilinkTargets('[[A]] 与 [[A]]\n\n```\n[[B]]\n```');
+    expect(targets).toEqual(['A']);
   });
 });
