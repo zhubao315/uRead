@@ -438,18 +438,6 @@ const PublicNoteDetailView: React.FC = () => {
       <footer className="mt-10 border-t border-gray-200 pt-4 text-xs text-gray-500">
         来源：Obsidian 私有仓库 · 目录 <code>{note.source_ref.path}</code> · 内容版本 {note.source_ref.sha.slice(0, 12)}
       </footer>
-
-      {progress > 15 ? (
-        <button
-          type="button"
-          aria-label="回到顶部"
-          title="回到顶部"
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-20 right-4 z-40 flex h-10 w-10 items-center justify-center rounded-full border border-gray-300 bg-white/90 text-gray-600 shadow-sm backdrop-blur hover:text-brand md:bottom-8"
-        >
-          ↑
-        </button>
-      ) : null}
     </article>
   );
 };
