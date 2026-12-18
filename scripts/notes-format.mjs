@@ -125,6 +125,20 @@ export function narrationText(markdown) {
     .trim();
 }
 
+/**
+ * 正文里的 wikilink 目标（不含 ![[图片]] 嵌入）。返回去重后的目标名列表，
+ * `[[目标|显示名]]` 取目标部分。供反向链接索引使用。
+ */
+export function wikilinkTargets(markdown) {
+  const text = String(markdown ?? '').replace(/```[\s\S]*?```/g, ' ');
+  const targets = new Set();
+  for (const match of text.matchAll(/(^|[^!])\[\[([^\]\n|]+)(?:\|[^\]\n]*)?\]\]/g)) {
+    const target = match[2].trim();
+    if (target) targets.add(target);
+  }
+  return [...targets];
+}
+
 /** 按句子边界切块，长块再按字符硬切。宁可多切，也不让服务端 4096 token 截断。 */
 export function splitForTts(text, maxChars = 900) {
   const clean = text.replace(/\r/g, '').trim();
