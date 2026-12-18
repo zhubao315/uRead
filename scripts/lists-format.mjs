@@ -46,6 +46,7 @@ export function parseBookRows(body) {
         && /^[\u4e00-\u9fa5A-Za-z·&，, ]{2,24}$/.test(cell.replace(/[*`]/g, ''))) || '',
       note: wikilink ? (wikilink[2] || wikilink[1]).trim() : '',
       note_slug: '',
+      note_id: '',
       note_title: '',
       detail: parts.find((cell) => cell && cell !== name && !cell.includes('[[')
         && cell.replace(/[*`]/g, '').length > 6) || '',
@@ -72,6 +73,7 @@ export function resolveBookLinks(books, notes) {
     const hit = index.get(book.note) ?? index.get(book.name);
     if (hit) {
       book.note_slug = hit.slug;
+      book.note_id = hit.note_id ?? '';
       book.note_title = hit.title;
     }
   }

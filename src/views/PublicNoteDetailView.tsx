@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import SafeMarkdown, { headingId, type WikilinkMap } from '../components/SafeMarkdown';
 import { SITE_BASE } from '../config';
 import { ownBookBySlug } from '../data/ownBooks';
 import { loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
 import { SECTION_LABEL, splitNoteSections } from '../domain/note-sections';
 import { relatedNotes } from '../domain/note-relations';
+import { NOTE_ID_RE, noteHref } from '../data/noteRoutes';
 import { useSpeechPlayer } from '../hooks/useSpeechPlayer';
 import { useWikiImages } from '../hooks/useWikiImages';
 import { HeadphonesIcon } from '../components/icons';
@@ -50,8 +51,9 @@ function loadReadingPrefs(): ReadingPrefs {
 /** 公开笔记详情：正文只读渲染，音频只在确实生成过时显示播放器。 */
 const PublicNoteDetailView: React.FC = () => {
   const { slug = '' } = useParams();
+  const navigate = useNavigate();
   const [note, setNote] = useState<PublicNote | null>(null);
-  const [pool, setPool] = useState<Array<{ slug: string; title: string; category: string; tags: string[]; aliases: string[] }>>([]);
+  const [pool, setPool] = useState<Array<{ slug: string; note_id?: string; title: string; category: string; tags: string[]; aliases: string[] }>>([]);
   const [loading, setLoading] = useState(true);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [speed, setSpeed] = useState(1);
@@ -59,19 +61,33 @@ const PublicNoteDetailView: React.FC = () => {
   const [progress, setProgress] = useState(0);
   const [reading, setReading] = useState<ReadingPrefs>(loadReadingPrefs);
 
+  // 旧地址（中文 slug / 历史别名）加载成功后 Replace 到永久地址 /read/n-xxx，
+  // 地址栏收敛、分享出去的永远是 ASCII 永久 ID；解析失败则原地按 slug 渲染。
+  useEffect(() => {
+    if (!note?.note_id || NOTE_ID_RE.test(slug)) return;
+    navigate(`/read/${note.note_id}`, { replace: true });
+  }, [note, slug, navigate]);
+
   useEffect(() => {
     let alive = true;
     // 正文先到先渲染；相关笔记是增强，不应阻塞阅读。
-    void loadNoteDetail(slug).then((detail) => {
-      if (!alive) return;
-      setNote(detail);
-      setLoading(false);
-    });
+    void loadNoteDetail(slug)
+      .then((detail) => {
+        if (!alive) return;
+        setNote(detail);
+        setLoading(false);
+      })
+      .catch(() => {
+        // 网络故障也要落地：让「读取失败」分支接管，不留未处理的 rejection。
+        if (!alive) return;
+        setNote(null);
+        setLoading(false);
+      });
     // 相关笔记只是增强，用 low 优先级抓取，别和正文/样式抢带宽。
     void loadNoteIndex('low').then((items) => {
       if (!alive) return;
       setPool(items.map((item) => ({
-        slug: item.slug, title: item.title, category: item.category, tags: item.tags, aliases: item.aliases,
+        slug: item.slug, note_id: item.note_id, title: item.title, category: item.category, tags: item.tags, aliases: item.aliases,
       })));
     });
     return () => { alive = false; };
@@ -129,6 +145,10 @@ const PublicNoteDetailView: React.FC = () => {
         pool,
       )
     : [], [note, pool]);
+
+  const noteIds = useMemo(() => Object.fromEntries(
+    pool.filter((item) => item.note_id).map((item) => [item.slug, item.note_id as string]),
+  ), [pool]);
 
   const links = useMemo<WikilinkMap>(() => {
     const map: WikilinkMap = {};
@@ -362,7 +382,7 @@ const PublicNoteDetailView: React.FC = () => {
                 {section.heading}
               </h3>
             ) : null}
-            <SafeMarkdown source={section.body} links={links} images={images} />
+            <SafeMarkdown source={section.body} links={links} images={images} noteIds={noteIds} />
           </section>
         ))}
       </div>
@@ -373,7 +393,7 @@ const PublicNoteDetailView: React.FC = () => {
           <ul className="mt-3 space-y-2">
             {related.map((item) => (
               <li key={item.slug}>
-                <Link to={`/read/${encodeURIComponent(item.slug)}`} className="text-blue-700 hover:underline">{item.title}</Link>
+                <Link to={noteHref(item.slug, item.note_id)} className="text-blue-700 hover:underline">{item.title}</Link>
                 <span className="ml-2 text-xs text-gray-500">{item.reason}</span>
               </li>
             ))}

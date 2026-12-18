@@ -82,6 +82,12 @@ describe('Obsidian frontmatter 解析', () => {
     expect(note.content_hash).toMatch(/^[0-9a-f]{16}$/);
   });
 
+  it('note_id 透传：sync 分配的永久 ID 原样进入公开产物', () => {
+    const note = publicNote({ text: SAMPLE, sha: 'abc123' }, 'B1-文学虚构/示例笔记.md', 'n-0123456789abcdef');
+    expect(note.note_id).toBe('n-0123456789abcdef');
+    expect(publicNote({ text: SAMPLE, sha: 'abc123' }, 'B1-文学虚构/示例笔记.md').note_id).toBe('');
+  });
+
   it('同名文件在不同子类不会撞 slug', () => {
     expect(slugFor('B1-文学虚构/同一个名字.md')).not.toBe(slugFor('B3-认知成长/同一个名字.md'));
   });

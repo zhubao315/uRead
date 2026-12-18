@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { SITE_BASE } from '../config';
 import { loadNoteIndex, type NoteIndexItem } from '../data/publicNotes';
+import { noteHref } from '../data/noteRoutes';
 import { loadPublicLists, type PublicList } from '../data/publicLists';
 
 interface FindBook { id: string; title: string; author: string; note_count?: number; }
@@ -126,7 +127,7 @@ const FindView: React.FC = () => {
             {item.title}<span className="ml-2 text-slate-500">{item.author} · {item.note_count ?? 0} 篇笔记</span>
           </a>)],
         ['读书笔记', groups.notes, (item: NoteIndexItem) => (
-          <Link key={item.slug} to={`/read/${encodeURIComponent(item.slug)}`} className="text-brand hover:underline">{item.title}</Link>)],
+          <Link key={item.slug} to={noteHref(item.slug, item.note_id)} className="text-brand hover:underline">{item.title}</Link>)],
         ['书单', groups.booklists, (item: PublicList) => (
           <Link key={item.id} to={`/lists/${item.id}`} className="text-brand hover:underline">{item.title}</Link>)],
         ['主题阅读', groups.themes, (item: PublicList) => (

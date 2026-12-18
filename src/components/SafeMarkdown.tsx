@@ -1,5 +1,7 @@
 import React from 'react';
 
+import { noteHref } from '../data/noteRoutes';
+
 /**
  * 只读的 Markdown 渲染器：输出 React 节点，**从不使用 dangerouslySetInnerHTML**。
  *
@@ -25,6 +27,8 @@ interface SafeMarkdownProps {
   source: string;
   /** 目标名 → 站内 slug。没有映射的 wikilink 只显示文字，不做假链接。 */
   links?: WikilinkMap;
+  /** slug → 永久 note_id；有映射时双链直接指向 /read/n-xxx。 */
+  noteIds?: Record<string, string>;
   /** 图片文件名 → 静态资源路径；没有映射时显示占位文字，不把标记语法暴露给读者。 */
   images?: WikiImageMap;
 }
@@ -42,7 +46,7 @@ function externalUrl(raw: string): string | null {
   return SAFE_URL.test(url) ? url : null;
 }
 
-function inline(text: string, links: WikilinkMap, images: WikiImageMap, key: string): React.ReactNode[] {
+function inline(text: string, links: WikilinkMap, images: WikiImageMap, key: string, noteIds: Record<string, string> = {}): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
   // 图片嵌入必须排在普通 wikilink 前面，否则 ![[file.jpg]] 会先被当成 [[file.jpg]]。
   const token = /(!\[\[[^\]\n]+\]\])|(`[^`]+`)|(\*\*[^*]+\*\*)|(\*[^*\n]+\*)|(!?\[[^\]]*\]\([^)]*\))|(\[\[[^\]\n]+\]\])/g;
@@ -87,7 +91,7 @@ function inline(text: string, links: WikilinkMap, images: WikiImageMap, key: str
       const slug = links[target.trim()] ?? links[label?.trim() ?? ''];
       nodes.push(
         slug ? (
-          <a key={id} href={`/read/${encodeURIComponent(slug)}`} className="text-blue-700 underline decoration-blue-300 hover:decoration-blue-600">
+          <a key={id} href={noteHref(slug, noteIds[slug])} className="text-blue-700 underline decoration-blue-300 hover:decoration-blue-600">
             {label?.trim() || target.trim()}
           </a>
         ) : (
@@ -135,7 +139,7 @@ const ORDERED = /^\s*\d+\.\s+(.*)$/;
 const QUOTE = /^\s*>\s?(.*)$/;
 const RULE = /^\s*(?:---|\*\*\*)\s*$/;
 
-const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images = {} }) => {
+const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images = {}, noteIds = {} }) => {
   const lines = source.replace(/\r/g, '').split('\n');
   const blocks: React.ReactNode[] = [];
   let i = 0;
@@ -164,7 +168,7 @@ const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images 
     const heading = line.match(HEADING);
     if (heading) {
       const level = heading[1].length;
-      const content = inline(heading[2], links, images, `h${key}`);
+      const content = inline(heading[2], links, images, `h${key}`, noteIds);
       const anchorId = headingId(heading[2]);
       const cls = 'font-inter font-bold text-gray-900 mt-6 mb-2';
       blocks.push(
@@ -189,7 +193,7 @@ const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images 
       }
       blocks.push(
         <blockquote key={key++} className="my-3 border-l-4 border-blue-300 bg-blue-50 px-4 py-2 text-gray-700">
-          {inline(quoted.join('\n'), links, images, `q${key}`)}
+          {inline(quoted.join('\n'), links, images, `q${key}`, noteIds)}
         </blockquote>,
       );
       continue;
@@ -203,7 +207,7 @@ const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images 
         i += 1;
       }
       const children = items.map((item, index) => (
-        <li key={index} className="ml-5 list-disc leading-7">{inline(item, links, images, `li${key}-${index}`)}</li>
+        <li key={index} className="ml-5 list-disc leading-7">{inline(item, links, images, `li${key}-${index}`, noteIds)}</li>
       ));
       blocks.push(
         ordered ? <ol key={key++} className="my-3">{children}</ol> : <ul key={key++} className="my-3">{children}</ul>,
@@ -218,7 +222,7 @@ const SafeMarkdown: React.FC<SafeMarkdownProps> = ({ source, links = {}, images 
     }
     blocks.push(
       <p key={key++} className="my-2 leading-7 text-gray-800">
-        {inline(paragraph.join('\n'), links, images, `p${key}`)}
+        {inline(paragraph.join('\n'), links, images, `p${key}`, noteIds)}
       </p>,
     );
   }

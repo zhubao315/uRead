@@ -30,6 +30,7 @@ import {
   publicNote,
   splitForTts,
 } from './notes-format.mjs';
+import { buildIdMap } from './note-ids.mjs';
 import { excerptFromBody } from './plain-text.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -279,6 +280,18 @@ async function main() {
     }
     return publicNote({ text, sha: file.sha }, file.relative);
   });
+  // 持久化公开 ID（/read/n-xxxxxxxxxxxxxxxx）：复用上一版映射、改名按内容哈希继承、
+  // 新笔记确定性派生。id-map.json 随 public/notes 一起被工作流提交，ID 永不漂移。
+  let previousIdMap = null;
+  try {
+    previousIdMap = JSON.parse(await readFile(path.join(OUT_NOTES, 'id-map.json'), 'utf8'));
+  } catch {
+    previousIdMap = null;
+  }
+  const { map: idMap, stats: idStats } = buildIdMap(notes, previousIdMap);
+  for (const note of notes) {
+    note.note_id = idMap.by_slug[note.slug] ?? '';
+  }
   const audioMade = dryRun ? 0 : await maybeAudio(notes);
   const payload = JSON.stringify(notes);
   const version = sha256(Buffer.from(payload)).slice(0, 16);
@@ -295,10 +308,12 @@ async function main() {
 
   if (dryRun) {
     console.log(`[dry-run] 笔记 ${notes.length} 篇（本次变化 ${changed.length} 篇），音频 ${withAudio ? `上限 ${audioLimit}` : '关闭'}，版本 ${version}`);
+    console.log(`[dry-run] note_id：复用 ${idStats.reused} · 改名继承 ${idStats.inherited} · 新分配 ${idStats.fresh} · 孤儿 ${idStats.orphans}`);
     return;
   }
   const index = notes.map((note) => ({
     slug: note.slug,
+    note_id: note.note_id,
     title: note.title,
     author: note.author,
     category: note.category,
@@ -316,6 +331,11 @@ async function main() {
   // slug → content_hash 的小映射让历史 URL 继续有效；正文放在 detail/<hash>.json。
   const slugs = Object.fromEntries(notes.map((note) => [note.slug, note.content_hash]));
   await atomicWrite(path.join(OUT_NOTES, 'slugs.json'), JSON.stringify(slugs, null, 2));
+  // ID 映射表：客户端用它把旧 URL（中文 slug / 历史 slug / 别名）重定向到 /read/n-xxx。
+  await atomicWrite(
+    path.join(OUT_NOTES, 'id-map.json'),
+    JSON.stringify({ ...idMap, generated_at: new Date().toISOString() }, null, 2),
+  );
   await mkdir(path.join(OUT_NOTES, 'detail'), { recursive: true });
   for (const note of notes) {
     await atomicWrite(

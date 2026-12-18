@@ -78,11 +78,12 @@ export function slugFor(relativePath) {
 }
 
 /** 公开产物只保留这几列白名单，frontmatter 里其余字段（哪怕是私有的）一律不出机器。 */
-export function publicNote(record, relativePath) {
+export function publicNote(record, relativePath, noteId = '') {
   const { meta, body } = parseFrontmatter(record.text);
   const pieces = relativePath.replace(/\.md$/i, '').split('/');
   return {
     slug: slugFor(relativePath),
+    note_id: noteId,
     title: String(meta.title ?? pieces[pieces.length - 1]),
     author: meta.author ? String(meta.author) : '',
     category: pieces.length > 1 ? pieces[0] : '',

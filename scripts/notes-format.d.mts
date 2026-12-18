@@ -17,6 +17,8 @@ export interface NoteRecord {
 
 export interface PublicNoteRecord {
   slug: string;
+  /** 永久公开 ID（sync 分配后回填；未分配为空串）。 */
+  note_id: string;
   title: string;
   author: string;
   category: string;
@@ -34,7 +36,7 @@ export interface PublicNoteRecord {
 
 export function parseFrontmatter(text: string): ParsedFrontmatter;
 export function slugFor(relativePath: string): string;
-export function publicNote(record: NoteRecord, relativePath: string): PublicNoteRecord;
+export function publicNote(record: NoteRecord, relativePath: string, noteId?: string): PublicNoteRecord;
 export function narrationText(markdown: string): string;
 export function splitForTts(text: string, maxChars?: number): string[];
 export function concatWav(buffers: Buffer[]): Buffer;

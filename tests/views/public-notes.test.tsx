@@ -5,7 +5,7 @@
 // @vitest-environment jsdom
 import '@testing-library/jest-dom/vitest';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
-import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import PublicNoteDetailView from '../../src/views/PublicNoteDetailView';
@@ -13,6 +13,7 @@ import PublicNotesView from '../../src/views/PublicNotesView';
 
 const noteA = {
   slug: 'B1-文学虚构__《三体》-刘慈欣',
+  note_id: 'n-000000000000000a',
   title: '三体（全集）-刘慈欣',
   author: '刘慈欣',
   category: 'B1-文学虚构',
@@ -30,6 +31,7 @@ const noteA = {
 const noteB = {
   ...noteA,
   slug: 'B3-认知成长__思考的快与慢',
+  note_id: 'n-000000000000000b',
   title: '思考的快与慢',
   author: '卡尼曼',
   category: 'B3-认知成长',
@@ -37,6 +39,14 @@ const noteB = {
   body: '只有正文，没有音频。',
   content_hash: 'hash-bbbb',
   audio: false,
+};
+const idMap = {
+  version: 1,
+  note_count: 2,
+  by_slug: { [noteA.slug]: noteA.note_id, [noteB.slug]: noteB.note_id },
+  by_id: { [noteA.note_id]: noteA.slug, [noteB.note_id]: noteB.slug },
+  hashes: { [noteA.note_id]: noteA.content_hash, [noteB.note_id]: noteB.content_hash },
+  renamed: [],
 };
 const manifest = {
   version: 'v1',
@@ -52,7 +62,8 @@ const manifest = {
 beforeEach(() => {
   vi.stubGlobal('fetch', vi.fn(async (input: string) => {
     const url = String(input);
-    const body = url.includes('slugs.json')
+    const body = url.includes('id-map.json') ? idMap
+      : url.includes('slugs.json')
       ? { [noteA.slug]: noteA.content_hash, [noteB.slug]: noteB.content_hash }
       : url.includes('/detail/hash-aaaa.json') ? noteA
         : url.includes('/detail/hash-bbbb.json') ? noteB
@@ -128,8 +139,37 @@ describe('公开笔记详情', () => {
     const article = document.querySelector('article');
     const linked = [...(article?.querySelectorAll('a') ?? [])].find((a) => a.textContent === '三体' && a.getAttribute('href')?.startsWith('/read/'));
     expect(linked).toBeDefined();
-    expect(linked?.getAttribute('href')).toContain(encodeURIComponent(noteA.slug));
+    // 双链优先指向永久 ID；映射缺失才退回 slug。
+    expect(linked?.getAttribute('href')).toBe(`/read/${noteA.note_id}`);
     expect(screen.getByText('不存在的笔记').tagName).toBe('SPAN');
     expect(screen.getByRole('navigation', { name: '本篇目录' })).toBeInTheDocument();
   });
+
+  it('旧中文 slug 地址加载后 Replace 到永久 /read/n-xxx', async () => {
+    render(
+      <MemoryRouter initialEntries={[`/read/${encodeURIComponent(noteA.slug)}`]}>
+        <Routes>
+          <Route path="/read/:slug" element={<><LocationProbe /><PublicNoteDetailView /></>} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent(`/read/${noteA.note_id}`));
+  });
+
+  it('永久 ID 地址直接渲染，不再跳转', async () => {
+    render(
+      <MemoryRouter initialEntries={[`/read/${noteA.note_id}`]}>
+        <Routes>
+          <Route path="/read/:slug" element={<PublicNoteDetailView />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(await screen.findByText('三体（全集）-刘慈欣')).toBeInTheDocument();
+  });
 });
+
+/** 路由探针：断言 MemoryRouter 当前地址（replace 跳转后旧地址消失）。 */
+const LocationProbe: React.FC = () => {
+  const location = useLocation();
+  return <p data-testid="location">{location.pathname}</p>;
+};

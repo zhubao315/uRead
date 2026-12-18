@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import SafeMarkdown from '../components/SafeMarkdown';
 import { loadPublicLists, type ListsResult, type PublicList } from '../data/publicLists';
+import { noteHref } from '../data/noteRoutes';
 import CollectionArtwork from '../components/media/CollectionArtwork';
 import { useWikiImages } from '../hooks/useWikiImages';
 
@@ -70,7 +71,7 @@ const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }
                 <span className="w-7 shrink-0 text-sm text-gray-600">{index + 1}</span>
                 <span className="font-medium text-gray-900">
                   {book.note_slug ? (
-                    <Link to={`/read/${encodeURIComponent(book.note_slug)}`} className="text-blue-700 hover:underline">{book.name}</Link>
+                    <Link to={noteHref(book.note_slug, book.note_id)} className="text-blue-700 hover:underline">{book.name}</Link>
                   ) : book.name}
                 </span>
                 {book.author ? <span className="text-sm text-gray-600">{book.author}</span> : null}

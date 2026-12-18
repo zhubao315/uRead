@@ -53,6 +53,13 @@ describe('Lists 分类与解析', () => {
     expect(books[2].note_slug).toBe('');
   });
 
+  it('命中笔记时同步携带永久 note_id', () => {
+    const withIds = [{ ...notes[0], note_id: 'n-0123456789abcdef' }];
+    const books = resolveBookLinks(parseBookRows(TABLE), withIds);
+    expect(books[0].note_id).toBe('n-0123456789abcdef');
+    expect(books[2].note_id).toBe('');
+  });
+
   it('公开产物只带白名单字段，标题去掉前缀，私有字段不出去', () => {
     const record = buildListRecord({ text: TABLE, sha: 'abc123' }, 'Lists/主题-示例主题.md', notes);
     expect(record?.kind).toBe('theme');

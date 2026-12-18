@@ -11,6 +11,7 @@
  */
 
 import { copyFile, mkdir, readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,6 +24,14 @@ const STATIC_ROUTES = ['library', 'notes', 'booklists', 'cards', 'search', 'find
 
 await readFile(INDEX);
 const notes = JSON.parse(await readFile(NOTES, 'utf8'));
+const readIdMapRenamed = () => {
+  try {
+    const map = JSON.parse(readFileSync(path.join(ROOT, 'public', 'notes', 'id-map.json'), 'utf8'));
+    return Array.isArray(map.renamed) ? map.renamed : [];
+  } catch {
+    return [];
+  }
+};
 const readJson = async (name) => {
   try {
     return JSON.parse(await readFile(path.join(ROOT, 'public', 'lists', name), 'utf8'));
@@ -33,7 +42,12 @@ const readJson = async (name) => {
 const [themes, booklists] = await Promise.all([readJson('themes.json'), readJson('booklists.json')]);
 const targets = [
   ...STATIC_ROUTES,
-  ...notes.map((note) => `read/${note.slug}`),
+  ...notes.map((note) => `read/${note.note_id || note.slug}`),
+  // 旧中文 slug 地址已有外部分享，fallback 页继续保留（目录名用解码后的原始字符，
+  // 服务器会先 percent-decode 请求路径再找文件），客户端加载后 Replace 到永久 ID。
+  ...notes.filter((note) => note.note_id && note.slug !== note.note_id).map((note) => `read/${note.slug}`),
+  // 改名历史里的旧地址同样保留 fallback，客户端按 id-map.renamed 解析。
+  ...readIdMapRenamed().map((entry) => `read/${entry.from}`),
   ...themes.map((item) => `themes/${item.id}`),
   ...themes.map((item) => `booklists/${item.id}`),
   ...booklists.map((item) => `lists/${item.id}`),

@@ -14,6 +14,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { TagsIcon, ListIcon, BookOpenIcon } from '../components/icons';
 import { SITE_BASE } from '../config';
 import { filterNotes, loadNoteIndexResult, watchPublicNotes, type PublicNotesResult } from '../data/publicNotes';
+import { noteHref } from '../data/noteRoutes';
 import { useNoteCovers } from '../hooks/useNoteCovers';
 
 /**
@@ -137,7 +138,7 @@ const PublicNotesView: React.FC = () => {
           <button type="button"
             onClick={() => {
               const picked = visible[Math.floor(Math.random() * visible.length)];
-              navigate(`/read/${encodeURIComponent(picked.slug)}`);
+              navigate(noteHref(picked.slug, picked.note_id));
             }}
             className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-2 text-sm text-amber-800 hover:bg-amber-100">
             随手翻一篇
@@ -183,7 +184,7 @@ const PublicNotesView: React.FC = () => {
                 />
               ) : null}
               <div className="min-w-0">
-                <Link to={`/read/${encodeURIComponent(note.slug)}`} className="font-inter text-lg font-semibold text-blue-700 hover:underline">
+                <Link to={noteHref(note.slug, note.note_id)} className="font-inter text-lg font-semibold text-blue-700 hover:underline">
                   {highlight(note.title, query.trim().split(/\s+/).filter(Boolean))}
                 </Link>
                 <p className="mt-1 text-sm text-gray-600">

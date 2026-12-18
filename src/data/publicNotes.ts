@@ -20,6 +20,8 @@ export interface PublicNoteRef {
 
 export interface PublicNote {
   slug: string;
+  /** 永久公开 ID（/read/n-<note_id>）。旧产物可能没有；空串表示未分配。 */
+  note_id?: string;
   title: string;
   author: string;
   category: string;
@@ -58,7 +60,7 @@ const URLS = {
   notes: `${SITE_BASE}notes/notes.json`,
 };
 
-async function getJson<T>(url: string): Promise<T> {
+export async function getJson<T>(url: string): Promise<T> {
   const response = await fetch(url, { cache: 'no-store' });
   if (!response.ok) {
     throw new Error(`${response.status} ${url}`);
@@ -142,6 +144,7 @@ export function filterNotes(notes: PublicNote[], query: string): PublicNote[] {
 
 export interface NoteIndexItem {
   slug: string;
+  note_id?: string;
   title: string;
   author: string;
   category: string;
@@ -158,7 +161,22 @@ export interface NoteIndexItem {
 export async function loadNoteIndex(priority: 'high' | 'low' | 'auto' = 'auto'): Promise<NoteIndexItem[]> {
   const response = await fetch(`${SITE_BASE}notes/index.json`, { cache: 'no-store', priority });
   if (!response.ok) throw new Error(`${response.status} notes/index.json`);
-  return (await response.json()) as NoteIndexItem[];
+  const items = (await response.json()) as NoteIndexItem[];
+  // 老产物的 index.json 可能还没有 note_id；用 id-map.json 兜底（失败则保持原样）。
+  if (items.length > 0 && !items[0].note_id) {
+    try {
+      const { loadNoteIdMap } = await import('./noteRoutes');
+      const map = await loadNoteIdMap();
+      if (map) {
+        for (const item of items) {
+          item.note_id = map.by_slug[item.slug] ?? '';
+        }
+      }
+    } catch {
+      // 索引照常用，链接退回 slug 地址。
+    }
+  }
+  return items;
 }
 
 /** 列表用的轻量结果：正文以摘要代替，用于标题/标签/摘要筛选，不再下载 22MB 全文。 */
@@ -167,6 +185,7 @@ export async function loadNoteIndexResult(): Promise<PublicNotesResult> {
   const items = await loadNoteIndex();
   const notes: PublicNote[] = items.map((item) => ({
     slug: item.slug,
+    note_id: item.note_id ?? '',
     title: item.title,
     author: item.author,
     category: item.category,
@@ -184,8 +203,23 @@ export async function loadNoteIndexResult(): Promise<PublicNotesResult> {
   return { available: true, notes, manifest, error: '' };
 }
 
-/** 单篇按需加载：slug → hash 映射只有几十 KB，正文只有当前一篇。 */
-export async function loadNoteDetail(slug: string): Promise<PublicNote | null> {
+/**
+ * 单篇按需加载。param 既可以是永久 ID（n-xxxx，推荐），
+ * 也可以是旧地址的 slug / ASCII 别名（经 id-map 换算，兼容历史链接）。
+ */
+export async function loadNoteDetail(param: string): Promise<PublicNote | null> {
+  const { resolveNoteId, slugForNoteId } = await import('./noteRoutes');
+  let slug = param;
+  if (/^n-[0-9a-f]{16}$/.test(param)) {
+    slug = await slugForNoteId(param);
+    if (!slug) return null;
+  } else {
+    const id = await resolveNoteId(param);
+    if (id) {
+      const mapped = await slugForNoteId(id);
+      if (mapped) slug = mapped;
+    }
+  }
   const slugs = await getJson<Record<string, string>>(`${SITE_BASE}notes/slugs.json`);
   // ASCII 别名先还原成真实 slug；未命中的别名不会伪造内容。
   const realSlug = slugs[slug] ? slug : (NOTE_ALIASES[slug] ?? '');

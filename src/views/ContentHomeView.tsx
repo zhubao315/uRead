@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { SITE_BASE } from '../config';
 import { loadNoteIndex, type NoteIndexItem } from '../data/publicNotes';
+import { noteHref } from '../data/noteRoutes';
 import { loadPublicLists, type PublicList } from '../data/publicLists';
 import { ArrowRightIcon, HeadphonesIcon, ListIcon, NotebookPenIcon, SearchIcon, TagsIcon } from '../components/icons';
 import BookCover from '../components/media/BookCover';
@@ -246,7 +247,7 @@ const ContentHomeView: React.FC = () => {
         <ul className="mt-5 divide-y divide-border border-y border-border">
           {latest.map((note) => (
             <li key={note.slug} className="py-4">
-              <Link to={`/read/${encodeURIComponent(note.slug)}`} className="group flex items-start gap-4">
+              <Link to={noteHref(note.slug, note.note_id)} className="group flex items-start gap-4">
                 <NotebookPenIcon size="md" className="mt-1 shrink-0 text-brand" />
                 <div className="min-w-0">
                   <h3 className="font-editorial text-base text-navy group-hover:text-brand">{note.title}</h3>

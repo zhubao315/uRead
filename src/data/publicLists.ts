@@ -6,6 +6,7 @@ export interface ListBook {
   author: string;
   note: string;
   note_slug: string;
+  note_id?: string;
   note_title: string;
   detail: string;
 }

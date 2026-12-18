@@ -2,6 +2,7 @@
 
 export interface RelatedCandidate {
   slug: string;
+  note_id?: string;
   title: string;
   category: string;
   tags: string[];
