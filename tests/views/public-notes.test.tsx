@@ -40,18 +40,29 @@ const noteB = {
   content_hash: 'hash-bbbb',
   audio: false,
 };
+const noteC = {
+  ...noteB,
+  slug: 'B1-文学虚构__《活着》-余华',
+  note_id: 'n-000000000000000c',
+  title: '活着-余华',
+  author: '余华',
+  category: 'B1-文学虚构',
+  body: '人是为活着本身而活着的。',
+  content_hash: 'hash-cccc',
+  audio: false,
+};
 const idMap = {
   version: 1,
   note_count: 2,
-  by_slug: { [noteA.slug]: noteA.note_id, [noteB.slug]: noteB.note_id },
-  by_id: { [noteA.note_id]: noteA.slug, [noteB.note_id]: noteB.slug },
-  hashes: { [noteA.note_id]: noteA.content_hash, [noteB.note_id]: noteB.content_hash },
+  by_slug: { [noteA.slug]: noteA.note_id, [noteB.slug]: noteB.note_id, [noteC.slug]: noteC.note_id },
+  by_id: { [noteA.note_id]: noteA.slug, [noteB.note_id]: noteB.slug, [noteC.note_id]: noteC.slug },
+  hashes: { [noteA.note_id]: noteA.content_hash, [noteB.note_id]: noteB.content_hash, [noteC.note_id]: noteC.content_hash },
   renamed: [],
 };
 const manifest = {
   version: 'v1',
   generated_at: '2026-11-18T00:00:00.000Z',
-  note_count: 2,
+  note_count: 3,
   audio_count: 1,
   source: 'github',
   repo: 'zhubao315/obsidian-vault',
@@ -67,8 +78,9 @@ beforeEach(() => {
       ? { [noteA.slug]: noteA.content_hash, [noteB.slug]: noteB.content_hash }
       : url.includes('/detail/hash-aaaa.json') ? noteA
         : url.includes('/detail/hash-bbbb.json') ? noteB
-          : url.includes('index.json')
-            ? [noteA, noteB].map((n) => ({ ...n, excerpt: n.body.slice(0, 60), source_path: n.source_ref.path }))
+          : url.includes('/detail/hash-cccc.json') ? noteC
+            : url.includes('index.json')
+              ? [noteA, noteB, noteC].map((n) => ({ ...n, excerpt: n.body.slice(0, 60), source_path: n.source_ref.path }))
             : url.includes('note-covers.json')
               ? { covers: { [noteA.slug]: '/uRead/media/books/aaaaaaaa.jpg' } }
               : url.includes('manifest.json') ? manifest : [noteA, noteB];
@@ -84,7 +96,7 @@ describe('公开笔记列表', () => {
   it('列出标题、分类和可听标记，并显示同步版本', async () => {
     render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
     expect(await screen.findByText('三体（全集）-刘慈欣')).toBeInTheDocument();
-    expect(screen.getByText(/共 2 篇/)).toBeInTheDocument();
+    expect(screen.getByText(/共 3 篇/)).toBeInTheDocument();
     expect(screen.getByText(/1 篇可听/)).toBeInTheDocument();
     expect(screen.getByText('刘慈欣 · B1-文学虚构 · 可听')).toBeInTheDocument();
     expect(screen.getByText('思考的快与慢')).toBeInTheDocument();
@@ -154,6 +166,15 @@ describe('公开笔记详情', () => {
       </MemoryRouter>,
     );
     await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent(`/read/${noteA.note_id}`));
+  });
+
+  it('标题区显示阅读时长估算，正文末尾给出同类上/下篇', async () => {
+    renderDetail(noteA.slug);
+    expect(await screen.findByText(/约 \d+ 分钟/)).toBeInTheDocument();
+    const nav = screen.getByRole('navigation', { name: '同类笔记' });
+    const next = [...nav.querySelectorAll('a')].find((a) => a.textContent?.includes('活着'));
+    expect(next).toBeDefined();
+    expect(next?.getAttribute('href')).toBe(`/read/${noteC.note_id}`);
   });
 
   it('永久 ID 地址直接渲染，不再跳转', async () => {
