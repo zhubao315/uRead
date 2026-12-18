@@ -6,6 +6,7 @@ import { ownBookBySlug } from '../data/ownBooks';
 import { loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
 import { SECTION_LABEL, splitNoteSections } from '../domain/note-sections';
 import { relatedNotes } from '../domain/note-relations';
+import { estReadingMinutes } from '../domain/reading-time';
 import { NOTE_ID_RE, noteHref } from '../data/noteRoutes';
 import { useSpeechPlayer } from '../hooks/useSpeechPlayer';
 import { useWikiImages } from '../hooks/useWikiImages';
@@ -146,6 +147,17 @@ const PublicNoteDetailView: React.FC = () => {
       )
     : [], [note, pool]);
 
+  // 同类目上/下篇：按索引顺序（与 vault 目录一致）取相邻笔记；没有就不显示，不编造。
+  const siblings = useMemo(() => {
+    const sameCategory = pool.filter((item) => item.category === note?.category);
+    const index = sameCategory.findIndex((item) => item.slug === note?.slug);
+    if (index < 0) return { prev: null as (typeof pool)[number] | null, next: null as (typeof pool)[number] | null };
+    return {
+      prev: index > 0 ? sameCategory[index - 1] : null,
+      next: index < sameCategory.length - 1 ? sameCategory[index + 1] : null,
+    };
+  }, [pool, note]);
+
   const noteIds = useMemo(() => Object.fromEntries(
     pool.filter((item) => item.note_id).map((item) => [item.slug, item.note_id as string]),
   ), [pool]);
@@ -274,7 +286,8 @@ const PublicNoteDetailView: React.FC = () => {
       <p className="mt-2 text-sm text-gray-600">
         {note.author ? `作者：${note.author} · ` : ''}
         {note.updated ? `更新：${note.updated} · ` : ''}
-        {note.status ? `状态：${note.status}` : ''}
+        <span data-reading-time>约 {estReadingMinutes(note.body)} 分钟</span>
+        {note.status ? ` · 状态：${note.status}` : ''}
       </p>
       {note.tags.length > 0 ? (
         <p className="mt-2 text-xs text-gray-500">{note.tags.join(' / ')}</p>
@@ -403,9 +416,40 @@ const PublicNoteDetailView: React.FC = () => {
         )}
       </section>
 
+      {(siblings.prev || siblings.next) ? (
+        <nav aria-label="同类笔记" className="mt-10 grid gap-3 sm:grid-cols-2">
+          {siblings.prev ? (
+            <Link to={noteHref(siblings.prev.slug, siblings.prev.note_id)}
+              className="rounded-lg border border-gray-200 p-4 hover:border-blue-300 hover:bg-blue-50/40">
+              <span className="text-xs text-gray-500">← 上一篇 · {siblings.prev.category}</span>
+              <p className="mt-1 truncate text-sm font-medium text-navy">{siblings.prev.title}</p>
+            </Link>
+          ) : <span />}
+          {siblings.next ? (
+            <Link to={noteHref(siblings.next.slug, siblings.next.note_id)}
+              className="rounded-lg border border-gray-200 p-4 text-right hover:border-blue-300 hover:bg-blue-50/40">
+              <span className="text-xs text-gray-500">下一篇 · {siblings.next.category} →</span>
+              <p className="mt-1 truncate text-sm font-medium text-navy">{siblings.next.title}</p>
+            </Link>
+          ) : <span />}
+        </nav>
+      ) : null}
+
       <footer className="mt-10 border-t border-gray-200 pt-4 text-xs text-gray-500">
         来源：Obsidian 私有仓库 · 目录 <code>{note.source_ref.path}</code> · 内容版本 {note.source_ref.sha.slice(0, 12)}
       </footer>
+
+      {progress > 15 ? (
+        <button
+          type="button"
+          aria-label="回到顶部"
+          title="回到顶部"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="fixed bottom-20 right-4 z-40 flex h-10 w-10 items-center justify-center rounded-full border border-gray-300 bg-white/90 text-gray-600 shadow-sm backdrop-blur hover:text-brand md:bottom-8"
+        >
+          ↑
+        </button>
+      ) : null}
     </article>
   );
 };
