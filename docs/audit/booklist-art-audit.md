@@ -4,10 +4,10 @@ title: 书单配图审计清单
 description: "uRead /booklists 全部条目的真实数据审计、视觉策划与生成清单。"
 ---
 
-生成时间：2026-12-15T06:19:10.281Z
+生成时间：2026-12-18T03:42:36.413Z
 
-- 数据源：`public/lists/booklists.json`（40）+ `public/lists/themes.json`（10）
-- 总数：**50**；无简介：1；无书籍：0
+- 数据源：`public/lists/booklists.json`（41）+ `public/lists/themes.json`（10）
+- 总数：**51**；无简介：1；无书籍：0
 - 现有策展封面：0（全部走确定性 SVG）；图片将写入 `public/media/booklists/<id>.webp`，经 `media/curated-manifest.json` 接入。
 - 完整提示词见 `media/booklist-art-plan.json`，逐张生成记录见 `docs/audit/booklist-art-run.log`。
 - 生成提示词只用英文主题语义，不传入中文标题/书名（实测会让模型把文字画进图片）；真实数据仍完整保存在清单中供审计。
@@ -20,6 +20,7 @@ description: "uRead /booklists 全部条目的真实数据审计、视觉策划�
 | 392eb891eb74 | 北京文脉与京郊徒步书单（古都文脉→山水地理→徒步越野） | 核心速览：古都文脉（文化传播）+ 山水地理（山川河湖）+ 京郊徒步越野（路线+山野实操）+ 古籍史料（溯源）四大板块，兼顾文化传播写作、城市文旅资源调研、西山徒步越野三条需求；全部 | 14 | 古都文脉、山水地理与京郊徒步路线的叠合 | An abstract engraved terrain where a city axis, contour lines and a single route overlap without any labels | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/392eb891eb74.webp | success |
 | 847f1a40d87b | 北欧神话与维京历史精选书单 |  | 3 | 北欧神话叙事与维京历史交织的寒冷世界 | A solitary uninscribed stone on a cold shore with a longship silhouette under a pale northern sky | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/847f1a40d87b.webp | success |
 | e5034b910d65 | 道教养生与国学养生精选书单（入门→进阶→专业） | 核心速览：入门从《道德经》《黄帝内经》《黄庭经》起步，进阶研读《周易参同契》《抱朴子内篇》《遵生八笺》，专业可深入《云笈七签》《性命圭旨》与近现代学术著作。 | 47 | 从国学经典到专业养生的渐进修习路径 | A circular breath-like energy path winding through layered classical scrolls and misty mountains | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/e5034b910d65.webp | success |
+| 405932e42c54 | 豆瓣2026年度读书榜单 | 豆瓣 2026 年度读书榜单全记录 · 年度主题「水何澹澹」——「海水何澹澹，山岛自竦峙。」主榜 6 榜 + 副榜 11 榜共 170 种图书（去重 160 种），另附年度作者、译 | 160 | 水何澹澹：一年世界文学与华文创作的年度版图总览、记录与致敬 | A vast calm evening sea where a scattered archipelago rises from the water, each island glowing softly like a luminous marker in a year-spanning atlas of reading | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/405932e42c54.webp | pending |
 | 996b13bbfc5b | 架构师-产品经理 | 主题说明：6 本覆盖"用户价值·产品方法·B端产品·中台设计·需求分析·俞军方法论"，构成从"理解产品"到"设计产品"的完整认知链。 | 5 | 需求驱动的产品判断与可升级的商业模型 | Interlocking translucent modules forming a product model around a clear user path | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/996b13bbfc5b.webp | success |
 | 40b9910211f0 | 架构师-开源发烧友 | 主题说明：5 本覆盖"Apache SkyWalking·Elastic Stack·Prometheus·凤凰架构·ThoughtWorks 技术雷达"，构成从"开源工具"到"开 | 4 | 开源工具链、可观测性与技术雷达的实践 | Transparent racks of instruments linked by a restrained network topology | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/40b9910211f0.webp | success |
 | 34042e903f25 | 架构师-全栈工程师 | 主题说明：5 本覆盖"数据库·分布式架构·微服务·Spring Cloud·Odoo/Python"，构成从"数据层"到"架构层"的全栈认知。 | 4 | 从前端、数据库到高并发的全栈能力切面 | A vertical cutaway of a system where each layer is a distinct crafted stratum | Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram. A… | public/media/booklists/34042e903f25.webp | success |

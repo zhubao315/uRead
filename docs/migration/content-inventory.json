@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-15T06:19:09.461Z",
+  "generated_at": "2026-12-18T03:42:34.964Z",
   "source": "real public artifacts + local caches, never hardcoded",
   "counts": {
     "notes": 1760,
     "notes_with_source_path": 1760,
     "notes_with_audio": 0,
     "themes": 10,
-    "booklists": 40,
-    "lists_total": 50,
-    "booklist_items": 742,
-    "resolved_book_links": 622,
-    "unresolved_book_links": 120,
-    "raw_book_entries": 647,
+    "booklists": 41,
+    "lists_total": 51,
+    "booklist_items": 902,
+    "resolved_book_links": 631,
+    "unresolved_book_links": 271,
+    "raw_book_entries": 807,
     "duplicate_book_candidates": 58,
     "library_books": 5,
     "audio_files": 0
   },
   "manifests": {
     "notes": "5dc234bb1277d230",
-    "lists": "180c497a6a342a0b"
+    "lists": "8a004e8c7e9453bd"
   },
   "hashes": {
     "notes": [
@@ -8919,6 +8919,12 @@
         "kind": "booklist",
         "hash": "efaeefe4e2c23674",
         "path": "书单-道教养生与国学养生.md"
+      },
+      {
+        "id": "405932e42c54",
+        "kind": "booklist",
+        "hash": "6689b90a354f163b",
+        "path": "书单-豆瓣2026年度读书榜单.md"
       },
       {
         "id": "996b13bbfc5b",

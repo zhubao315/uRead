@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:19:10.278Z",
+  "generated_at": "2026-12-18T03:42:36.409Z",
   "model": "minimax-h3-image",
   "size": "2048x2048",
   "items": [
@@ -398,6 +398,82 @@
       "generated_at": "2026-11-26T09:46:04.773Z",
       "elapsed_ms": 6442,
       "bytes": 4777124
+    },
+    {
+      "id": "405932e42c54",
+      "kind": "booklist",
+      "title": "豆瓣2026年度读书榜单",
+      "description": "豆瓣 2026 年度读书榜单全记录 · 年度主题「水何澹澹」——「海水何澹澹，山岛自竦峙。」主榜 6 榜 + 副榜 11 榜共 170 种图书（去重 160 种），另附年度作者、译者、读书 Club、周年致敬与年度纪念。评分为 2026-12-18 抓取时点数据。",
+      "books": [
+        {
+          "name": "《落在我身上的雨》-陆庆屹",
+          "author": "",
+          "detail": "新经典文化 / 新星出版社 · 豆瓣 **9.1**（4,918 人）"
+        },
+        {
+          "name": "《咸的玩笑》-刘震云",
+          "author": "",
+          "detail": "人民文学出版社 · 豆瓣 **8.4**（19,266 人）"
+        },
+        {
+          "name": "《真事隐》-孙立天",
+          "author": "",
+          "detail": "中华书局 · 豆瓣 **8.6**（4,599 人）"
+        },
+        {
+          "name": "《伊拉克访古行记》-刘拓",
+          "author": "",
+          "detail": "北京大学出版社 · 豆瓣 **9.2**（1,231 人）"
+        },
+        {
+          "name": "《安定此心》-姜涛",
+          "author": "",
+          "detail": "中信·先见 / 中信出版集团 · 豆瓣 **8.3**（5,812 人）"
+        },
+        {
+          "name": "《我的风暴，我的庇护所》-阿兰达蒂·洛伊",
+          "author": "",
+          "detail": "新经典文化 / 新星出版社 · 豆瓣 **9.4**（1,001 人）"
+        },
+        {
+          "name": "《另一个国度》-杨潇",
+          "author": "",
+          "detail": "理想国 / 民主与建设出版社 · 豆瓣 **8.7**（1,646 人）"
+        },
+        {
+          "name": "《凯罗斯》-燕妮·埃彭贝克",
+          "author": "",
+          "detail": "理想国 / 云南人民出版社 · 豆瓣 **8.3**（2,676 人）"
+        },
+        {
+          "name": "《为父则刚》-杨雨坤",
+          "author": "",
+          "detail": "有光 / 广西师范大学出版社 · 豆瓣 **8.8**（1,598 人）"
+        },
+        {
+          "name": "《像女孩那样丢球》-艾丽斯·玛丽恩·杨",
+          "author": "",
+          "detail": "拜德雅 艺文志eons / 上海文艺出版社 · 豆瓣 **8.9**（829 人）"
+        }
+      ],
+      "theme": "水何澹澹：一年世界文学与华文创作的年度版图总览、记录与致敬",
+      "theme_en": "recording a year of world and Chinese literature through six main charts, eleven special charts and the authors, translators and readers behind them",
+      "keywords": [
+        "annual reading almanac",
+        "calm evening sea",
+        "scattered archipelago",
+        "constellation of books",
+        "quiet tribute"
+      ],
+      "visual_concept": "A vast calm evening sea where a scattered archipelago rises from the water, each island glowing softly like a luminous marker in a year-spanning atlas of reading",
+      "image_prompt": "Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram.\nABSOLUTE REQUIREMENT: the final image must contain ZERO letters, words, numbers, characters, runes, glyphs, signatures, captions or any marks resembling writing. Express the subject only through form, space, light and material.\nVisual brief: A vast calm evening sea where a scattered archipelago rises from the water, each island glowing softly like a luminous marker in a year-spanning atlas of reading.\nMain visual subject: layered sea horizon with a small archipelago and soft light reflections on the water. Keep it uninscribed, blank and unlabeled.\nComposition: low horizon line in the lower third, archipelago clustered slightly right of center, generous negative space of sky and water. Keep the subject inside the central 16:9 safe crop of the square canvas.\nEnvironment: a calm, self-contained conceptual space; no recognizable real-world location or existing artwork.\nArt direction: sophisticated contemporary editorial art, museum-quality visual storytelling, refined conceptual illustration, exceptional artistic composition.\nColor palette: deep teal, ink blue, warm sand gold and muted ivory. Restrained saturation, harmonious tonal range.\nLighting: deliberate directional light, soft gradients, quiet shadows, a clear hierarchy between subject and ground.\nMaterials and textures: matte paper-cut sea layers, subtle paper grain, faint metallic light on the water surface; tactile depth without busy ornament or written marks.\nVisual atmosphere: contemplative, intelligent, quietly ambitious.\nFormat: square 1:1 composition, high-resolution 2048x2048 artwork, visually recognizable at small thumbnail sizes. Preserve generous negative space around the subject.\nNever include text, typography, book titles, author names, map labels, street names, legends, inscriptions, runes, carved symbols, annotations, numbers, logos, watermarks, QR codes, UI elements, random glyphs, copied covers, glowing particle clutter, neon overload or visually noisy decoration.",
+      "image_path": "media/booklists/405932e42c54.webp",
+      "status": "pending",
+      "attempts": 0,
+      "error": "",
+      "generated_at": "",
+      "elapsed_ms": 0,
+      "bytes": 0
     },
     {
       "id": "996b13bbfc5b",
