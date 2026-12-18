@@ -327,6 +327,17 @@ async function main() {
   }));
   await atomicWrite(path.join(OUT_NOTES, 'index.json'), JSON.stringify(index, null, 2));
 
+  // 全文搜索索引：slug → 去语法纯文本。单独成文件、客户端首次搜索才加载——
+  // 首屏只拉 1.9MB 的 index.json，搜索重度用户才付出全文的代价（gzip 后 ~3MB）。
+  const searchText = Object.fromEntries(notes.map((note) => [
+    note.slug,
+    narrationText(note.body).replace(/\s+/g, ' ').trim(),
+  ]));
+  await atomicWrite(
+    path.join(OUT_NOTES, 'search-text.json'),
+    JSON.stringify({ version, entries: searchText }, null, 0),
+  );
+
   // 单篇详情按需加载：详情路由不必每次下载整份 notes.json（22MB）。
   // slug → content_hash 的小映射让历史 URL 继续有效；正文放在 detail/<hash>.json。
   const slugs = Object.fromEntries(notes.map((note) => [note.slug, note.content_hash]));
