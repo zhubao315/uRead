@@ -8,6 +8,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
+import { filterNotes } from '../../src/data/publicNotes';
 import PublicNoteDetailView from '../../src/views/PublicNoteDetailView';
 import PublicNotesView from '../../src/views/PublicNotesView';
 
@@ -100,7 +101,7 @@ describe('公开笔记列表', () => {
     expect(screen.getByText(/1 篇可听/)).toBeInTheDocument();
     expect(screen.getByText('刘慈欣 · B1-文学虚构 · 可听')).toBeInTheDocument();
     expect(screen.getByText('思考的快与慢')).toBeInTheDocument();
-    fireEvent.change(screen.getByPlaceholderText('搜索标题、标签或正文'), { target: { value: '三体' } });
+    fireEvent.change(screen.getByPlaceholderText('搜索标题、标签或全文'), { target: { value: '三体' } });
     expect(document.querySelector('mark')?.textContent).toBe('三体');
   });
 
@@ -194,3 +195,24 @@ const LocationProbe: React.FC = () => {
   const location = useLocation();
   return <p data-testid="location">{location.pathname}</p>;
 };
+
+describe('filterNotes：全文索引接入', () => {
+  const note = { slug: 'B1/x', title: '标题', author: '', aliases: [], tags: [], body: '摘要兜底' } as never;
+
+  it('没有全文索引时用已有字段兜底，不报错', () => {
+    expect(filterNotes([note], '标题')).toHaveLength(1);
+    expect(filterNotes([note], '黑暗森林')).toHaveLength(0);
+  });
+
+  it('全文索引到位后能命中正文深处的词', () => {
+    const searchText = { 'B1/x': '开头简介。'.repeat(50) + '黑暗森林法则藏在这里。' };
+    expect(filterNotes([note], '黑暗森林', searchText)).toHaveLength(1);
+    expect(filterNotes([note], '黑暗森林')).toHaveLength(0);
+  });
+
+  it('空格分词取 AND', () => {
+    const searchText = { 'B1/x': '黑暗森林 法则' };
+    expect(filterNotes([note], '黑暗 法则', searchText)).toHaveLength(1);
+    expect(filterNotes([note], '黑暗 宇宙', searchText)).toHaveLength(0);
+  });
+});
