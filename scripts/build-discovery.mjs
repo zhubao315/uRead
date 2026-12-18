@@ -13,24 +13,34 @@ const lists = await readJson('public/lists/booklists.json');
 const books = (await readJson('dist/books/aggregate.json')).books;
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
+const noteUrl = (n) => `read/${n.note_id || encodeURIComponent(n.slug)}`;
+
 const urls = [
   '', 'read', 'booklists', 'find', 'reader', 'workspace', 'docs/',
-  ...notes.map((n) => `read/${encodeURIComponent(n.slug)}`),
+  // 只收录永久地址（note_id）：旧中文 slug 会客户端跳转到这里，进 sitemap 是重复内容。
+  ...notes.map(noteUrl),
   ...themes.map((t) => `themes/${t.id}`),
   ...lists.map((l) => `lists/${l.id}`),
   ...books.map((b) => `books/${b.id}`),
   'books/',
 ];
+const lastmod = (value) => (/^\d{4}-\d{2}-\d{2}/.test(String(value ?? '')) ? `<lastmod>${String(value).slice(0, 10)}</lastmod>` : '');
+const entry = (u, mod = '') => `  <url><loc>${SITE}${u}</loc>${mod}</url>`;
+const noteByUrl = new Map(notes.map((n) => [noteUrl(n), n]));
+const collectionByUrl = new Map([
+  ...themes.map((t) => [`themes/${t.id}`, t]),
+  ...lists.map((l) => [`lists/${l.id}`, l]),
+]);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
+${urls.map((u) => entry(u, lastmod((noteByUrl.get(u) ?? collectionByUrl.get(u))?.updated))).join('\n')}
 </urlset>\n`;
 
 const latest = [...notes].sort((a, b) => (b.updated || '').localeCompare(a.updated || '')).slice(0, 30);
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>uRead 最新读书笔记</title><link>${SITE}</link><description>个人阅读档案与知识沉淀</description>
-${latest.map((n) => `  <item><title>${esc(n.title)}</title><link>${SITE}read/${encodeURIComponent(n.slug)}</link><description>${esc(n.excerpt || '')}</description></item>`).join('\n')}
+${latest.map((n) => `  <item><title>${esc(n.title)}</title><link>${SITE}${noteUrl(n)}</link><guid isPermaLink="true">${SITE}${noteUrl(n)}</guid><description>${esc(n.excerpt || '')}</description></item>`).join('\n')}
 </channel></rss>\n`;
 
 const robots = `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`;
