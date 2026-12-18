@@ -3,7 +3,7 @@
  */
 // @vitest-environment jsdom
 import '@testing-library/jest-dom/vitest';
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -59,5 +59,18 @@ describe('书单详情', () => {
       .toContain(encodeURIComponent('B9-哲学宗教__沉思录'));
     expect(screen.getByText('未同步的书').tagName).toBe('SPAN');
     expect(screen.getAllByText('有笔记')).toHaveLength(1);
+  });
+
+  it('阅读进度：勾选已读更新计数并落盘本机', async () => {
+    localStorage.clear();
+    renderDetail();
+    await screen.findByText('《沉思录》');
+    expect(screen.getByText(/已读 0 \/ 2/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '把 《沉思录》 标为已读' }));
+    await waitFor(() => expect(screen.getByText(/已读 1 \/ 2/)).toBeInTheDocument());
+    expect(JSON.parse(localStorage.getItem('uread:list-progress:list001') ?? '[]')).toEqual(['《沉思录》']);
+    fireEvent.click(screen.getByRole('button', { name: '把 《沉思录》 标为未读' }));
+    await waitFor(() => expect(screen.getByText(/已读 0 \/ 2/)).toBeInTheDocument());
+    localStorage.clear();
   });
 });
