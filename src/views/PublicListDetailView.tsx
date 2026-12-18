@@ -5,6 +5,7 @@ import { loadPublicLists, type ListsResult, type PublicList } from '../data/publ
 import { noteHref } from '../data/noteRoutes';
 import CollectionArtwork from '../components/media/CollectionArtwork';
 import { useWikiImages } from '../hooks/useWikiImages';
+import { loadReadBooks, progressLabel, toggleReadBook } from '../domain/listProgress';
 
 /** 主题 / 书单详情：书表是主角，正文只作补充说明，避免把同一份信息念两遍。 */
 const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }) => {
@@ -20,6 +21,14 @@ const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }
     });
     return () => { alive = false; };
   }, []);
+
+  // 本机阅读进度：首次渲染即从 localStorage 恢复（书单间切换用 React 官方的
+  // 「渲染期调整状态」模式同步，不在 effect 里 setState——那会多渲染一轮）。
+  const [progress, setProgress] = useState<{ id: string; books: string[] }>(() => ({ id, books: loadReadBooks(id) }));
+  if (progress.id !== id) {
+    setProgress({ id, books: loadReadBooks(id) });
+  }
+  const readBooks = progress.books;
 
   const item = useMemo<PublicList | null>(() => {
     const source = kind === 'theme' ? result?.themes ?? [] : result?.booklists ?? [];
@@ -61,7 +70,20 @@ const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }
       {item.tags.length ? <p className="mt-2 text-xs text-gray-500">{item.tags.join(' / ')}</p> : null}
 
       <section className="mt-8" aria-labelledby="book-table-title">
-        <h2 id="book-table-title" className="text-xl font-bold text-gray-900">书目</h2>
+        <div className="flex flex-wrap items-center gap-3">
+          <h2 id="book-table-title" className="text-xl font-bold text-gray-900">书目</h2>
+          {item.books.length > 0 ? (
+            <div className="flex items-center gap-2 text-xs text-gray-500">
+              <span data-list-progress>{progressLabel(readBooks.filter((name) => item.books.some((book) => book.name === name)).length, item.books.length)}</span>
+              <span className="h-1.5 w-24 overflow-hidden rounded-full bg-mist">
+                <span
+                  className="block h-1.5 rounded-full bg-emerald-500 transition-[width]"
+                  style={{ width: `${item.books.length ? Math.round((readBooks.filter((name) => item.books.some((book) => book.name === name)).length / item.books.length) * 100) : 0}%` }}
+                />
+              </span>
+            </div>
+          ) : null}
+        </div>
         {item.books.length === 0 ? (
           <p className="mt-3 text-gray-600">这份清单没有可解析的书目。</p>
         ) : (
@@ -77,6 +99,16 @@ const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }
                 {book.author ? <span className="text-sm text-gray-600">{book.author}</span> : null}
                 {book.detail ? <span className="w-full pl-10 text-sm text-gray-500">{book.detail.replace(/[*`|]/g, '')}</span> : null}
                 {book.note_slug ? <span className="rounded bg-green-50 px-2 py-0.5 text-xs text-green-700">有笔记</span> : null}
+                <button
+                  type="button"
+                  aria-pressed={readBooks.includes(book.name)}
+                  aria-label={readBooks.includes(book.name) ? `把 ${book.name} 标为未读` : `把 ${book.name} 标为已读`}
+                  title="进度只存在本机浏览器"
+                  onClick={() => setProgress({ id, books: toggleReadBook(id, book.name) })}
+                  className={`ml-auto rounded border px-2 py-0.5 text-xs ${readBooks.includes(book.name) ? 'border-emerald-300 bg-emerald-50 text-emerald-700' : 'border-gray-200 text-gray-500 hover:border-emerald-300 hover:text-emerald-600'}`}
+                >
+                  {readBooks.includes(book.name) ? '✓ 已读' : '未读'}
+                </button>
               </li>
             ))}
           </ol>
