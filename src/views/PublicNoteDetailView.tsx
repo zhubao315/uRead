@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import SafeMarkdown, { headingId, type WikilinkMap } from '../components/SafeMarkdown';
 import { SITE_BASE } from '../config';
 import { ownBookBySlug } from '../data/ownBooks';
-import { loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
+import { loadBacklinks, loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
 import { SECTION_LABEL, splitNoteSections } from '../domain/note-sections';
 import { relatedNotes } from '../domain/note-relations';
 import { estReadingMinutes } from '../domain/reading-time';
@@ -56,12 +56,23 @@ const PublicNoteDetailView: React.FC = () => {
   const navigate = useNavigate();
   const [note, setNote] = useState<PublicNote | null>(null);
   const [pool, setPool] = useState<Array<{ slug: string; note_id?: string; title: string; category: string; tags: string[]; aliases: string[] }>>([]);
+  const [backlinkSlugs, setBacklinkSlugs] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [speed, setSpeed] = useState(1);
   const [copied, setCopied] = useState(false);
   const [progress, setProgress] = useState(0);
   const [reading, setReading] = useState<ReadingPrefs>(loadReadingPrefs);
+
+  // 反向链接：note 到位后按真实 slug 查「被哪些笔记引用」；拉不到就安静地不显示。
+  useEffect(() => {
+    if (!note) return undefined;
+    let alive = true;
+    void loadBacklinks()
+      .then((links) => { if (alive) setBacklinkSlugs(links[note.slug] ?? []); })
+      .catch(() => undefined);
+    return () => { alive = false; };
+  }, [note]);
 
   // 旧地址（中文 slug / 历史别名）加载成功后 Replace 到永久地址 /read/n-xxx，
   // 地址栏收敛、分享出去的永远是 ASCII 永久 ID；解析失败则原地按 slug 渲染。
@@ -158,6 +169,14 @@ const PublicNoteDetailView: React.FC = () => {
       next: index < sameCategory.length - 1 ? sameCategory[index + 1] : null,
     };
   }, [pool, note]);
+
+  // 反链展示：解析成标题后最多列 12 条，其余折叠成计数——知识网络是背景，不是主角。
+  const backlinks = useMemo(() => {
+    const resolved = backlinkSlugs
+      .map((slug) => pool.find((item) => item.slug === slug))
+      .filter((item): item is NonNullable<typeof item> => Boolean(item));
+    return { total: backlinkSlugs.length, items: resolved.slice(0, 12) };
+  }, [backlinkSlugs, pool]);
 
   const noteIds = useMemo(() => Object.fromEntries(
     pool.filter((item) => item.note_id).map((item) => [item.slug, item.note_id as string]),
@@ -405,6 +424,27 @@ const PublicNoteDetailView: React.FC = () => {
           </section>
         ))}
       </div>
+
+      {backlinks.total > 0 ? (
+        <section className="mt-10" aria-labelledby="backlinks-title">
+          <h2 id="backlinks-title" className="font-editorial text-lg font-semibold text-navy">
+            被 {backlinks.total} 篇笔记引用
+          </h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {backlinks.items.map((item) => (
+              <li key={item.slug}>
+                <Link to={noteHref(item.slug, item.note_id)}
+                  className="inline-block rounded-full border border-gray-200 px-3 py-1 text-xs text-gray-700 hover:border-blue-300 hover:text-blue-700">
+                  {item.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {backlinks.total > backlinks.items.length ? (
+            <p className="mt-2 text-xs text-gray-500">另有 {backlinks.total - backlinks.items.length} 篇引用未列出。</p>
+          ) : null}
+        </section>
+      ) : null}
 
       <section className="mt-10" aria-labelledby="related-title">
         <h2 id="related-title" className="font-editorial text-lg font-semibold text-navy">相关阅读</h2>
