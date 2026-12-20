@@ -45,7 +45,7 @@ uRead is two products that share one site:
 | Secrets | None | None |
 | Purpose | A reading archive you can share | Your own books, notes, cards and reading history |
 
-> Current version: **0.34.5** (see [`CHANGELOG.md`](CHANGELOG.md)).
+> Current version: **0.35.0** (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 **Real content baseline** (from the current build, not a roadmap):
 
