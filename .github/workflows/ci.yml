@@ -57,6 +57,9 @@ jobs:
       - name: 构建（SPA）
         run: npm run build
 
+      - name: 电子书分发授权门禁（fail-closed）
+        run: npm run books:distribution-check
+
       - name: 构建体积门禁
         run: npm run budget:check
 
