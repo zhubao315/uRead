@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 发布治理（下一代升级评估 P0 · 2026-12-20）
+- 电子书分发授权 **fail-closed 门禁**：`book-library/build.py` 只收录「distribution-manifest.json 中 approval=approved」或「遗产冻结且内容哈希一致」的书；清单缺失/损坏直接拒绝构建。
+- 新增 `book-library/legacy-frozen.json`：2026-12-20 治理时已在线上发布的 5 本电子书按 sha256 内容锁冻结，清单**只能缩小、不能增大**；冻结书内容一旦变化，构建立即拒绝（防同名换书）。
+- `book-distribution-check` 从只读报告升级为 **CI 阻断门禁**：规则本体抽为纯函数 `scripts/book-distribution-rules.mjs`（9 项单测），新增 `--growth-guard` 对照 origin/main 执行「只缩不增」校验；ci.yml 在构建后强制执行。
+- 修正 README/README.en.md 版本漂移（0.34.5 → 0.35.0）；README 测试数行改为双环境实测口径（有契约 304 passed/1 跳过，无契约 293 passed/12 跳过，总数均 305、45 文件）。
+
 ### 测试基线（lists-sync 失败复盘 2026-12-14/15）
 - booklist-art 测试数量断言改为从数据源派生 + 新增「配图方案与条目双向一致（无遗漏/无孤儿）」检查：
   上游私库书单增长不再炸硬编码计数，真正的覆盖守卫始终执行。
