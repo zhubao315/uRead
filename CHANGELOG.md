@@ -5,6 +5,7 @@
 ### 事故复盘（2026-12-20 误推送与恢复）
 - 推送本轮 P0 治理时覆盖了 auto-sync 12-19 提交的内容（609 个误提交）；已用 Git Data API 原子恢复（恢复提交 `22b9a444` = 推送前基线 `22807ad3` 树 + 本轮 14 个合法文件，7183 条目零漂移验证），线上内容零丢失，混合状态未触达 Pages。
 - 推送工具（仓库外 `push_uRead_api.py`）加两道防线：远端 tip 前进即拒绝推送（基线守卫）；单次增量 >50 文件须显式确认。复盘全文见 `docs/next-gen/00-architecture-audit.md` 第 8 节。
+- 补充教训：部署一度被文档站自检拦截——新增 `docs/next-gen/` 分区缺 `_index.md`，自动生成的索引页无 `<h1>`；已补索引页（自检 53 页通过）。推送前验证清单从此包含 `docs:build + docs:check`。
 
 ### 发布治理（下一代升级评估 P0 · 2026-12-20）
 - 电子书分发授权 **fail-closed 门禁**：`book-library/build.py` 只收录「distribution-manifest.json 中 approval=approved」或「遗产冻结且内容哈希一致」的书；清单缺失/损坏直接拒绝构建。
