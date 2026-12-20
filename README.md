@@ -46,7 +46,7 @@ uRead 有两块彼此独立、共用同一个站点的产品：
 | 密钥 | 不含任何 token | 不含任何 token |
 | 适合 | 分享给别人的阅读档案 | 自己的资料、笔记、卡片与阅读记录 |
 
-> **当前版本：0.34.5**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
+> **当前版本：0.35.0**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
 
 **真实内容基线**（来自当前构建产物，不是规划数字）：
 
@@ -259,7 +259,7 @@ APPROVE=1 npm run publish:approve  # 人工确认后更新批准基线
 
 ## 7. 质量与门禁
 
-单元测试：**npm test 报 295 passed / 1 跳过，共 296 个用例**（44 个测试文件，含软删除与回收站 5 项）。其中一组契约核对依赖工作区共享契约文件；上述数字是**无该文件的实测环境**；有契约文件的环境该组不再跳过，那种环境下报 **295 passed / 1 跳过，共 296 个用例**（两组数字的 passed + skipped 都等于总数，由 `tests/data/ui-invariants.test.ts` 验算）。
+单元测试：**npm test 报 304 passed / 1 跳过，共 305 个用例**（45 个测试文件，含软删除与回收站 5 项）。其中契约核对组依赖工作区共享契约文件（`../schemas/KnowledgeAsset.py`）：上述数字是**本工作区（有契约文件）的实测**；无契约文件的环境改为枚举一致组（12 项）跳过、显式提示组执行，那种环境下报 **293 passed / 12 跳过，共 305 个用例**（两组数字的 passed + skipped 都等于总数，总数不变——跳过不等于消失，由 `tests/data/ui-invariants.test.ts` 验算）。
 
 ```bash
 npm run typecheck        # tsc --noEmit
