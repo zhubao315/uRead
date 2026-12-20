@@ -4,6 +4,8 @@
 设计边界（不要越过）：
   * 只扫描 `book-library/books/` 里的文件，**不下载任何书**、不联网。
   * 只做静态产物：目录 JSON + 阅读页 + 书文件副本。没有服务端、没有账号、没有密钥。
+  * **分发授权 fail-closed**：只有 distribution-manifest.json 里 approval=approved
+    的书才进产物；清单缺失/损坏直接拒绝构建。未批准宁可书库为空。
   * 版权由放书的人负责：README 里写明「只放你有权公开分发的书」。
   * 大文件硬线：GitHub 单文件 >100 MiB 直接拦截、>50 MiB 告警；超线拒绝生成并点名文件。
 
@@ -27,6 +29,8 @@ REPO = ROOT.parent
 BOOKS_IN = ROOT / "books"
 VENDOR_IN = ROOT / "vendor" / "foliate-js"
 DIST = REPO / "dist" / "books"
+MANIFEST = ROOT / "distribution-manifest.json"
+FROZEN = ROOT / "legacy-frozen.json"
 WARN_MIB = 50
 HARD_MIB = 100
 
@@ -116,15 +120,88 @@ def related_notes(title: str, author: str, notes: list[dict]) -> list[dict]:
     return hits
 
 
+def load_approvals() -> dict[str, dict]:
+    """分发授权清单 → {source_filename: record}。fail-closed：
+
+    清单缺失或损坏直接拒绝构建；只有 approval == "approved" 的书允许进产物。
+    未获逐本批准前，宁可书库为空，也不把未授权文件推上线。
+    """
+    if not MANIFEST.exists():
+        raise SystemExit(
+            f"拒绝生成：缺少分发授权清单 {MANIFEST.name}。\n"
+            "电子书必须逐本登记 approval=approved 才能进入发布产物（fail-closed）。"
+        )
+    try:
+        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"拒绝生成：分发授权清单损坏（{error}）。先修清单再构建。") from error
+    books = manifest.get("books")
+    if not isinstance(books, list):
+        raise SystemExit("拒绝生成：分发授权清单缺少 books 数组。")
+    approvals = {}
+    for entry in books:
+        name = str(entry.get("source_filename", ""))
+        if name:
+            approvals[name] = entry
+    return approvals
+
+
+def load_frozen() -> dict[str, str]:
+    """遗产冻结清单 → {published_id: sha256}。
+
+    2026-12-20 P0 治理时已在线上发布的书冻结在此：内容以哈希锁死，
+    清单只能缩小、不能增大（CI growth-guard 校验）。清单缺失或损坏
+    直接拒绝构建——宁可停下，也不让未授权内容趁虚而入。
+    """
+    if not FROZEN.exists():
+        raise SystemExit(
+            f"拒绝生成：缺少遗产冻结清单 {FROZEN.name}。\n"
+            "既有书籍须逐本登记冻结哈希，或在 distribution-manifest.json 登记 approval=approved（fail-closed）。"
+        )
+    try:
+        frozen = json.loads(FROZEN.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"拒绝生成：遗产冻结清单损坏（{error}）。先修清单再构建。") from error
+    books = frozen.get("books")
+    if not isinstance(books, list):
+        raise SystemExit("拒绝生成：遗产冻结清单缺少 books 数组。")
+    pins = {}
+    for entry in books:
+        book_id = str(entry.get("published_id", ""))
+        digest = str(entry.get("sha256", ""))
+        if book_id and digest:
+            pins[book_id] = digest
+    return pins
+
+
 def scan() -> list[dict]:
     if not BOOKS_IN.exists():
         return []
+    approvals = load_approvals()
+    frozen_pins = load_frozen()
     notes_path = REPO / "public" / "notes" / "notes.json"
     notes = json.loads(notes_path.read_text(encoding="utf-8")) if notes_path.exists() else []
     records = []
     for path in sorted(BOOKS_IN.iterdir()):
         if not path.is_file() or path.suffix.lower() not in (".epub", ".pdf"):
             continue
+        book_id = hashlib.sha256(path.name.encode()).hexdigest()[:12]
+        entry = approvals.get(path.name)
+        approved = entry is not None and entry.get("approval") == "approved"
+        if not approved:
+            pin = frozen_pins.get(book_id)
+            if pin is None:
+                reason = "未在授权清单登记" if entry is None else f"授权状态 {entry.get('approval', '未知')}"
+                print(f"  跳过（{reason}，且不在遗产冻结清单）：{path.name}")
+                continue
+            digest = hashlib.sha256(path.read_bytes()).hexdigest()
+            if digest != pin:
+                raise SystemExit(
+                    f"拒绝生成：{path.name} 内容与遗产冻结哈希不一致。\n"
+                    f"  冻结哈希：{pin}\n  当前哈希：{digest}\n"
+                    "内容已变化：须所有者重新审核——更新 legacy-frozen.json 的哈希，"
+                    "或在 distribution-manifest.json 登记 approval=approved。"
+                )
         size = path.stat().st_size
         mib = size / 1024 / 1024
         if mib > HARD_MIB:
@@ -133,11 +210,13 @@ def scan() -> list[dict]:
             print(f"  警告：{path.name} 有 {mib:.1f} MiB，GitHub 会告警；建议压缩或改用 Release 外链")
         fmt = path.suffix.lower()[1:]
         meta = epub_meta(path) if fmt == "epub" else pdf_meta(path)
-        book_id = hashlib.sha256(path.name.encode()).hexdigest()[:12]
         if meta.get("cover"):
             cover_dir = ROOT / "covers"
             cover_dir.mkdir(exist_ok=True)
             (cover_dir / f"{book_id}{meta['cover'][1]}").write_bytes(meta["cover"][0])
+        rights_basis = (entry or {}).get("rights_basis") or "由放书人声明合法持有并有权公开分发；本站不承担版权责任"
+        if not approved:
+            rights_basis += "；遗产冻结：2026-12-20 前已发布内容，待所有者逐本确认"
         records.append({
             "id": book_id,
             "title": meta["title"],
@@ -150,9 +229,12 @@ def scan() -> list[dict]:
             "source_filename": path.name,
             "cover": f"covers/{book_id}{meta['cover'][1]}" if meta.get("cover") else "",
             "related_notes": related_notes(meta["title"], meta["author"], notes),
-            "rights": "由放书人声明合法持有并有权公开分发；本站不承担版权责任",
+            "rights": rights_basis,
+            "approved": approved,
+            "rights_status": "approved" if approved else "legacy_frozen",
         })
-        print(f"  收录：{meta['title'][:36]}｜{fmt}｜{mib:.1f} MiB")
+        status = "已批准" if approved else "遗产冻结"
+        print(f"  收录（{status}）：{meta['title'][:36]}｜{fmt}｜{mib:.1f} MiB")
     return records
 
 
