@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "DRAFT_AWAITING_OWNER_APPROVAL",
-  "note": "本文件是电子书分发授权清单草案。未获所有者逐本批准前，不改 book-library/build.py 的门禁行为，不下架任何已发布内容。",
+  "note": "本文件是电子书分发授权清单。2026-12-20 起 build.py 已实施 fail-closed 门禁：只有 approval=approved 的书进入发布产物；治理时已在线上发布的 5 本登记在 legacy-frozen.json 遗产冻结（内容 sha256 锁定，清单只缩不增），维持现状不下架。仍待所有者逐本批准：批准→把 approval 改为 approved 并从冻结清单移除；不批准→删除 book-library/books/ 下文件并从冻结清单移除。AI 智能体不得擅自把任何条目改为 approved。",
   "generated_at": "2026-11-24T11:40:00Z",
   "books": [
     {
