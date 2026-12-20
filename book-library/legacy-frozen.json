@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "note": "遗产冻结清单：2026-12-20 P0 治理时已在线上发布的电子书。规则：本清单只能缩小、不能增大（CI --growth-guard 对照 origin/main 校验）。所有者逐本处置——批准：在 distribution-manifest.json 把 approval 改为 approved 并从本清单移除该行；不批准：删除 book-library/books/ 下对应文件并从本清单移除。sha256 锁定内容：文件内容一旦变化，构建与 CI 门禁立即失败，防止同名换书。新增电子书一律走 distribution-manifest.json 的 approval=approved 通道，fail-closed。",
+  "frozen_at": "2026-12-20",
+  "books": [
+    {
+      "published_id": "dd24f66b8e72",
+      "source_filename": "《AI时代，如何真正学会》-朱宝.epub",
+      "sha256": "0725270859760b370363f6c71c29a765a275053d6130e76a090f90638253e1bf"
+    },
+    {
+      "published_id": "df4c81f86b08",
+      "source_filename": "《千分之一的你：从16型到64型》.epub",
+      "sha256": "cad9fbcbb12c91f38ccd09f014bdc2df1059a47d7c088e579291e464061779f6"
+    },
+    {
+      "published_id": "a2e2ed0dd1d8",
+      "source_filename": "《投资的纪律》-朱宝.epub",
+      "sha256": "3e9a2366fa2bcd96fa52f062911f736ea1c6f7c0d7bc429b6785c87ffefade0e"
+    },
+    {
+      "published_id": "38036cf7bf29",
+      "source_filename": "《知识库工程学：从万篇笔记治理到 AI 时代的第二认知底座》-朱宝.epub",
+      "sha256": "fd560cac951b0a4ddabd2369b7ccc87cdecd05aaf3c7d435ef75f4b5a7b01405"
+    },
+    {
+      "published_id": "5a6e6a83b4b2",
+      "source_filename": "朱光潜作品集(共六册).epub",
+      "sha256": "d0ec81a83929fb43fda418eca27da811c9d9ec1c4e0c2cc033e1fc79a668aef0"
+    }
+  ]
+}
