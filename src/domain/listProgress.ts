@@ -41,3 +41,29 @@ export function progressLabel(readCount: number, totalCount: number): string {
   if (totalCount <= 0) return '暂无书目';
   return `已读 ${readCount} / ${totalCount}`;
 }
+
+/** 书单中枢「接着读」区块的摘要：只含有真实本机进度的清单。 */
+export interface ListProgressSummary {
+  id: string;
+  kind: 'theme' | 'booklist';
+  title: string;
+  readCount: number;
+  totalCount: number;
+}
+
+/**
+ * 从全部清单里反查有进度的书单：进度只认当前清单里仍存在的书
+ * （书改名/移除后旧勾选不虚增分子）；零进度不入列——没有就不显示，不编造。
+ * 排序：已读比例降序、再按已读数降序——「快读完的」排最前。
+ */
+export function inProgressLists(lists: Array<{ id: string; kind: 'theme' | 'booklist'; title: string; books: Array<{ name: string }> }>): ListProgressSummary[] {
+  const summaries = lists.flatMap((list) => {
+    const names = new Set(list.books.map((book) => book.name));
+    const readCount = loadReadBooks(list.id).filter((name) => names.has(name)).length;
+    if (readCount === 0) return [];
+    return [{ id: list.id, kind: list.kind, title: list.title, readCount, totalCount: list.books.length }];
+  });
+  return summaries.sort((a, b) =>
+    b.readCount / Math.max(b.totalCount, 1) - a.readCount / Math.max(a.totalCount, 1)
+    || b.readCount - a.readCount);
+}
