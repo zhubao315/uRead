@@ -117,7 +117,11 @@ const PublicNotesView: React.FC = () => {
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
     for (const note of result?.notes ?? []) {
-      counts.set(note.category, (counts.get(note.category) ?? 0) + 1);
+      const category = note.category?.trim();
+      // 空分类的脏数据不占筛选 chip——否则渲染出一个裸「（1）」按钮，读者莫名其妙。
+      // 这类笔记在「全部分类」下照常可见，只是不参与按类筛选。
+      if (!category) continue;
+      counts.set(category, (counts.get(category) ?? 0) + 1);
     }
     return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'zh-Hans-CN'));
   }, [result]);
@@ -153,7 +157,7 @@ const PublicNotesView: React.FC = () => {
         <h1 className="text-3xl font-bold text-gray-900">公开读书笔记</h1>
         <p className="mt-1 text-sm text-gray-600">
           共 {manifest?.note_count ?? result.notes.length} 篇{(manifest?.audio_count ?? 0) > 0 ? ` · ${manifest?.audio_count} 篇可听` : ''} ·
-          版本 {manifest?.version ?? '未知'} · 生成于 {manifest?.generated_at ?? '未知'}
+          版本 {manifest?.version ?? '未知'} · 生成于 {(manifest?.generated_at ?? '未知').slice(0, 10)}
         </p>
         <p className="mt-1 text-sm text-gray-600">
           这些笔记从 Obsidian 仓库同步而来，内容由笔记作者负责；本站只读，不会修改原文。
