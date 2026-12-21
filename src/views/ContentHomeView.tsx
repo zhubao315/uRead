@@ -296,24 +296,7 @@ const ContentHomeView: React.FC = () => {
           </div>
         )}
       </section>
-
-      {/* Footer */}
-      <footer className="mt-16 border-t border-border pt-8 text-sm text-muted">
-        <div className="flex flex-wrap items-center gap-3">
-          <img loading="lazy" decoding="async" src={`${SITE_BASE}brand/logo-symbol.svg`} alt="" className="h-8 w-8" />
-          <span className="font-semibold text-navy">uRead</span>
-          <span className="text-xs tracking-[0.16em]">READ · REFLECT · REVISIT</span>
-        </div>
-        <p className="mt-3">uRead 以书籍为索引、以读书笔记为核心、以主题书单为导航。公开内容只读，来源为私人 Obsidian 仓库的已发布产物。</p>
-        <p className="mt-2">
-          <Link to="/read" className="inline-flex min-h-[24px] items-center text-brand hover:underline">浏览全部笔记</Link>
-          <Link to="/booklists" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">全部书单</Link>
-          <Link to="/workspace" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">管理工作台</Link>
-          <a href={`${SITE_BASE}books/`} className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">书库</a>
-          <Link to="/find" className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">搜索</Link>
-          <a href={`${SITE_BASE}docs/`} className="ml-4 inline-flex min-h-[24px] items-center text-brand hover:underline">文档</a>
-        </p>
-      </footer>
+      {/* 站级页脚由 App 挂载的 SiteFooter 统一提供（此处不再自建，避免双重页脚）。 */}
     </div>
   );
 };
