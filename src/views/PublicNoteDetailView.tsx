@@ -4,6 +4,8 @@ import SafeMarkdown, { headingId, type WikilinkMap } from '../components/SafeMar
 import { SITE_BASE } from '../config';
 import { ownBookBySlug } from '../data/ownBooks';
 import { loadBacklinks, loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
+import { loadPublicLists, type PublicList } from '../data/publicLists';
+import { containingLists } from '../domain/list-containment';
 import { SECTION_LABEL, splitNoteSections } from '../domain/note-sections';
 import { relatedNotes } from '../domain/note-relations';
 import { estReadingMinutes } from '../domain/reading-time';
@@ -73,6 +75,20 @@ const PublicNoteDetailView: React.FC = () => {
       .catch(() => undefined);
     return () => { alive = false; };
   }, [note]);
+
+  // 收录反查的数据源：这篇笔记出现在哪些书单/主题里。是「读完之后」的承接增强，
+  // 与正文并行抓取、拉不到就安静缺席，不阻塞阅读。
+  const [lists, setLists] = useState<{ themes: PublicList[]; booklists: PublicList[] }>({ themes: [], booklists: [] });
+  useEffect(() => {
+    let alive = true;
+    void loadPublicLists()
+      .then((result) => {
+        if (!alive || !result.available) return;
+        setLists({ themes: result.themes, booklists: result.booklists });
+      })
+      .catch(() => undefined);
+    return () => { alive = false; };
+  }, []);
 
   // 旧地址（中文 slug / 历史别名）加载成功后 Replace 到永久地址 /read/n-xxx，
   // 地址栏收敛、分享出去的永远是 ASCII 永久 ID；解析失败则原地按 slug 渲染。
@@ -177,6 +193,9 @@ const PublicNoteDetailView: React.FC = () => {
       .filter((item): item is NonNullable<typeof item> => Boolean(item));
     return { total: backlinkSlugs.length, items: resolved.slice(0, 12) };
   }, [backlinkSlugs, pool]);
+
+  // 收录反查：只认真实收录关系（note_id 优先、slug 兜底），查不到就不渲染本节。
+  const containing = useMemo(() => (note ? containingLists(note, lists) : []), [note, lists]);
 
   const noteIds = useMemo(() => Object.fromEntries(
     pool.filter((item) => item.note_id).map((item) => [item.slug, item.note_id as string]),
@@ -479,6 +498,23 @@ const PublicNoteDetailView: React.FC = () => {
             </Link>
           ) : <span />}
         </nav>
+      ) : null}
+
+      {containing.length ? (
+        <section className="mt-10" aria-labelledby="containing-title">
+          <h2 id="containing-title" className="font-editorial text-lg font-semibold text-navy">这篇笔记收录于</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {containing.map((item) => (
+              <li key={`${item.kind}-${item.id}`}>
+                <Link to={item.kind === 'theme' ? `/themes/${item.id}` : `/lists/${item.id}`}
+                  className="inline-block rounded-full border border-gray-200 px-3 py-1 text-xs text-gray-700 hover:border-blue-300 hover:text-blue-700">
+                  {item.kind === 'theme' ? '主题 · ' : '书单 · '}{item.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-gray-500">顺着书单或主题继续读，比单篇笔记更完整。</p>
+        </section>
       ) : null}
 
       <footer className="mt-10 border-t border-gray-200 pt-4 text-xs text-gray-500">
