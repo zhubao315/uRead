@@ -27,11 +27,11 @@ const READING_PREFS_KEY = 'uread:reading-prefs';
 const DEFAULT_READING_PREFS: ReadingPrefs = { fontSize: 16, lineHeight: 1.9, theme: 'paper' };
 
 /** 阅读主题只作用于当前文章，不改全局明暗模式。 */
-const READING_THEMES: Record<ReadingTheme, { label: string; bg: string; text: string; muted: string; accent: string; tint: string; swatch: string }> = {
-  paper: { label: '纯白', bg: '#FFFFFF', text: '#1F2937', muted: '#64748B', accent: '#2457A6', tint: '#FFFCF5', swatch: '#FFFFFF' },
-  sepia: { label: '羊皮纸', bg: '#F6F1E7', text: '#4A3F35', muted: '#8A7A68', accent: '#9A6B35', tint: '#EFE6D6', swatch: '#F6F1E7' },
-  green: { label: '护眼绿', bg: '#C7EDCC', text: '#1F3A2B', muted: '#4F735B', accent: '#2E7D4F', tint: '#BCE4C2', swatch: '#C7EDCC' },
-  night: { label: '极夜', bg: '#121212', text: '#D8D8D8', muted: '#9AA0A6', accent: '#8FBCFF', tint: '#1C1C1C', swatch: '#121212' },
+const READING_THEMES: Record<ReadingTheme, { label: string; bg: string; text: string; muted: string; accent: string; tint: string; swatch: string; positive: string; warning: string }> = {
+  paper: { label: '纯白', bg: '#FFFFFF', text: '#1F2937', muted: '#64748B', accent: '#2457A6', tint: '#FFFCF5', swatch: '#FFFFFF', positive: '#047857', warning: '#B45309' },
+  sepia: { label: '羊皮纸', bg: '#F6F1E7', text: '#4A3F35', muted: '#8A7A68', accent: '#9A6B35', tint: '#EFE6D6', swatch: '#F6F1E7', positive: '#047857', warning: '#92400E' },
+  green: { label: '护眼绿', bg: '#C7EDCC', text: '#1F3A2B', muted: '#4F735B', accent: '#2E7D4F', tint: '#BCE4C2', swatch: '#C7EDCC', positive: '#065F46', warning: '#92400E' },
+  night: { label: '极夜', bg: '#121212', text: '#D8D8D8', muted: '#9AA0A6', accent: '#8FBCFF', tint: '#1C1C1C', swatch: '#121212', positive: '#6EE7B7', warning: '#FCD34D' },
 };
 
 function loadReadingPrefs(): ReadingPrefs {
@@ -244,6 +244,9 @@ const PublicNoteDetailView: React.FC = () => {
         '--note-muted': READING_THEMES[reading.theme].muted,
         '--note-accent': READING_THEMES[reading.theme].accent,
         '--note-tint': READING_THEMES[reading.theme].tint,
+        // 语义色（有笔记/书稿提示等）也要随纸张走：只跟随系统暗色会在白纸上压浅色。
+        '--note-positive': READING_THEMES[reading.theme].positive,
+        '--note-warning': READING_THEMES[reading.theme].warning,
         /* 原生表单控件（select 下拉等）跟随纸张明暗：否则系统暗色下 UA 画深灰底、
            阅读主题又锁深色文字，深字压深底（实测 2.75:1）。 */
         colorScheme: reading.theme === 'night' ? 'dark' : 'light',
