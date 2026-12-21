@@ -424,7 +424,7 @@
     "linked_notes": 40,
     "source_ref": {
       "path": "∑ 书单-领域索引.md",
-      "sha": "b98390df4454b68f188829b13c6f16b9dcad1a98b7a3d2aa9f2ef481d5645d32"
+      "sha": "128d6738843be1fa40c32cf8a84175275d56a5d2"
     },
     "content_hash": "b98390df4454b68f"
   },
@@ -709,7 +709,7 @@
     "linked_notes": 27,
     "source_ref": {
       "path": "书单-2026年度.md",
-      "sha": "ea26292b348eea5e7b408d2755b896877a8288956763d754655308f1e1287a23"
+      "sha": "1e7d02e530b7b68d384ac04abb1d7292a4c3bb54"
     },
     "content_hash": "ea26292b348eea5e"
   },
@@ -726,7 +726,7 @@
       "项目/uRead"
     ],
     "updated": "2026-11-24",
-    "body": "# 64型MBTI衍生测评溯源与对照阅读书单\n\n> **用途**：为 mbti64 测评的综述 / 报告建立可引用的理论谱系，回答三个问题——\n> ① 64 型从哪来（荣格 → MBTI → DCNH / 神经亚型）；\n> ② 它与学院派人格模型差在哪（大五、HEXACO）；\n> ③ 它为什么\"看起来很准\"（测量学缺陷 + 认知偏差）。\n>\n> **结论参照**：[[2026-11-03-人格特性测评-mbti64]] · [[2026-11-02-人格特性测评-64personality]]\n\n---\n\n## 0. 分层与阅读顺序总表\n\n| 层 | 这一层要解决的问题 | 对应书目 | 建议投入 |\n|---|---|---|---|\n| L0 入门导读 | 先建立\"类型论 vs 特质论\"的坐标系 | 7 Burger[[人格心理学]] | 通读 |\n| L1 类型学源头 | 四维度与 J/P 到底从哪来 | 1 荣格 · 2 Myers · 3 Step II Manual | 精读 1、2 |\n| L2 64 亚型专项 | 16×4=64 的另一种成熟做法 | 6 Nardi 前作 → 5 Nardi · 4 Gulenko · **自著 13 千分之一的你**（本土 16→64 实践） | 精读 5 + 自著 13 |\n| L3 现代特质论 | 拿到学院派标尺（大五 / HEXACO） | 8 HEXACO · 9 Keirsey（对照用） | 通读 8 |\n| L4 测量学 + 批判 | 判断\"这算不算标准化量表\" | 10 心理测量学 · 12 卡尼曼 · 论文 1–6 | 精读 10 + 论文 1/2/6 |\n\n> **引用速查**：写\"理论溯源\"→ 书 1/2/3；写\"64 亚型谱系\"→ 书 4/5/6；写\"与大五对照\"→ 书 7/8 + 论文 1/3；写\"批判与效度\"→ 书 10/12 + 论文 2/5/6。\n\n---\n\n## 一、源头奠基｜荣格 & MBTI 正统（理解四维度根基）\n\n### 1. 《心理类型》-卡尔·荣格（待创建） Psychological Types｜C. G. 荣格\n\n- **优先级**：必读 · 理论原点\n- **阅读目标**：整个 MBTI、八维、所有亚型扩展理论的原点。理解内外倾、四大心理功能；看到荣格本身并不支持简单二分贴标签，也埋下\"意识—无意识补偿、个体差异\"的伏笔。\n- **对应综述知识点**：荣格原始理论部分（四功能、内外倾、类型作为\"倾向\"而非\"盒子\"）。\n- **引用提示**：凡追溯\"四维度并非荣格本意、而是后人操作化\"时，必须落到本书，不能只引 MBTI 二手文献。\n\n### 2. 《天资差异》-伊莎贝尔·迈尔斯（待创建） Gifts Differing｜Isabel Briggs Myers & Peter B. Myers\n\n- **优先级**：必读 · 体系化改造\n- **阅读目标**：MBTI 创立者原著，读懂 J/P 维度为什么被加入、四维度框架、主导/辅助功能动态模型；区分「荣格理论」和「迈尔斯母女改造后的 MBTI」。\n- **对应综述知识点**：MBTI 四维度的操作化定义、J/P 的补入逻辑、类型动力学（主导—辅助）。\n- **引用提示**：这是\"荣格 ≠ MBTI\"这一论证的关键一手材料。\n\n### 3. MBTI Step II Manual（Form Q）｜Naomi L. Quenk, A. L. Hammer, M. S. Majors\n\n- **优先级**：核心对照标尺\n- **阅读目标**：官方正统的\"同类型细分\"方案（20 个子刻面），用来对照民间 64 型——官方不用简单加后缀二分，而是连续谱系细分，是非常重要的参照标尺。\n- **对应综述知识点**：同型差异的正规做法（子刻面 / 连续得分），与\"给 16 型加两个二分后缀\"的方法论落差。\n- **引用提示**：批评论证的最强对照项：同一目的（细分同类型），官方路径是刻面量表，民间路径是字母后缀。\n\n---\n\n## 二、64 亚型专项｜后荣格、Socionics、神经亚型\n\n> **注意**：这几本**不是本库 mbti64 站点（`02-BUILD/24-项目支持/64personalities-cn/`）的理论来源**，但属于同思路的学术 / 严肃类型学 64 亚型脉络。综述里 DCNH、Nardi 神经亚型部分必读，且必须写明\"同构思路，非同源\"。\n\n### 4. Psychological Types: Why Are People So Different?｜Victor Gulenko\n\n- **副题**：64 Portraits in Socionics. How Each of the 16 Jungian Types Varies in 4 Main Ways\n- **优先级**：必读 · DCNH 原始文献\n- **阅读目标**：Socionics 社会学派 DCNH 四亚型创立者著作，D 主导 / C 创造 / N 规范 / H 和谐，16×4=64 亚型，对应综述里古伦科体系，也是 mbti64 `A/C + O/H` 结构的**思想同构原型**。\n- **对应综述知识点**：DCNH 定义、亚型判定依据（功能强化对）、社会角色视角。\n- **引用提示**：写\"结构同构\"时引用本书；但必须同时声明\"字母不同义\"，见下方命名陷阱。\n\n### 5. Decode Your Personality: Go Beyond Myers-Briggs With 64 Brain-Based Subtypes｜Dario Nardi\n\n- **优先级**：必读 · 神经亚型主文献\n- **阅读目标**：目前英文圈最知名的神经科学取向 64 亚型专著，EEG 脑电实验为基础，DCNH 框架结合大脑激活模式；是综述里\"神经科学 64 亚型\"的核心文献。\n- **对应综述知识点**：16×4 的脑活动依据、亚型与认知功能使用习惯的对应、EEG 方法的样本与可复现性局限。\n- **引用提示**：引用其\"64 型\"时，同时引其方法局限（样本量、实验室情境），避免把脑电叙事当成效度证明。\n\n### 6. Neuroscience of Personality｜Dario Nardi\n\n- **优先级**：前置阅读（先读本书再读 5）\n- **阅读目标**：纳尔迪前作，更基础，讲八维对应的大脑活动模式，适合先读这本再读 Decode Your Personality。\n- **对应综述知识点**：八维 → 脑区激活模式的映射假设；\"类型 = 习惯性脑加工策略\"的表述。\n- **引用提示**：用于铺垫\"神经科学取向\"的来路，不用于证明类型实体性。\n\n### 自著 13. [[《千分之一的你》-朱宝]]｜千分之一的你：从 16 型到 64 型（朱宝 · 2026 公开出版）\n\n- **优先级**：必读 · 本土实践对照（非理论来源，须与书 4/5 严格区分）\n- **在线阅读**：`https://zhubao315.github.io/uRead/books/reader.html?id=df4c81f86b08`（EPUB 源文件位于 uRead 仓库 `book-library/books/`）\n- **阅读目标**：把前面 12 项的\"外来理论谱系\"落到本土 16→64 的实操路径——看作者如何把四维度扩展为 64 格人格星图，以及这套本土方案在**命名语义、计分口径、效度证据**上与 Gulenko DCNH / Nardi 神经亚型的同构与差异。\n- **对应综述知识点**：A/C（坚定/内省）+ O/H（探索/守成）两个后缀的操作化定义；本土衍生测评 vs 学院派特质论的张力。\n- **引用提示**：本书是 mbti64 站点的**自述性一手材料**，可用于说明\"设计者意图\"，但**不可当作独立效度证据**——批判章节仍须落到书 7/8/10 + 论文 1/2/5/6。综述中写\"64 亚型谱系\"时，书 4/5/6 为理论同构，本书为本土实践，二者不可混称同源。\n- **读书笔记**：[[《千分之一的你》-朱宝]]\n\n> **命名陷阱（必须写进综述方法节）**：\n> mbti64 的 `A/C` = Assertive（坚定）/ Cautious（内省），`O/H` = Original（探索）/ Habitual（守成），是**态度 + 开放性**两个二分轴；\n> Gulenko DCNH 的 `D/C/N/H` = Dominant / Creative / Normalizing / Harmonizing，是**社会角色亚型**。\n> 字母重合但语义无关，不可跨体系直接映射，也不可把 DCNH 说成 mbti64 的理论来源。\n\n---\n\n## 三、现代特质论｜大五、HEXACO（理解 mbti64 新增维度 A/C、O/H 的理论参照物）\n\n> mbti64 本质是把大五的神经质、开放性拆出来做成后缀，这一部分是学院派标尺，用来指出类型论的先天局限。\n\n### 7. [[人格心理学]]｜Jerry M. Burger\n\n- **优先级**：入门导读 · 建立批判视角\n- **阅读目标**：国内常用经典教材，系统区分**类型论 vs 特质论**、大五人格基础、正态分布、心理测量基本概念。\n- **对应综述知识点**：类型论与特质论的范式差异、维度得分是连续变量而非类别、人格的稳定性与情境性。\n- **引用提示**：写\"把人分成 64 类在统计上意味着什么\"时，用本书的分布与测量章节做依据。\n\n### 8. The H Factor of Personality｜Kibeom Lee & Michael Ashton\n\n- **优先级**：必读 · 学院派六维标尺\n- **阅读目标**：HEXACO 六维人格模型原著，学术上真正严谨的六维人格框架；用来对比 mbti64 这种\"民间六维\"和实证六维模型的巨大差异。\n- **对应综述知识点**：HEXACO 六维（H 诚实—谦逊为独立维度）、因子结构证据、跨文化可复现性。\n- **引用提示**：这是\"六维不等于六维\"的核心对照：HEXACO 的维度由因子分析得出，mbti64 的后缀由设计者定义。\n\n### 9. 《请理解我Ⅱ》-大卫·凯尔西（待创建） Please Understand Me Ⅱ｜David Keirsey\n\n- **优先级**：对照阅读（理解大众化叙事来源）\n- **阅读目标**：气质分类（SP/SJ/NF/NT），大众 MBTI 气质划分源头，很多国内衍生测评的族群叙事都借鉴 Keirsey。\n- **对应综述知识点**：四气质与 16 型的映射、类型叙事的传播机制、气质论与特质论的错位。\n- **引用提示**：解释\"为什么衍生测评爱用族群化文案\"时引用；不作为效度证据。\n\n---\n\n## 四、批判、测量学、认知偏差｜用来理性审视这类网络测评\n\n### 10. 《心理测量学》-未知（待创建）｜郑日昌 等\n\n- **优先级**：必读 · 批判工具箱\n- **阅读目标**：中文国内教材，搞懂信度、效度、常模、因子分析、二分法缺陷，看懂\"为什么这个 64 测评不属于标准化量表\"。\n- **对应综述知识点**：信度 / 效度 / 常模三件套；二分计分的信息损失；自评量表与标准化量表的分界。\n- **引用提示**：给出\"非标准化量表\"的判定清单：无公开题库与计分权重、无常模、无信效度报告、无独立复核。\n\n### 11. The Psychology of Personality: Viewpoints, Research, and Applications｜Jerry M. Burger（配套英文原版，可选）\n\n- **优先级**：可选 · 术语对齐\n- **阅读目标**：为中文教材概念找到英文原词，便于写英文摘要或对照国外文献。\n- **对应综述知识点**：类型论 / 特质论、人格评估（personality assessment）的标准表述。\n\n### 12. 《思考，快与慢》｜丹尼尔·卡尼曼\n\n- **优先级**：必读 · 解释\"觉得很准\"\n- **阅读目标**：辅助理解巴纳姆效应、确认偏误，解释人格测评\"觉得很准\"的心理机制。\n- **对应综述知识点**：WYSIATI、确认偏误、叙事谬误；与 Forer 效应论文配合使用。\n- **库内笔记**：[[《思考，快与慢》-丹尼尔·卡尼曼]]\n\n---\n\n## 五、配套论文清单（GB/T 7714，可直接进综述参考文献）\n\n1. McCrae R R, Costa P T. Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality[J]. Journal of Personality, 1989, 57(1): 17-40.\n2. Pittenger D J. Cautionary comments regarding the Myers-Briggs Type Indicator[J]. Consulting Psychology Journal: Practice and Research, 2005, 57(3): 210-221.\n3. Furnham A. The big five versus the big four: the relationship between the Myers-Briggs Type Indicator (MBTI) and NEO-PI five factor model of personality[J]. Personality and Individual Differences, 1996, 21(2): 303-307.\n4. Quenk N L, Hammer A L, Majors M S. MBTI Step II Manual: Exploring the Next Level of Type with the Myers-Briggs Type Indicator Form Q[M]. Palo Alto: Consulting Psychologists Press, 2001.\n5. Forer B R. The fallacy of personal validation: a classroom demonstration of gullibility[J]. The Journal of Abnormal and Social Psychology, 1949, 44(1): 118-123.\n6. Stein R, Swan A B. Evaluating the validity of Myers-Briggs Type Indicator theory: A teaching tool and window into intuitive psychology[J]. Social and Personality Psychology Compass, 2019, 13(2): e12434.\n\n> **核对备注**：第 6 条原稿刊名写作 \"SAGE Journals\"，经核对实际发表于 Wiley 的 *Social and Personality Psychology Compass*（DOI: 10.1111/spc3.12434），已按 GB/T 7714 更正；投稿前建议再按目标期刊格式复核卷期页码。\n\n**论文与书目的对应关系**\n\n| 论文 | 对应书目 | 用途 |\n|---|---|---|\n| 1 McCrae & Costa 1989 | 7、8 | MBTI 四维可被大五部分吸收——类型论最强反证 |\n| 2 Pittenger 2005 | 3、10 | 官方与学界的效度警告，批判段主引 |\n| 3 Furnham 1996 | 7、8 | 大五 vs 大四的经验对照 |\n| 4 Quenk et al. 2001 | 3 | 官方细分方案的一手依据 |\n| 5 Forer 1949 | 12 | 巴纳姆效应原始实验 |\n| 6 Stein & Swan 2019 | 10、12 | 教学向的效度综述，适合作为批判框架 |\n\n---\n\n## 六、阅读路线建议（两种方案）\n\n### 方案 A（写综述 / 课程论文，推荐）\n\n1. 荣格《心理类型》-卡尔·荣格（待创建）→ 2. 《天资差异》-伊莎贝尔·迈尔斯（待创建）→ 3. Burger[[人格心理学]]→ 4. McCrae & Costa（论文 1）→ 5. Nardi《Decode Your Personality》-未知（待创建）→ 6. Gulenko → 7. HEXACO《The H Factor of Personality》-未知（待创建）→ 8. Pittenger（论文 2）\n\n> 逻辑：先立理论原点，再看操作化改造，然后用特质论与测量学拆解，最后落到 64 亚型的两种成熟路径做对照。\n\n### 方案 B（兴趣向，先看懂测评，再看批判）\n\n1. 《天资差异》-伊莎贝尔·迈尔斯（待创建）→ 2. Keirsey《请理解我Ⅱ》-大卫·凯尔西（待创建）→ 3. Nardi《Neuroscience of Personality》-未知（待创建）→ 4. Nardi《Decode Your Personality》-未知（待创建）→ 5. 转入特质论（Burger、HEXACO）→ 6. 批判文献（论文 2、5、6 + 书 12）\n\n> 逻辑：先用叙事把 16 型与 64 亚型看懂，再回头接受\"类型不是实体\"的学院派结论。\n\n---\n\n## 七、库内笔记状态\n\n- 已有读书笔记：[[《思考，快与慢》-丹尼尔·卡尼曼]] · **[[《千分之一的你》-朱宝]]（自著 13，2026-11-24 新增）**\n- 其余书目库内**暂无对应笔记**（`07-SOURCES/71-书籍/` 未收录），引用时请在文中标注\"未录入\"或先补卡片笔记，避免出现断链。\n- 相关索引：[[∑ 书单索引]]\n\n---\n\n> **总书目**：13 项（12 本 + 1 本英文配套可选，含自著 1 本）· **配套论文**：6 篇\n> **适用对象**：mbti64 / 64personality 测评综述、人格类型学课程论文、测评批判写作\n> **最后更新**：2026-11-24\n\n*关联：[[∑ 书单索引]]*\n",
+    "body": "# 64型MBTI衍生测评溯源与对照阅读书单\n\n> **用途**：为 mbti64 测评的综述 / 报告建立可引用的理论谱系，回答三个问题——\n> ① 64 型从哪来（荣格 → MBTI → DCNH / 神经亚型）；\n> ② 它与学院派人格模型差在哪（大五、HEXACO）；\n> ③ 它为什么\"看起来很准\"（测量学缺陷 + 认知偏差）。\n>\n> **结论参照**：[[2026-11-03-人格特性测评-mbti64]] · [[2026-11-02-人格特性测评-64personality]]\n\n---\n\n## 0. 分层与阅读顺序总表\n\n| 层 | 这一层要解决的问题 | 对应书目 | 建议投入 |\n|---|---|---|---|\n| L0 入门导读 | 先建立\"类型论 vs 特质论\"的坐标系 | 7 Burger[[人格心理学]] | 通读 |\n| L1 类型学源头 | 四维度与 J/P 到底从哪来 | 1 荣格 · 2 Myers · 3 Step II Manual | 精读 1、2 |\n| L2 64 亚型专项 | 16×4=64 的另一种成熟做法 | 6 Nardi 前作 → 5 Nardi · 4 Gulenko · **自著 13 千分之一的你**（本土 16→64 实践） | 精读 5 + 自著 13 |\n| L3 现代特质论 | 拿到学院派标尺（大五 / HEXACO） | 8 HEXACO · 9 Keirsey（对照用） | 通读 8 |\n| L4 测量学 + 批判 | 判断\"这算不算标准化量表\" | 10 心理测量学 · 12 卡尼曼 · 论文 1–6 | 精读 10 + 论文 1/2/6 |\n\n> **引用速查**：写\"理论溯源\"→ 书 1/2/3；写\"64 亚型谱系\"→ 书 4/5/6；写\"与大五对照\"→ 书 7/8 + 论文 1/3；写\"批判与效度\"→ 书 10/12 + 论文 2/5/6。\n\n---\n\n## 一、源头奠基｜荣格 & MBTI 正统（理解四维度根基）\n\n### 1. 《心理类型》-卡尔·荣格（待创建） Psychological Types｜C. G. 荣格\n\n- **优先级**：必读 · 理论原点\n- **阅读目标**：整个 MBTI、八维、所有亚型扩展理论的原点。理解内外倾、四大心理功能；看到荣格本身并不支持简单二分贴标签，也埋下\"意识—无意识补偿、个体差异\"的伏笔。\n- **对应综述知识点**：荣格原始理论部分（四功能、内外倾、类型作为\"倾向\"而非\"盒子\"）。\n- **引用提示**：凡追溯\"四维度并非荣格本意、而是后人操作化\"时，必须落到本书，不能只引 MBTI 二手文献。\n\n### 2. 《天资差异》-伊莎贝尔·迈尔斯（待创建） Gifts Differing｜Isabel Briggs Myers & Peter B. Myers\n\n- **优先级**：必读 · 体系化改造\n- **阅读目标**：MBTI 创立者原著，读懂 J/P 维度为什么被加入、四维度框架、主导/辅助功能动态模型；区分「荣格理论」和「迈尔斯母女改造后的 MBTI」。\n- **对应综述知识点**：MBTI 四维度的操作化定义、J/P 的补入逻辑、类型动力学（主导—辅助）。\n- **引用提示**：这是\"荣格 ≠ MBTI\"这一论证的关键一手材料。\n\n### 3. MBTI Step II Manual（Form Q）｜Naomi L. Quenk, A. L. Hammer, M. S. Majors\n\n- **优先级**：核心对照标尺\n- **阅读目标**：官方正统的\"同类型细分\"方案（20 个子刻面），用来对照民间 64 型——官方不用简单加后缀二分，而是连续谱系细分，是非常重要的参照标尺。\n- **对应综述知识点**：同型差异的正规做法（子刻面 / 连续得分），与\"给 16 型加两个二分后缀\"的方法论落差。\n- **引用提示**：批评论证的最强对照项：同一目的（细分同类型），官方路径是刻面量表，民间路径是字母后缀。\n\n---\n\n## 二、64 亚型专项｜后荣格、Socionics、神经亚型\n\n> **注意**：这几本**不是本库 mbti64 站点（`02-BUILD/28-创作/mbti64/`）的理论来源**，但属于同思路的学术 / 严肃类型学 64 亚型脉络。综述里 DCNH、Nardi 神经亚型部分必读，且必须写明\"同构思路，非同源\"。\n\n### 4. Psychological Types: Why Are People So Different?｜Victor Gulenko\n\n- **副题**：64 Portraits in Socionics. How Each of the 16 Jungian Types Varies in 4 Main Ways\n- **优先级**：必读 · DCNH 原始文献\n- **阅读目标**：Socionics 社会学派 DCNH 四亚型创立者著作，D 主导 / C 创造 / N 规范 / H 和谐，16×4=64 亚型，对应综述里古伦科体系，也是 mbti64 `A/C + O/H` 结构的**思想同构原型**。\n- **对应综述知识点**：DCNH 定义、亚型判定依据（功能强化对）、社会角色视角。\n- **引用提示**：写\"结构同构\"时引用本书；但必须同时声明\"字母不同义\"，见下方命名陷阱。\n\n### 5. Decode Your Personality: Go Beyond Myers-Briggs With 64 Brain-Based Subtypes｜Dario Nardi\n\n- **优先级**：必读 · 神经亚型主文献\n- **阅读目标**：目前英文圈最知名的神经科学取向 64 亚型专著，EEG 脑电实验为基础，DCNH 框架结合大脑激活模式；是综述里\"神经科学 64 亚型\"的核心文献。\n- **对应综述知识点**：16×4 的脑活动依据、亚型与认知功能使用习惯的对应、EEG 方法的样本与可复现性局限。\n- **引用提示**：引用其\"64 型\"时，同时引其方法局限（样本量、实验室情境），避免把脑电叙事当成效度证明。\n\n### 6. Neuroscience of Personality｜Dario Nardi\n\n- **优先级**：前置阅读（先读本书再读 5）\n- **阅读目标**：纳尔迪前作，更基础，讲八维对应的大脑活动模式，适合先读这本再读 Decode Your Personality。\n- **对应综述知识点**：八维 → 脑区激活模式的映射假设；\"类型 = 习惯性脑加工策略\"的表述。\n- **引用提示**：用于铺垫\"神经科学取向\"的来路，不用于证明类型实体性。\n\n### 自著 13. [[《千分之一的你》-朱宝]]｜千分之一的你：从 16 型到 64 型（朱宝 · 2026 公开出版）\n\n- **优先级**：必读 · 本土实践对照（非理论来源，须与书 4/5 严格区分）\n- **在线阅读**：`https://zhubao315.github.io/uRead/books/reader.html?id=df4c81f86b08`（EPUB 源文件位于 uRead 仓库 `book-library/books/`）\n- **阅读目标**：把前面 12 项的\"外来理论谱系\"落到本土 16→64 的实操路径——看作者如何把四维度扩展为 64 格人格星图，以及这套本土方案在**命名语义、计分口径、效度证据**上与 Gulenko DCNH / Nardi 神经亚型的同构与差异。\n- **对应综述知识点**：A/C（坚定/内省）+ O/H（探索/守成）两个后缀的操作化定义；本土衍生测评 vs 学院派特质论的张力。\n- **引用提示**：本书是 mbti64 站点的**自述性一手材料**，可用于说明\"设计者意图\"，但**不可当作独立效度证据**——批判章节仍须落到书 7/8/10 + 论文 1/2/5/6。综述中写\"64 亚型谱系\"时，书 4/5/6 为理论同构，本书为本土实践，二者不可混称同源。\n- **读书笔记**：[[《千分之一的你》-朱宝]]\n\n> **命名陷阱（必须写进综述方法节）**：\n> mbti64 的 `A/C` = Assertive（坚定）/ Cautious（内省），`O/H` = Original（探索）/ Habitual（守成），是**态度 + 开放性**两个二分轴；\n> Gulenko DCNH 的 `D/C/N/H` = Dominant / Creative / Normalizing / Harmonizing，是**社会角色亚型**。\n> 字母重合但语义无关，不可跨体系直接映射，也不可把 DCNH 说成 mbti64 的理论来源。\n\n---\n\n## 三、现代特质论｜大五、HEXACO（理解 mbti64 新增维度 A/C、O/H 的理论参照物）\n\n> mbti64 本质是把大五的神经质、开放性拆出来做成后缀，这一部分是学院派标尺，用来指出类型论的先天局限。\n\n### 7. [[人格心理学]]｜Jerry M. Burger\n\n- **优先级**：入门导读 · 建立批判视角\n- **阅读目标**：国内常用经典教材，系统区分**类型论 vs 特质论**、大五人格基础、正态分布、心理测量基本概念。\n- **对应综述知识点**：类型论与特质论的范式差异、维度得分是连续变量而非类别、人格的稳定性与情境性。\n- **引用提示**：写\"把人分成 64 类在统计上意味着什么\"时，用本书的分布与测量章节做依据。\n\n### 8. The H Factor of Personality｜Kibeom Lee & Michael Ashton\n\n- **优先级**：必读 · 学院派六维标尺\n- **阅读目标**：HEXACO 六维人格模型原著，学术上真正严谨的六维人格框架；用来对比 mbti64 这种\"民间六维\"和实证六维模型的巨大差异。\n- **对应综述知识点**：HEXACO 六维（H 诚实—谦逊为独立维度）、因子结构证据、跨文化可复现性。\n- **引用提示**：这是\"六维不等于六维\"的核心对照：HEXACO 的维度由因子分析得出，mbti64 的后缀由设计者定义。\n\n### 9. 《请理解我Ⅱ》-大卫·凯尔西（待创建） Please Understand Me Ⅱ｜David Keirsey\n\n- **优先级**：对照阅读（理解大众化叙事来源）\n- **阅读目标**：气质分类（SP/SJ/NF/NT），大众 MBTI 气质划分源头，很多国内衍生测评的族群叙事都借鉴 Keirsey。\n- **对应综述知识点**：四气质与 16 型的映射、类型叙事的传播机制、气质论与特质论的错位。\n- **引用提示**：解释\"为什么衍生测评爱用族群化文案\"时引用；不作为效度证据。\n\n---\n\n## 四、批判、测量学、认知偏差｜用来理性审视这类网络测评\n\n### 10. 《心理测量学》-未知（待创建）｜郑日昌 等\n\n- **优先级**：必读 · 批判工具箱\n- **阅读目标**：中文国内教材，搞懂信度、效度、常模、因子分析、二分法缺陷，看懂\"为什么这个 64 测评不属于标准化量表\"。\n- **对应综述知识点**：信度 / 效度 / 常模三件套；二分计分的信息损失；自评量表与标准化量表的分界。\n- **引用提示**：给出\"非标准化量表\"的判定清单：无公开题库与计分权重、无常模、无信效度报告、无独立复核。\n\n### 11. The Psychology of Personality: Viewpoints, Research, and Applications｜Jerry M. Burger（配套英文原版，可选）\n\n- **优先级**：可选 · 术语对齐\n- **阅读目标**：为中文教材概念找到英文原词，便于写英文摘要或对照国外文献。\n- **对应综述知识点**：类型论 / 特质论、人格评估（personality assessment）的标准表述。\n\n### 12. 《思考，快与慢》｜丹尼尔·卡尼曼\n\n- **优先级**：必读 · 解释\"觉得很准\"\n- **阅读目标**：辅助理解巴纳姆效应、确认偏误，解释人格测评\"觉得很准\"的心理机制。\n- **对应综述知识点**：WYSIATI、确认偏误、叙事谬误；与 Forer 效应论文配合使用。\n- **库内笔记**：[[《思考，快与慢》-丹尼尔·卡尼曼]]\n\n---\n\n## 五、配套论文清单（GB/T 7714，可直接进综述参考文献）\n\n1. McCrae R R, Costa P T. Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality[J]. Journal of Personality, 1989, 57(1): 17-40.\n2. Pittenger D J. Cautionary comments regarding the Myers-Briggs Type Indicator[J]. Consulting Psychology Journal: Practice and Research, 2005, 57(3): 210-221.\n3. Furnham A. The big five versus the big four: the relationship between the Myers-Briggs Type Indicator (MBTI) and NEO-PI five factor model of personality[J]. Personality and Individual Differences, 1996, 21(2): 303-307.\n4. Quenk N L, Hammer A L, Majors M S. MBTI Step II Manual: Exploring the Next Level of Type with the Myers-Briggs Type Indicator Form Q[M]. Palo Alto: Consulting Psychologists Press, 2001.\n5. Forer B R. The fallacy of personal validation: a classroom demonstration of gullibility[J]. The Journal of Abnormal and Social Psychology, 1949, 44(1): 118-123.\n6. Stein R, Swan A B. Evaluating the validity of Myers-Briggs Type Indicator theory: A teaching tool and window into intuitive psychology[J]. Social and Personality Psychology Compass, 2019, 13(2): e12434.\n\n> **核对备注**：第 6 条原稿刊名写作 \"SAGE Journals\"，经核对实际发表于 Wiley 的 *Social and Personality Psychology Compass*（DOI: 10.1111/spc3.12434），已按 GB/T 7714 更正；投稿前建议再按目标期刊格式复核卷期页码。\n\n**论文与书目的对应关系**\n\n| 论文 | 对应书目 | 用途 |\n|---|---|---|\n| 1 McCrae & Costa 1989 | 7、8 | MBTI 四维可被大五部分吸收——类型论最强反证 |\n| 2 Pittenger 2005 | 3、10 | 官方与学界的效度警告，批判段主引 |\n| 3 Furnham 1996 | 7、8 | 大五 vs 大四的经验对照 |\n| 4 Quenk et al. 2001 | 3 | 官方细分方案的一手依据 |\n| 5 Forer 1949 | 12 | 巴纳姆效应原始实验 |\n| 6 Stein & Swan 2019 | 10、12 | 教学向的效度综述，适合作为批判框架 |\n\n---\n\n## 六、阅读路线建议（两种方案）\n\n### 方案 A（写综述 / 课程论文，推荐）\n\n1. 荣格《心理类型》-卡尔·荣格（待创建）→ 2. 《天资差异》-伊莎贝尔·迈尔斯（待创建）→ 3. Burger[[人格心理学]]→ 4. McCrae & Costa（论文 1）→ 5. Nardi《Decode Your Personality》-未知（待创建）→ 6. Gulenko → 7. HEXACO《The H Factor of Personality》-未知（待创建）→ 8. Pittenger（论文 2）\n\n> 逻辑：先立理论原点，再看操作化改造，然后用特质论与测量学拆解，最后落到 64 亚型的两种成熟路径做对照。\n\n### 方案 B（兴趣向，先看懂测评，再看批判）\n\n1. 《天资差异》-伊莎贝尔·迈尔斯（待创建）→ 2. Keirsey《请理解我Ⅱ》-大卫·凯尔西（待创建）→ 3. Nardi《Neuroscience of Personality》-未知（待创建）→ 4. Nardi《Decode Your Personality》-未知（待创建）→ 5. 转入特质论（Burger、HEXACO）→ 6. 批判文献（论文 2、5、6 + 书 12）\n\n> 逻辑：先用叙事把 16 型与 64 亚型看懂，再回头接受\"类型不是实体\"的学院派结论。\n\n---\n\n## 七、库内笔记状态\n\n- 已有读书笔记：[[《思考，快与慢》-丹尼尔·卡尼曼]] · **[[《千分之一的你》-朱宝]]（自著 13，2026-11-24 新增）**\n- 其余书目库内**暂无对应笔记**（`07-SOURCES/71-书籍/` 未收录），引用时请在文中标注\"未录入\"或先补卡片笔记，避免出现断链。\n- 相关索引：[[∑ 书单索引]]\n\n---\n\n> **总书目**：13 项（12 本 + 1 本英文配套可选，含自著 1 本）· **配套论文**：6 篇\n> **适用对象**：mbti64 / 64personality 测评综述、人格类型学课程论文、测评批判写作\n> **最后更新**：2026-11-24\n\n*关联：[[∑ 书单索引]]*\n",
     "books": [
       {
         "name": "人格心理学",
@@ -778,9 +778,9 @@
     "linked_notes": 2,
     "source_ref": {
       "path": "书单-64型MBTI衍生测评溯源与对照阅读.md",
-      "sha": "49b9cc63de83847ac92182fb9d634ca9d3d4caca46438131843723a20e2da820"
+      "sha": "a0fb7de6e0d7e7f3cbe31f124824a8cef699cb45"
     },
-    "content_hash": "49b9cc63de83847a"
+    "content_hash": "d17c664294bb6d96"
   },
   {
     "id": "392eb891eb74",
@@ -928,7 +928,7 @@
     "linked_notes": 10,
     "source_ref": {
       "path": "书单-北京文脉与京郊徒步.md",
-      "sha": "2c211c95e70cf116f7e45e6bceac05f10501c8b8da8763059b11c81c5c3a1561"
+      "sha": "5c6d1bc62b12d423ff0a6ac03838ea0c2bd3147a"
     },
     "content_hash": "2c211c95e70cf116"
   },
@@ -979,7 +979,7 @@
     "linked_notes": 1,
     "source_ref": {
       "path": "书单-北欧神话.md",
-      "sha": "0969ee00a72e5c5be452df263416ec984bde83abfccf6057f4f07c536007164e"
+      "sha": "2260b4bc40f9a0967b3c681e2894b7b2e380bf15"
     },
     "content_hash": "0969ee00a72e5c5b"
   },
@@ -1426,7 +1426,7 @@
     "linked_notes": 47,
     "source_ref": {
       "path": "书单-道教养生与国学养生.md",
-      "sha": "efaeefe4e2c236749fe3dc9e620b1477db6d7db5790b58d3ccd003100cc77618"
+      "sha": "90652728982a631e7dce6da33362ef9b9ced66e5"
     },
     "content_hash": "efaeefe4e2c23674"
   },
@@ -2890,7 +2890,7 @@
     "linked_notes": 160,
     "source_ref": {
       "path": "书单-豆瓣2026年度读书榜单.md",
-      "sha": "d74573a10e1c23bf74894f8fb3a96696a08f514625dbf04580643b60363f531f"
+      "sha": "16d6751c44ce0b34af6fc5683bf63a0a94136a08"
     },
     "content_hash": "d74573a10e1c23bf"
   },
@@ -2959,7 +2959,7 @@
     "linked_notes": 2,
     "source_ref": {
       "path": "书单-架构师-产品经理.md",
-      "sha": "29e99f11ec5d5691be8d89259c7767a48ba4ee12f727c88635fd7e3f14730f30"
+      "sha": "7f6750e7812695efbc0be1f770c0f554188e78e0"
     },
     "content_hash": "29e99f11ec5d5691"
   },
@@ -3019,7 +3019,7 @@
     "linked_notes": 1,
     "source_ref": {
       "path": "书单-架构师-开源发烧友.md",
-      "sha": "a74a69ad06de45333a24032ce51e26a1fe56bc9e3e5c19354392c5965b0fc3a0"
+      "sha": "eea432193e8c4aebed0d117da18717fa459193fa"
     },
     "content_hash": "a74a69ad06de4533"
   },
@@ -3079,7 +3079,7 @@
     "linked_notes": 0,
     "source_ref": {
       "path": "书单-架构师-全栈工程师.md",
-      "sha": "e4dbf7248582ca745c9edb2be8b46fae99a0084d29a7f7a0ce571f9431fbb32b"
+      "sha": "571c712f8ef7ac690a42780a42b003ccc4875a78"
     },
     "content_hash": "e4dbf7248582ca74"
   },
@@ -3139,7 +3139,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-架构师-人工智能专家.md",
-      "sha": "8cabdce306e3decf2345509f1be9affa5066995f7c03ba4588c77cd740e54063"
+      "sha": "af693c45c2f720236c75e33f24aab9a911767de0"
     },
     "content_hash": "8cabdce306e3decf"
   },
@@ -3217,7 +3217,7 @@
     "linked_notes": 0,
     "source_ref": {
       "path": "书单-架构师-云计算与云原生.md",
-      "sha": "cb4b404a36ca2e15f3812d91562743e3fc4d6e09a9ad2cca0950cbb59ece8c4a"
+      "sha": "d40995f20c6b073bff2b3a16fb7159791c13f448"
     },
     "content_hash": "cb4b404a36ca2e15"
   },
@@ -3286,7 +3286,7 @@
     "linked_notes": 2,
     "source_ref": {
       "path": "书单-架构师-知识产权顾问.md",
-      "sha": "bbf7ae9b688d05ce6f831f8863e2f65547dbdf88c3976c16baf52db73e0995e6"
+      "sha": "8555728ffea0df0786edbadb1a71ce43f4e42aee"
     },
     "content_hash": "bbf7ae9b688d05ce"
   },
@@ -3517,7 +3517,7 @@
     "linked_notes": 22,
     "source_ref": {
       "path": "书单-架构师.md",
-      "sha": "4ddf402fab1ebb50d2a6d5c325faddccadacb73d4d6dd00571323a4cf43e446e"
+      "sha": "c026cbc04ac21923607232c282af1b5a779040bd"
     },
     "content_hash": "4ddf402fab1ebb50"
   },
@@ -3577,7 +3577,7 @@
     "linked_notes": 1,
     "source_ref": {
       "path": "书单-九个维度的人生.md",
-      "sha": "6dc435a06b99e37c56a230b46f04ca79c8861ba03935d2767e6568a7b076e09b"
+      "sha": "646ff1d54e0ecd3bf046f2a1b3b84b98a02a01c9"
     },
     "content_hash": "6dc435a06b99e37c"
   },
@@ -3934,7 +3934,7 @@
     "linked_notes": 37,
     "source_ref": {
       "path": "书单-人生回报率30本.md",
-      "sha": "6c1b2927b04d80c31a85d366937de4c082ad1bb78aff336e6bb63165797c2be5"
+      "sha": "2329b8eef308b5b1afc51b1ae6f98b0c6bc8460a"
     },
     "content_hash": "6c1b2927b04d80c3"
   },
@@ -4381,7 +4381,7 @@
     "linked_notes": 44,
     "source_ref": {
       "path": "书单-人生算法.md",
-      "sha": "34a299cc9211d0a0f145a0e4adf1cd15727db6357028859e5cbb0bac22d9aa2f"
+      "sha": "95118c0bee62bcb79cde1b50bf3a5667c34655ce"
     },
     "content_hash": "34a299cc9211d0a0"
   },
@@ -4450,7 +4450,7 @@
     "linked_notes": 4,
     "source_ref": {
       "path": "书单-深度阅读精选8本.md",
-      "sha": "7e8e0d0c0cb2bbd3c39043613ea51502137a7f79f29bc8dd28bfcd87e660e309"
+      "sha": "7b93f4d2cd5b926d6bfdf4bc4cca75d71687dd01"
     },
     "content_hash": "7e8e0d0c0cb2bbd3"
   },
@@ -4510,7 +4510,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-生活艺术家-户外大神.md",
-      "sha": "d80cd7e91953e4a0dd57fa4933f83c502c61a48078c535b314257ba585e32c0c"
+      "sha": "ef8dd5f287b5feeec4d1ac9e3ed8057799ef69b3"
     },
     "content_hash": "d80cd7e91953e4a0"
   },
@@ -4777,7 +4777,7 @@
     "linked_notes": 26,
     "source_ref": {
       "path": "书单-生活艺术家-健身跑者.md",
-      "sha": "7a0ecbddef448c720fe06ac5c11528a7c5676df1385dcbfe1dc249d74db1097c"
+      "sha": "34d67e7a82ae5ceabfd8ac007871eb2740ed2d73"
     },
     "content_hash": "7a0ecbddef448c72"
   },
@@ -4963,7 +4963,7 @@
     "linked_notes": 14,
     "source_ref": {
       "path": "书单-生活艺术家-葡萄酒大师.md",
-      "sha": "cdfc18a2416e1e60715e5d4c5f412b55f1d061775cd606d18b225c7415d01de5"
+      "sha": "cba548b009415dd89155b5260cf9de004c5de405"
     },
     "content_hash": "cdfc18a2416e1e60"
   },
@@ -5077,7 +5077,7 @@
     "linked_notes": 10,
     "source_ref": {
       "path": "书单-生活艺术家-摄影家.md",
-      "sha": "ebecaf52e551239021e329ad8c3b26d460aba57b9cb9bd44412e05f47d1c1c76"
+      "sha": "b0f5da0a63fa8809ec334d7bc5ad9ec8a098856a"
     },
     "content_hash": "ebecaf52e5512390"
   },
@@ -5137,7 +5137,7 @@
     "linked_notes": 2,
     "source_ref": {
       "path": "书单-生活艺术家-数字人生.md",
-      "sha": "229d78e4f82aadec73e3530fd3152fc5a471c7b0482d306c0d4bc0e3799139af"
+      "sha": "93493b71b285c3c1099c54578b3356d84b324e64"
     },
     "content_hash": "229d78e4f82aadec"
   },
@@ -5197,7 +5197,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-生活艺术家-游戏王者.md",
-      "sha": "47cb4c823eabb5668e7f8afb5beecedd87c123bfd0783a03266355afd0b3edbc"
+      "sha": "935a0f98ac8a68a10a823d0eb804c08b069f9c23"
     },
     "content_hash": "47cb4c823eabb566"
   },
@@ -5257,7 +5257,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-生活艺术家.md",
-      "sha": "d6d167a996006172a1a0169c8543536029916e8fe1499d739c5ce3db039a8f33"
+      "sha": "d8602c065c06b1b21f3e543a87b6fc76021c674e"
     },
     "content_hash": "d6d167a996006172"
   },
@@ -5470,7 +5470,7 @@
     "linked_notes": 9,
     "source_ref": {
       "path": "书单-十一假期.md",
-      "sha": "350e2e086c3ed2509b9c8325ec2961e907b22e5b40cf66f1d10c317329db3d57"
+      "sha": "a052b8fb0bafa4fec0c36b3f5ee4f3bf75398369"
     },
     "content_hash": "350e2e086c3ed250"
   },
@@ -5665,7 +5665,7 @@
     "linked_notes": 10,
     "source_ref": {
       "path": "书单-送髋跑.md",
-      "sha": "c2ba02f02c47edc0b7020d320c0ed23990b71377406a1652cd5da014eae4c66c"
+      "sha": "74948cdbf0ed3d88a3b7a65d8994c9202737f27c"
     },
     "content_hash": "c2ba02f02c47edc0"
   },
@@ -5734,7 +5734,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-投资人-技术投资.md",
-      "sha": "9e0a5bd00a3db5022976d65c6b66c740db4683a68de37876aa434a16aa967dcf"
+      "sha": "330143ea3e120f30ba57c2251011e4bb7b5c57de"
     },
     "content_hash": "9e0a5bd00a3db502"
   },
@@ -5812,7 +5812,7 @@
     "linked_notes": 5,
     "source_ref": {
       "path": "书单-投资人-金融市场.md",
-      "sha": "a61f0e413bd4fc2bdd3a55c644071373688d75992ed5b19dcdb8101965e7f962"
+      "sha": "ade5ede671b23013f100dbd9b241406e8d2b7529"
     },
     "content_hash": "a61f0e413bd4fc2b"
   },
@@ -5881,7 +5881,7 @@
     "linked_notes": 3,
     "source_ref": {
       "path": "书单-投资人-商品交易.md",
-      "sha": "f656825c6f64b2e6e16d2e0169f6cdc190f0615cb2bed4442fadacd6e2817892"
+      "sha": "5441dfad499514853e39c0aa41f8330802a6f30a"
     },
     "content_hash": "f656825c6f64b2e6"
   },
@@ -6166,7 +6166,7 @@
     "linked_notes": 28,
     "source_ref": {
       "path": "书单-投资人.md",
-      "sha": "b6a34b0d1eddcbe9bdfa16e69eadc1e3d34069eb936c00326d9bfa2b8f570987"
+      "sha": "0fa62c03b4c8b586f778289150f89530f7fbab58"
     },
     "content_hash": "b6a34b0d1eddcbe9"
   },
@@ -6622,7 +6622,7 @@
     "linked_notes": 48,
     "source_ref": {
       "path": "书单-有趣的人.md",
-      "sha": "814ddcac5927b0aded81c7bea0f08346a83fbac8d03f4689bc40a8f358d49a87"
+      "sha": "5425a9d2d1c611b7d117e5f8c2a6379e87a963a4"
     },
     "content_hash": "814ddcac5927b0ad"
   },
@@ -6781,7 +6781,7 @@
     "linked_notes": 15,
     "source_ref": {
       "path": "书单-长寿科学与抗衰.md",
-      "sha": "0d8415c38f520e5a7d0c51c362850e5e019698b48d412a6f9da5cd38bca7654b"
+      "sha": "b66a887325823f52db710fba991e4a296324d7de"
     },
     "content_hash": "0d8415c38f520e5a"
   },
@@ -6922,7 +6922,7 @@
     "linked_notes": 12,
     "source_ref": {
       "path": "书单-终身学习者-北京文化使者.md",
-      "sha": "d4083b10dbfaa4bc9448d958720c482ada494f3eb3cf6ae36815bfa289191cc3"
+      "sha": "6524166fba1b1ba0f5f33113ce7ab2b6cff237eb"
     },
     "content_hash": "d4083b10dbfaa4bc"
   },
@@ -7270,7 +7270,7 @@
     "linked_notes": 27,
     "source_ref": {
       "path": "书单-终身学习者-国学大师.md",
-      "sha": "92419396e973e5ffbc97f8261240be7ab189a657919744c2ce1b42a43173fca7"
+      "sha": "bbfd687a09e41a143a8e02cb07af4ea9259f14bf"
     },
     "content_hash": "92419396e973e5ff"
   },
@@ -7609,7 +7609,7 @@
     "linked_notes": 35,
     "source_ref": {
       "path": "书单-终身学习者-心理学专家.md",
-      "sha": "092fbd58ea1d75d454cd254de64c2d6b29e665256e50f79409557a8c66c176f4"
+      "sha": "d325a131f337715645e027be08f38e54ff429adc"
     },
     "content_hash": "092fbd58ea1d75d4"
   },
@@ -7678,7 +7678,7 @@
     "linked_notes": 2,
     "source_ref": {
       "path": "书单-终身学习者.md",
-      "sha": "a72147d93adf3d18c24cc147ba525313fb69189b5ec52be0eaabc0a7e83185a8"
+      "sha": "3c3f1f528c90f218e4cc214d2278f6d5a4ce5d71"
     },
     "content_hash": "a72147d93adf3d18"
   },
@@ -7792,7 +7792,7 @@
     "linked_notes": 10,
     "source_ref": {
       "path": "书单-AI时代底层能力.md",
-      "sha": "5e5f94c22d0cd08620858ff65d08a3cbdf91eb6b5938e5b1c704b26f261dda8a"
+      "sha": "bad9fe179edaa38be8aef6b0008b52aa31326acb"
     },
     "content_hash": "5e5f94c22d0cd086"
   },
@@ -8050,7 +8050,7 @@
     "linked_notes": 26,
     "source_ref": {
       "path": "uRead-12月选品清单.md",
-      "sha": "5e5c88d1d5837802d79005de1f50c595a5ed761fd114887f94b085fb7a914a3d"
+      "sha": "81e548aa9a50f454a880e09b8e87baa922485567"
     },
     "content_hash": "5e5c88d1d5837802"
   },
@@ -8182,7 +8182,7 @@
     "linked_notes": 11,
     "source_ref": {
       "path": "uRead-8月选品清单.md",
-      "sha": "a1891283e657ee2299b47a68edd909cf8833c029ca91e75c2a8dfc35ffb1aa75"
+      "sha": "3f249d73866931108c5b125d98549cc207d17363"
     },
     "content_hash": "a1891283e657ee22"
   },
@@ -8449,7 +8449,7 @@
     "linked_notes": 22,
     "source_ref": {
       "path": "uRead-9月选品清单.md",
-      "sha": "840dd7c667bca7d53768e544b262c68d647d5049ffaf4582608ba4dc5b2413ee"
+      "sha": "7a9922a20a85094027b4502d2d1eb21c10fd81dc"
     },
     "content_hash": "840dd7c667bca7d5"
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:40:30.004Z",
+  "generated_at": "2026-12-21T09:55:14.269Z",
   "counts": {
     "notes": 1911,
     "notes_with_source_path": 1911,
@@ -17,7 +17,7 @@
   },
   "manifests": {
     "notes": "d012eb0f94d550cc",
-    "lists": "c6ce239e60eb8e59"
+    "lists": "8b4ee37220ac4ace"
   },
   "hashes": {
     "notes": [
@@ -9653,7 +9653,7 @@
       {
         "id": "1789d1068c78",
         "kind": "booklist",
-        "hash": "49b9cc63de83847a",
+        "hash": "d17c664294bb6d96",
         "path": "书单-64型MBTI衍生测评溯源与对照阅读.md"
       },
       {
