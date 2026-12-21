@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 /** 把命中的词包成 <mark>：输出 React 节点，绝不拼 HTML 字符串。 */
 function highlight(text: string, words: string[]): React.ReactNode {
@@ -97,16 +97,22 @@ const PublicNotesView: React.FC = () => {
     };
   }, []);
 
+  // 全文索引传输实测 ~9MB（gzip）：等用户敲第一个字才开始下载，首搜必卡。
+  // 改为搜索框聚焦即预取（强意图信号，不为不搜索的人烧流量），URL 带清单
+  // 版本让重复访客命中浏览器缓存；索引到位前标题/标签/摘要搜索已可用。
+  const startSearchTextLoad = useCallback(() => {
+    if (searchText || searchTextStarted.current) return;
+    searchTextStarted.current = true;
+    void loadSearchText('low', result?.manifest?.version ?? '')
+      .then((entries) => { setSearchText(entries); })
+      .catch(() => { searchTextStarted.current = false; });
+  }, [searchText, result?.manifest?.version]);
+
   // 首次带关键词进入（如分享链接 ?q=）也要触发；加载失败不标记完成，下次输入会重试。
   useEffect(() => {
-    if (!query.trim() || searchText || searchTextStarted.current) return;
-    searchTextStarted.current = true;
-    let alive = true;
-    void loadSearchText('low')
-      .then((entries) => { if (alive) setSearchText(entries); })
-      .catch(() => { searchTextStarted.current = false; });
-    return () => { alive = false; };
-  }, [query, searchText]);
+    if (!query.trim()) return;
+    startSearchTextLoad();
+  }, [query, startSearchTextLoad]);
 
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
@@ -174,6 +180,7 @@ const PublicNotesView: React.FC = () => {
           type="search"
           value={query}
           onChange={(event) => { setQuery(event.target.value); setShown(60); }}
+          onFocus={startSearchTextLoad}
           placeholder="搜索标题、标签或全文"
           className="w-72 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm"
         />
@@ -266,7 +273,7 @@ const PublicNotesView: React.FC = () => {
       ) : null}
       <p className="mt-6 text-xs text-gray-500">
         共匹配 {visible.length} 篇，当前显示 {Math.min(shown, visible.length)} 篇（每 30 秒自动检查新版本）。
-        {query.trim() && !searchText ? ' 全文索引加载中…' : ''}
+        {query.trim() && !searchText ? ' 全文索引加载中，标题/标签搜索已可用…' : ''}
       </p>
     </section>
   );
