@@ -35,12 +35,13 @@ const FindView: React.FC = () => {
   const [draft, setDraft] = useState(query);
   const debounceTimer = useRef<number | null>(null);
   // 最近一次「由本输入框写入 URL」的值：URL 与它不一致 = 外部改动（前进/后退/分享链接）。
-  const lastWritten = useRef(query);
+  // 用 state 不用 ref：react-hooks/refs 禁止渲染期读写 ref（CI 实测拦截过）。
+  const [lastWritten, setLastWritten] = useState(query);
 
   // 渲染期同步（React 官方模式）：外部改动 URL 时把新值带回输入框，
   // 否则返回到 /find?q=旧词 时输入框还停在新词，界面与地址栏说两套话。
-  if (query !== lastWritten.current) {
-    lastWritten.current = query;
+  if (query !== lastWritten) {
+    setLastWritten(query);
     setDraft(query);
   }
 
@@ -48,7 +49,7 @@ const FindView: React.FC = () => {
     if (debounceTimer.current !== null) window.clearTimeout(debounceTimer.current);
     debounceTimer.current = null;
     const write = () => {
-      lastWritten.current = value.trim();
+      setLastWritten(value.trim());
       setParams(buildParams(value.trim(), type), { replace: true });
     };
     if (immediate) write();
