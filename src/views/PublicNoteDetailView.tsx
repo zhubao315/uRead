@@ -1,8 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import SafeMarkdown, { headingId, type WikilinkMap } from '../components/SafeMarkdown';
+import OwnBookCta from '../components/OwnBookCta';
 import { SITE_BASE } from '../config';
-import { ownBookBySlug } from '../data/ownBooks';
 import { loadBacklinks, loadNoteDetail, loadNoteIndex, type PublicNote } from '../data/publicNotes';
 import { loadPublicLists, type PublicList } from '../data/publicLists';
 import { containingLists } from '../domain/list-containment';
@@ -309,20 +309,7 @@ const PublicNoteDetailView: React.FC = () => {
         </a>
       </div>
 
-      {ownBookBySlug[note.slug] ? (
-        <div className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3">
-          <p className="text-xs font-semibold text-emerald-800">作者书稿 · {ownBookBySlug[note.slug].direction}</p>
-          <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-            <a href={ownBookBySlug[note.slug].landingUrl} target="_blank" rel="noreferrer" className="text-emerald-700 hover:underline">
-              主站书稿落地页 ↗
-            </a>
-            <a href={ownBookBySlug[note.slug].readerUrl} target="_blank" rel="noreferrer" className="text-emerald-700 hover:underline">
-              在线阅读全书 ↗
-            </a>
-            <span className="text-emerald-700">{ownBookBySlug[note.slug].title}</span>
-          </div>
-        </div>
-      ) : null}
+      <OwnBookCta slug={note.slug} />
 
       <p className="text-sm text-gray-500">
         <Link to="/read" className="underline hover:text-blue-700 hover:underline">公开笔记</Link>
