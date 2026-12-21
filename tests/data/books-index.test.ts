@@ -45,6 +45,22 @@ describe('书籍索引聚合', () => {
     expect(index).not.toContain('aria-label="uRead 首页"');
   });
 
+  it('自著书稿 CTA 共用单一数据源：目录可查时给阅读器链接，查不到时降级占位', () => {
+    const slug = 'B5-科技科普__《知识库工程学》-朱宝';
+    const { books } = buildBookCatalog([note(slug, '《知识库工程学》-朱宝', '朱宝')], []);
+    const detail = (options: object) => renderBookDetail(books[0], undefined, options);
+    const linked = detail({ readerIds: ['38036cf7bf29'] });
+    expect(linked).toContain('https://zhubao315.github.io/books/knowledge-base-engineering/');
+    expect(linked).toContain('../reader.html?id=38036cf7bf29');
+    expect(linked).not.toContain('在线阅读整理中');
+    // 目录里没有这本书：只显示占位文字，不留死链。
+    const placeholder = detail({ readerIds: [] });
+    expect(placeholder).not.toContain('reader.html?id=');
+    expect(placeholder).toContain('在线阅读整理中');
+    // 调用方没给目录：不臆断不可用，照常给出链接。
+    expect(detail({})).toContain('../reader.html?id=38036cf7bf29');
+  });
+
   it('同名不同作者不合并，保留两条原始书名', () => {
     const { books } = buildBookCatalog([
       note('a', '《人生》', '路遥'), note('b', '《人生》', '季羡林'),
