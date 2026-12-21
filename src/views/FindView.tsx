@@ -180,7 +180,7 @@ const FindView: React.FC = () => {
           const meta = [item.author, `${item.note_count ?? 0} 篇笔记`].filter(Boolean).join(' · ');
           return (
             <a key={item.id} href={`${SITE_BASE}books/${item.id}/`} className="text-brand hover:underline">
-              {item.title}{meta ? <span className="ml-2 text-slate-500">{meta}</span> : null}
+              {item.title}{meta ? <span className="ml-2 text-slate-600">{meta}</span> : null}
             </a>
           );
         }],
@@ -188,7 +188,7 @@ const FindView: React.FC = () => {
           // 只给标题的话，读者无法判断「为什么这篇命中了关键词」——带上作者/分类/摘录。
           <div key={item.slug}>
             <Link to={noteHref(item.slug, item.note_id)} className="text-brand hover:underline">{item.title}</Link>
-            <p className="mt-0.5 text-xs text-slate-500">
+            <p className="mt-0.5 text-xs text-slate-600">
               {[item.author, item.category].filter(Boolean).join(' · ')}
               {item.excerpt ? `——${item.excerpt.replace(/\s+/g, ' ').trim().slice(0, 80)}` : ''}
             </p>
