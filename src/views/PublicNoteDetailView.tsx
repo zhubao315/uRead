@@ -482,21 +482,22 @@ const PublicNoteDetailView: React.FC = () => {
       </section>
 
       {(siblings.prev || siblings.next) ? (
-        <nav aria-label="同类笔记" className="mt-10 grid gap-3 sm:grid-cols-2">
+        <nav aria-label="同类笔记"
+          className={`mt-10 grid gap-3 ${siblings.prev && siblings.next ? 'sm:grid-cols-2' : ''}`}>
           {siblings.prev ? (
             <Link to={noteHref(siblings.prev.slug, siblings.prev.note_id)}
               className="rounded-lg border border-gray-200 p-4 hover:border-blue-300 hover:bg-blue-50/40">
               <span className="text-xs text-gray-500">← 上一篇 · {siblings.prev.category}</span>
               <p className="mt-1 truncate text-sm font-medium text-navy">{siblings.prev.title}</p>
             </Link>
-          ) : <span />}
+          ) : null}
           {siblings.next ? (
             <Link to={noteHref(siblings.next.slug, siblings.next.note_id)}
               className="rounded-lg border border-gray-200 p-4 text-right hover:border-blue-300 hover:bg-blue-50/40">
               <span className="text-xs text-gray-500">下一篇 · {siblings.next.category} →</span>
               <p className="mt-1 truncate text-sm font-medium text-navy">{siblings.next.title}</p>
             </Link>
-          ) : <span />}
+          ) : null}
         </nav>
       ) : null}
 
