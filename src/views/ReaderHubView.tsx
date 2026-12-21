@@ -39,7 +39,12 @@ const ReaderHubView: React.FC = () => {
   }, [result, query, kind]);
 
   if (loading && result === null) {
-    return <p className="font-inter text-gray-700">正在整理阅读入口…</p>;
+    return (
+      <section className="font-inter">
+        <h1 className="text-3xl font-bold text-gray-900">继续阅读</h1>
+        <p className="mt-2 text-gray-700">正在整理阅读入口…</p>
+      </section>
+    );
   }
   if (!result?.available) {
     return (
