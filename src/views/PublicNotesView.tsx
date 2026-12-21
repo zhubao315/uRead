@@ -146,7 +146,7 @@ const PublicNotesView: React.FC = () => {
       <header className="mb-6">
         <h1 className="text-3xl font-bold text-gray-900">公开读书笔记</h1>
         <p className="mt-1 text-sm text-gray-600">
-          共 {manifest?.note_count ?? result.notes.length} 篇 · {manifest?.audio_count ?? 0} 篇可听 ·
+          共 {manifest?.note_count ?? result.notes.length} 篇{(manifest?.audio_count ?? 0) > 0 ? ` · ${manifest?.audio_count} 篇可听` : ''} ·
           版本 {manifest?.version ?? '未知'} · 生成于 {manifest?.generated_at ?? '未知'}
         </p>
         <p className="mt-1 text-sm text-gray-600">
