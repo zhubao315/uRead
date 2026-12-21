@@ -70,6 +70,35 @@ const manifest = {
   branch: 'main',
   note_path: '07-SOURCES/71-书籍',
 };
+const listsManifest = {
+  version: 'v1',
+  theme_count: 1,
+  booklist_count: 1,
+  generated_at: '2026-12-01T00:00:00.000Z',
+  source: 'github',
+  repo: 'zhubao315/obsidian-vault',
+  branch: 'main',
+  note_path: '06-SYNTHESIS',
+};
+const booklistA = {
+  id: 'bl-1',
+  kind: 'booklist',
+  slug: 'bl-1',
+  title: '科幻入门',
+  description: '',
+  tags: [],
+  updated: '2026-12-01',
+  body: '',
+  books: [{
+    name: '三体', author: '刘慈欣', note: 'n', note_slug: noteA.slug, note_id: noteA.note_id,
+    note_title: noteA.title, detail: '',
+  }],
+  book_count: 1,
+  linked_notes: 1,
+  source_ref: { path: 'p', sha: 's' },
+  content_hash: 'h',
+};
+const themeA = { ...booklistA, id: 'th-1', kind: 'theme', title: '文学虚构', books: [], book_count: 0, linked_notes: 0 };
 
 beforeEach(() => {
   vi.stubGlobal('fetch', vi.fn(async (input: string) => {
@@ -85,7 +114,10 @@ beforeEach(() => {
               ? [noteA, noteB, noteC].map((n) => ({ ...n, excerpt: n.body.slice(0, 60), source_path: n.source_ref.path }))
             : url.includes('note-covers.json')
               ? { covers: { [noteA.slug]: '/uRead/media/books/aaaaaaaa.jpg' } }
-              : url.includes('manifest.json') ? manifest : [noteA, noteB];
+              : url.includes('lists/manifest.json') ? listsManifest
+                : url.includes('lists/themes.json') ? [themeA]
+                  : url.includes('lists/booklists.json') ? [booklistA]
+                  : url.includes('manifest.json') ? manifest : [noteA, noteB];
     return { ok: true, status: 200, json: async () => body } as Response;
   }));
 });
@@ -196,6 +228,18 @@ describe('公开笔记详情', () => {
       ?? document.querySelector('[aria-labelledby="backlinks-title"]')?.parentElement;
     const links = [...(section?.querySelectorAll('a') ?? [])];
     expect(links.some((a) => a.getAttribute('href') === `/read/${noteC.note_id}`)).toBe(true);
+  });
+
+  it('收录反查：出现在书单里的笔记显示「这篇笔记收录于」，未被收录的不显示', async () => {
+    renderDetail(noteA.slug);
+    expect(await screen.findByText('这篇笔记收录于')).toBeInTheDocument();
+    const link = screen.getByRole('link', { name: '书单 · 科幻入门' });
+    expect(link.getAttribute('href')).toBe('/lists/bl-1');
+
+    cleanup();
+    renderDetail(noteB.slug);
+    await screen.findByText('思考的快与慢');
+    expect(screen.queryByText('这篇笔记收录于')).not.toBeInTheDocument();
   });
 
   it('永久 ID 地址直接渲染，不再跳转', async () => {
