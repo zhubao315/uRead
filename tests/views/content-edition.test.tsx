@@ -63,6 +63,29 @@ describe('内容门户首页', () => {
     expect(screen.getByText('2026年度书单')).toBeInTheDocument();
     expect(screen.getByPlaceholderText('搜索书名、作者、笔记或主题……')).toBeInTheDocument();
   });
+
+  it('可听为 0 时统计行不出现「0 篇可听」（0 是个事实，但不该占位）', async () => {
+    const quiet = { ...note, audio: false };
+    vi.stubGlobal('fetch', vi.fn(async (input: string) => {
+      const url = String(input);
+      const body = url.includes('publishing/homepage-snapshot.json') ? null
+        : url.includes('notes/index.json') ? [{ ...quiet, excerpt: '黑暗森林法则' }]
+          : url.includes('lists/manifest.json') ? listsManifest
+            : url.includes('lists/themes.json') ? []
+              : url.includes('lists/booklists.json') ? []
+                : url.includes('books/aggregate.json') ? { books: [] } : [];
+      return body === null
+        ? { ok: false, status: 404 } as unknown as Response
+        : {
+          ok: true, status: 200,
+          headers: { get: () => 'application/json' },
+          json: async () => body,
+        } as unknown as Response;
+    }));
+    render(<MemoryRouter><ContentHomeView /></MemoryRouter>);
+    expect(await screen.findByText(/1 篇读书笔记/)).toBeInTheDocument();
+    expect(screen.queryByText(/可听/)).not.toBeInTheDocument();
+  });
 });
 
 describe('统一书单中枢', () => {
@@ -135,6 +158,32 @@ describe('统一搜索', () => {
     const titles = [...section.querySelectorAll('a')].map((a) => a.textContent);
     expect(titles[0]).toContain('三体问题');
     expect(titles[1]).toContain('林中散步');
+  });
+
+  it('笔记结果带作者/分类上下文，读者能判断为什么命中', async () => {
+    render(<MemoryRouter initialEntries={['/find?q=三体']}><FindView /></MemoryRouter>);
+    expect(await screen.findByRole('heading', { name: /读书笔记/ })).toBeInTheDocument();
+    expect(screen.getByText(/刘慈欣 · B1-文学虚构/)).toBeInTheDocument();
+  });
+
+  it('书籍结果作者缺失时不留「标题  · N 篇」的空档', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string) => {
+      const url = String(input);
+      const body = url.includes('notes/index.json') ? []
+        : url.includes('lists/manifest.json') ? listsManifest
+          : url.includes('lists/themes.json') ? []
+            : url.includes('lists/booklists.json') ? []
+              : url.includes('books/aggregate.json') ? { books: [{ id: 'b1', title: '无主之书' }] } : [];
+      return {
+        ok: true, status: 200,
+        headers: { get: () => 'application/json' },
+        json: async () => body,
+      } as unknown as Response;
+    }));
+    render(<MemoryRouter initialEntries={['/find?q=无主']}><FindView /></MemoryRouter>);
+    const link = await screen.findByRole('link', { name: /无主之书/ });
+    expect(link.textContent).not.toContain('·');
+    expect(link.textContent).toContain('0 篇笔记');
   });
 });
 
