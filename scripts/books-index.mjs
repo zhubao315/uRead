@@ -70,6 +70,9 @@ export function buildBookCatalog(notes, lists, libraryBooks = []) {
         if (note && !book.notes.some((n) => n.slug === note.slug)) {
           book.notes.push({
             slug: note.slug,
+            // note_id 必须带下去：静态页的笔记链接走永久 URL（/read/n-<hex>），
+            // slug 会变——与站内 noteHref() 同一纪律，见 CHANGELOG 0.45.0。
+            note_id: note.note_id ?? '',
             title: note.title,
             category: note.category,
             audio: !!note.audio,
@@ -89,6 +92,7 @@ export function buildBookCatalog(notes, lists, libraryBooks = []) {
     if (!book.notes.some((n) => n.slug === note.slug)) {
       book.notes.push({
         slug: note.slug,
+        note_id: note.note_id ?? '',
         title: note.title,
         category: note.category,
         audio: !!note.audio,
@@ -270,13 +274,19 @@ const OWN_BOOK_LINKS = {
 };
 
 export function renderBookDetail(book, coverMap = REAL_COVERS) {
-  const notes = book.notes.map((note) => `
+  const notes = book.notes.map((note) => {
+    // 永久 URL 纪律（与 src/data/noteRoutes.ts 的 noteHref 一致）：有合法 note_id 就走
+    // /read/n-<hex>——slug 改名不断链；没有才退回 slug。
+    const noteId = note.note_id ?? '';
+    const key = /^n-[0-9a-f]{16}$/.test(noteId) ? noteId : note.slug;
+    return `
     <li class="card">
-      <a href="../read/${encodeURIComponent(note.slug)}/">${esc(note.title)}</a>
+      <a href="../read/${encodeURIComponent(key)}/">${esc(note.title)}</a>
       ${note.audio ? '<span class="small"> · 可听</span>' : ''}
       <p class="small">${esc(note.category || '未分类')}${note.source_path ? ` · 来源 ${esc(note.source_path)}` : ''}</p>
       <p>${esc(note.excerpt)}</p>
-    </li>`).join('') || '<li class="card small">这本书还没有关联笔记。</li>';
+    </li>`;
+  }).join('') || '<li class="card small">这本书还没有关联笔记。</li>';
   const lists = book.lists.map((entry) => `
     <li><a href="..${entry.href}/">${esc(entry.title)}</a>${entry.recommendation ? `<span class="small"> — ${esc(entry.recommendation)}</span>` : ''}</li>`).join('') || '<li class="small">未收录在公开书单里。</li>';
   const aliases = book.aliases.length ? `<p class="small">原始 wikilink：${book.aliases.map(esc).join(' / ')}</p>` : '';
