@@ -119,7 +119,7 @@ textarea:focus-visible {
   --theme-surface: light-dark(#ffffff, #1e293b);
   --theme-text: light-dark(#17243A, #e2e8f0);
   --theme-strong: light-dark(#172033, #f1f5f9);
-  --theme-muted: light-dark(#64748b, #cbd5e1);
+  --theme-muted: light-dark(#5a677b, #cbd5e1);
   --theme-line: light-dark(#e5e7eb, #334155);
 }
 body { background-color: var(--theme-page) !important; color: var(--theme-text) !important; }
@@ -220,6 +220,10 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 [data-reading-theme] .text-gray-600 { color: var(--note-text) !important; }
 [data-reading-theme] .text-muted,
 [data-reading-theme] .text-gray-500 { color: var(--note-muted) !important; }
+/* 品牌色控件（阅读主题选择 chip 等）跟随纸张强调色：系统暗色下全局映射会把
+   text-brand 翻成浅蓝落在白纸面上（实测 1.94:1），阅读主题子树必须自己闭环。 */
+[data-reading-theme] .text-brand { color: var(--note-accent) !important; }
+[data-reading-theme] .border-brand { border-color: var(--note-accent) !important; }
 [data-reading-theme] [data-note-audio],
 [data-reading-theme] [data-note-tts] { background: var(--note-bg) !important; border-color: var(--note-muted) !important; }
 
