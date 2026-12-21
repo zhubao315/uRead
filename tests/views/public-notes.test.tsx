@@ -8,7 +8,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { filterNotes } from '../../src/data/publicNotes';
+import { filterNotes, resetSearchTextCache } from '../../src/data/publicNotes';
 import PublicNoteDetailView from '../../src/views/PublicNoteDetailView';
 import PublicNotesView from '../../src/views/PublicNotesView';
 
@@ -101,6 +101,8 @@ const booklistA = {
 const themeA = { ...booklistA, id: 'th-1', kind: 'theme', title: '文学虚构', books: [], book_count: 0, linked_notes: 0 };
 
 beforeEach(() => {
+  // 全文索引有模块级缓存：每个用例从干净缓存开始，避免跨用例串扰。
+  resetSearchTextCache();
   vi.stubGlobal('fetch', vi.fn(async (input: string) => {
     const url = String(input);
     const body = url.includes('backlinks.json') ? { version: 'v1', links: { [noteA.slug]: [noteC.slug] } }
@@ -114,10 +116,12 @@ beforeEach(() => {
               ? [noteA, noteB, noteC].map((n) => ({ ...n, excerpt: n.body.slice(0, 60), source_path: n.source_ref.path }))
             : url.includes('note-covers.json')
               ? { covers: { [noteA.slug]: '/uRead/media/books/aaaaaaaa.jpg' } }
-              : url.includes('lists/manifest.json') ? listsManifest
-                : url.includes('lists/themes.json') ? [themeA]
-                  : url.includes('lists/booklists.json') ? [booklistA]
-                  : url.includes('manifest.json') ? manifest : [noteA, noteB];
+              : url.includes('search-text.json')
+                ? { entries: { [noteA.slug]: '黑暗森林的秘密藏在蓝色空间里' } }
+                : url.includes('lists/manifest.json') ? listsManifest
+                  : url.includes('lists/themes.json') ? [themeA]
+                    : url.includes('lists/booklists.json') ? [booklistA]
+                    : url.includes('manifest.json') ? manifest : [noteA, noteB];
     return { ok: true, status: 200, json: async () => body } as Response;
   }));
 });
@@ -160,6 +164,26 @@ describe('公开笔记列表', () => {
     const header = await screen.findByText(/共 3 篇/);
     expect(header.textContent).not.toContain('可听');
     expect(screen.queryByText(/可听/)).not.toBeInTheDocument();
+  });
+
+  it('聚焦搜索框即预取全文索引，URL 带清单版本（重复访客可命中缓存）', async () => {
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    await screen.findByText('三体（全集）-刘慈欣');
+    fireEvent.focus(screen.getByPlaceholderText('搜索标题、标签或全文'));
+    await waitFor(() => {
+      const calls = vi.mocked(fetch).mock.calls.map(([input]) => String(input));
+      expect(calls.some((url) => url.includes('search-text.json?v=v1'))).toBe(true);
+    });
+  });
+
+  it('全文索引到位后，正文深处的词能命中（聚焦预取 → 输入即有全文）', async () => {
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    const input = await screen.findByPlaceholderText('搜索标题、标签或全文');
+    fireEvent.focus(input);
+    fireEvent.change(input, { target: { value: '蓝色空间' } });
+    // 「蓝色空间」只在 search-text 的正文深处：命中三体，其余被滤掉。
+    await waitFor(() => expect(screen.queryByText('思考的快与慢')).not.toBeInTheDocument());
+    expect(screen.getByText('三体（全集）-刘慈欣')).toBeInTheDocument();
   });
 });
 
