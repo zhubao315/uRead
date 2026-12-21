@@ -5,6 +5,7 @@ import MobileBottomNav from './components/MobileBottomNav';
 import WorkspaceMobileNav from './components/WorkspaceMobileNav';
 import SiteFooter from './components/SiteFooter';
 import UpdateNotice from './components/UpdateNotice';
+import RouteErrorBoundary from './components/RouteErrorBoundary';
 // 首页是默认落地页：保持静态导入，让它进入预缓存的应用外壳，离线也能立刻渲染。
 import ContentHomeView from './views/ContentHomeView';
 
@@ -121,41 +122,43 @@ function App() {
       <output className="sr-only">{routeTitle ? `${routeTitle} 已打开` : ''}</output>
       <Navbar />
       <main ref={mainRef} id="main" className="container mx-auto px-4 pb-20 pt-8 md:pb-8" tabIndex={-1}>
-        <Suspense fallback={<PageSkeleton />}>
-          <Routes>
-            <Route path="/" element={<ContentHomeView />} />
+        <RouteErrorBoundary>
+          <Suspense fallback={<PageSkeleton />}>
+            <Routes>
+              <Route path="/" element={<ContentHomeView />} />
 
-            {/* 工作台：由 WorkspaceGate 统一初始化 IndexedDB，公开门户不参与 */}
-            <Route element={<WorkspaceGate />}>
-              <Route path="/workspace" element={<Dashboard />} />
-              <Route path="/workspace/library" element={<LibraryView />} />
-              <Route path="/workspace/notes" element={<NotesView />} />
-              <Route path="/workspace/booklists" element={<BookListsView />} />
-              <Route path="/workspace/cards" element={<CardsView />} />
-              <Route path="/workspace/search" element={<SearchView />} />
-              <Route path="/workspace/loop" element={<ReadingLoopView />} />
-              <Route path="/workspace/trash" element={<TrashView />} />
-            </Route>
+              {/* 工作台：由 WorkspaceGate 统一初始化 IndexedDB，公开门户不参与 */}
+              <Route element={<WorkspaceGate />}>
+                <Route path="/workspace" element={<Dashboard />} />
+                <Route path="/workspace/library" element={<LibraryView />} />
+                <Route path="/workspace/notes" element={<NotesView />} />
+                <Route path="/workspace/booklists" element={<BookListsView />} />
+                <Route path="/workspace/cards" element={<CardsView />} />
+                <Route path="/workspace/search" element={<SearchView />} />
+                <Route path="/workspace/loop" element={<ReadingLoopView />} />
+                <Route path="/workspace/trash" element={<TrashView />} />
+              </Route>
 
-            {/* 旧地址跳转到工作台，重定向本身不需要初始化本地数据 */}
-            <Route path="/library" element={<LegacyRedirect to="/workspace/library" />} />
-            <Route path="/notes" element={<LegacyRedirect to="/workspace/notes" />} />
-            <Route path="/cards" element={<LegacyRedirect to="/workspace/cards" />} />
-            <Route path="/search" element={<LegacyRedirect to="/workspace/search" />} />
+              {/* 旧地址跳转到工作台，重定向本身不需要初始化本地数据 */}
+              <Route path="/library" element={<LegacyRedirect to="/workspace/library" />} />
+              <Route path="/notes" element={<LegacyRedirect to="/workspace/notes" />} />
+              <Route path="/cards" element={<LegacyRedirect to="/workspace/cards" />} />
+              <Route path="/search" element={<LegacyRedirect to="/workspace/search" />} />
 
-            <Route path="/reader" element={<ReaderHubView />} />
-            <Route path="/find" element={<FindView />} />
-            <Route path="/read" element={<PublicNotesView />} />
-            <Route path="/read/:slug" element={<PublicNoteDetailView />} />
-            <Route path="/themes" element={<PublicListView kind="theme" />} />
-            <Route path="/themes/:id" element={<PublicListDetailView kind="theme" />} />
-            <Route path="/lists" element={<PublicListView kind="booklist" />} />
-            <Route path="/lists/:id" element={<PublicListDetailView kind="booklist" />} />
-            <Route path="/booklists" element={<BooklistsHubView />} />
-            <Route path="/booklists/:id" element={<BooklistDetailRedirect />} />
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </Suspense>
+              <Route path="/reader" element={<ReaderHubView />} />
+              <Route path="/find" element={<FindView />} />
+              <Route path="/read" element={<PublicNotesView />} />
+              <Route path="/read/:slug" element={<PublicNoteDetailView />} />
+              <Route path="/themes" element={<PublicListView kind="theme" />} />
+              <Route path="/themes/:id" element={<PublicListDetailView kind="theme" />} />
+              <Route path="/lists" element={<PublicListView kind="booklist" />} />
+              <Route path="/lists/:id" element={<PublicListDetailView kind="booklist" />} />
+              <Route path="/booklists" element={<BooklistsHubView />} />
+              <Route path="/booklists/:id" element={<BooklistDetailRedirect />} />
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </Suspense>
+        </RouteErrorBoundary>
       </main>
       {showTop ? (
         <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
