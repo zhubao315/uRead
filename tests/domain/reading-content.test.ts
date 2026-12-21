@@ -44,9 +44,16 @@ describe('笔记标题分组', () => {
 describe('相关阅读', () => {
   it('只用共享标签或同分类，匹配不到返回空', () => {
     const current = { slug: 'a', title: '甲', category: 'B1-文学虚构', tags: ['维度/文学'] };
+    // 垫 2 篇无关键条，让「维度/文学」的文档频率不超元标签阈值（50%），
+    // 保持本用例验证的是「共享标签给理由」而非元标签剔除。
+    const filler = [
+      { slug: 'f0', title: '垫场一', category: 'B9', tags: ['类型/读书笔记'] },
+      { slug: 'f1', title: '垫场二', category: 'B10', tags: ['类型/读书笔记'] },
+    ];
     const pool = [
       { slug: 'b', title: '乙', category: 'B1-文学虚构', tags: ['维度/文学'] },
       { slug: 'c', title: '丙', category: 'B3-认知成长', tags: ['维度/成长'] },
+      ...filler,
     ];
     const result = relatedNotes(current, pool);
     expect(result).toHaveLength(1);
