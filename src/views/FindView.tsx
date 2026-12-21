@@ -175,12 +175,24 @@ const FindView: React.FC = () => {
       ) : null}
 
       {[
-        ['书籍', groups.books, (item: FindBook) => (
-          <a key={item.id} href={`${SITE_BASE}books/${item.id}/`} className="text-brand hover:underline">
-            {item.title}<span className="ml-2 text-slate-500">{item.author} · {item.note_count ?? 0} 篇笔记</span>
-          </a>)],
+        ['书籍', groups.books, (item: FindBook) => {
+          // 作者缺失时不渲染「标题  · N 篇笔记」里的空档双空格。
+          const meta = [item.author, `${item.note_count ?? 0} 篇笔记`].filter(Boolean).join(' · ');
+          return (
+            <a key={item.id} href={`${SITE_BASE}books/${item.id}/`} className="text-brand hover:underline">
+              {item.title}{meta ? <span className="ml-2 text-slate-500">{meta}</span> : null}
+            </a>
+          );
+        }],
         ['读书笔记', groups.notes, (item: NoteIndexItem) => (
-          <Link key={item.slug} to={noteHref(item.slug, item.note_id)} className="text-brand hover:underline">{item.title}</Link>)],
+          // 只给标题的话，读者无法判断「为什么这篇命中了关键词」——带上作者/分类/摘录。
+          <div key={item.slug}>
+            <Link to={noteHref(item.slug, item.note_id)} className="text-brand hover:underline">{item.title}</Link>
+            <p className="mt-0.5 text-xs text-slate-500">
+              {[item.author, item.category].filter(Boolean).join(' · ')}
+              {item.excerpt ? `——${item.excerpt.replace(/\s+/g, ' ').trim().slice(0, 80)}` : ''}
+            </p>
+          </div>)],
         ['书单', groups.booklists, (item: PublicList) => (
           <Link key={item.id} to={`/lists/${item.id}`} className="text-brand hover:underline">{item.title}</Link>)],
         ['主题阅读', groups.themes, (item: PublicList) => (
