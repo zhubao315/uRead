@@ -244,6 +244,9 @@ const PublicNoteDetailView: React.FC = () => {
         '--note-muted': READING_THEMES[reading.theme].muted,
         '--note-accent': READING_THEMES[reading.theme].accent,
         '--note-tint': READING_THEMES[reading.theme].tint,
+        /* 原生表单控件（select 下拉等）跟随纸张明暗：否则系统暗色下 UA 画深灰底、
+           阅读主题又锁深色文字，深字压深底（实测 2.75:1）。 */
+        colorScheme: reading.theme === 'night' ? 'dark' : 'light',
       } as React.CSSProperties}
     >
       <div
@@ -262,15 +265,15 @@ const PublicNoteDetailView: React.FC = () => {
       </div>
       <div data-note-settings className="mb-4 flex flex-wrap items-center gap-2 rounded-lg border border-border bg-surface px-3 py-2 text-xs text-muted">
         <span>阅读设置</span>
-        <button type="button" aria-label="缩小字号" title="缩小字号"
+        <button type="button" aria-label="A− 缩小字号" title="缩小字号"
           onClick={() => setReading((value) => ({ ...value, fontSize: Math.max(14, value.fontSize - 1) }))}
           className="rounded border border-border px-2 py-1 hover:bg-mist">A−</button>
         <span className="min-w-[3rem] text-center text-navy" aria-live="polite">{reading.fontSize}px</span>
-        <button type="button" aria-label="放大字号" title="放大字号"
+        <button type="button" aria-label="A+ 放大字号" title="放大字号"
           onClick={() => setReading((value) => ({ ...value, fontSize: Math.min(22, value.fontSize + 1) }))}
           className="rounded border border-border px-2 py-1 hover:bg-mist">A+</button>
         <span className="mx-1">·</span>
-        <button type="button" aria-label="切换行距" title="切换行距"
+        <button type="button" aria-label={`行距 ${reading.lineHeight}，点击切换`} title="切换行距"
           onClick={() => setReading((value) => ({
             ...value,
             lineHeight: value.lineHeight >= 2.1
@@ -322,7 +325,7 @@ const PublicNoteDetailView: React.FC = () => {
       ) : null}
 
       <p className="text-sm text-gray-500">
-        <Link to="/read" className="hover:text-blue-700 hover:underline">公开笔记</Link>
+        <Link to="/read" className="underline hover:text-blue-700 hover:underline">公开笔记</Link>
         <span className="mx-2">/</span>
         {note.category || '未分类'}
       </p>
@@ -387,14 +390,14 @@ const PublicNoteDetailView: React.FC = () => {
           <button type="button" onClick={player.stop} disabled={player.state === 'idle'} className="rounded border border-border px-2 py-1.5 text-xs">停止</button>
           <label className="text-xs text-muted">语速
             <select value={player.settings.rate} onChange={(event) => player.setSettings({ ...player.settings, rate: Number(event.target.value) })}
-              className="ml-1 rounded border border-border px-2 py-1">
+              className="ml-1 rounded border border-border px-2 py-1 text-navy">
               {[0.75, 1, 1.25, 1.5, 2].map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
             </select>
           </label>
           {player.capabilities.chineseVoices.length ? (
             <label className="text-xs text-muted">音色
               <select value={player.settings.voice} onChange={(event) => player.setSettings({ ...player.settings, voice: event.target.value })}
-                className="ml-1 rounded border border-border px-2 py-1">
+                className="ml-1 rounded border border-border px-2 py-1 text-navy">
                 <option value="">默认</option>
                 {player.capabilities.chineseVoices.map((voice) => <option key={voice} value={voice}>{voice}</option>)}
               </select>
@@ -434,10 +437,10 @@ const PublicNoteDetailView: React.FC = () => {
         {sections.map((section, index) => (
           <section key={`${section.heading}-${index}`} className={`note-section note-section-${section.kind}`}>
             {section.heading ? (
-              <h3 className="note-section-heading">
+              <h2 className="note-section-heading">
                 <span className="note-section-label">{SECTION_LABEL[section.kind]}</span>
                 {section.heading}
-              </h3>
+              </h2>
             ) : null}
             <SafeMarkdown source={section.body} links={links} images={images} noteIds={noteIds} />
           </section>
