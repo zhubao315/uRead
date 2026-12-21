@@ -166,6 +166,27 @@ describe('公开笔记列表', () => {
     expect(screen.queryByText(/可听/)).not.toBeInTheDocument();
   });
 
+  it('生成时间只显示日期——原始 ISO 串在移动端要占三行', async () => {
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    const header = await screen.findByText(/生成于 2026-11-18/);
+    expect(header.textContent).not.toContain('T00:00:00');
+  });
+
+  it('空分类的脏数据不渲染成裸「（1）」筛选按钮，笔记本身仍可见', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string) => {
+      const url = String(input);
+      const orphan = { ...noteB, slug: 'README', title: 'README', note_id: 'n-9b6daa0b26e054b2', category: '' };
+      const body = url.includes('index.json') ? [orphan, noteA] : [];
+      return { ok: true, status: 200, json: async () => body } as Response;
+    }));
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    await screen.findByText('三体（全集）-刘慈欣');
+    // 不出现文本恰好是「（1）」的按钮；空分类笔记照常列在「全部分类」下。
+    const chips = [...document.querySelectorAll('button')].map((b) => b.textContent);
+    expect(chips).not.toContain('（1）');
+    expect(screen.getByText('README')).toBeInTheDocument();
+  });
+
   it('聚焦搜索框即预取全文索引，URL 带清单版本（重复访客可命中缓存）', async () => {
     render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
     await screen.findByText('三体（全集）-刘慈欣');
