@@ -24,6 +24,17 @@ describe('书籍索引聚合', () => {
     expect(books[0].aliases).toContain('《三体》');
   });
 
+  it('书籍详情页的笔记链接优先永久 URL：合法 note_id 走 /read/n-<hex>，否则退回 slug', () => {
+    const withId = { ...note('B1__三体', '三体（全集）', '刘慈欣'), note_id: 'n-0123456789abcdef' };
+    const badId = { ...note('B1__流浪地球', '流浪地球'), note_id: 'not-a-valid-id' };
+    const noId = { ...note('B1__活着', '活着'), note_id: '' };
+    const { books } = buildBookCatalog([withId, badId, noId], []);
+    const detailOf = (title: string) => renderBookDetail(books.find((b) => b.original_title === title)!);
+    expect(detailOf('三体（全集）')).toContain('../read/n-0123456789abcdef/');
+    expect(detailOf('流浪地球')).toContain(`../read/${encodeURIComponent('B1__流浪地球')}/`);
+    expect(detailOf('活着')).toContain(`../read/${encodeURIComponent('B1__活着')}/`);
+  });
+
   it('同名不同作者不合并，保留两条原始书名', () => {
     const { books } = buildBookCatalog([
       note('a', '《人生》', '路遥'), note('b', '《人生》', '季羡林'),
