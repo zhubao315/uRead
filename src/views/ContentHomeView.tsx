@@ -195,7 +195,7 @@ const ContentHomeView: React.FC = () => {
             </Link>
           </div>
           <p className="mt-5 text-xs text-muted">
-            {state.counts?.notes ?? state.notes.length} 篇读书笔记 · {state.counts?.themes ?? state.themes.length} 个主题 · {state.counts?.booklists ?? state.booklists.length} 份书单 · {state.audio} 篇可听
+            {state.counts?.notes ?? state.notes.length} 篇读书笔记 · {state.counts?.themes ?? state.themes.length} 个主题 · {state.counts?.booklists ?? state.booklists.length} 份书单{state.audio ? ` · ${state.audio} 篇可听` : ''}
             {state.generated_at ? ` · 内容更新 ${state.generated_at.slice(0, 10)}` : ''}
           </p>
         </div>
