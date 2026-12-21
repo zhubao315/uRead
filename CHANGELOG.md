@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+### 无障碍批次·第一批（0.46.0 · 2026-12-21）
+- 用 axe-core 对 8 个线上代表页（首页/主题详情/笔记详情/书籍页/书库/搜索/404 等）做自动扫描，31 项发现收敛为 5 类根因，全部修复：
+  - **color-contrast ×25**：根因是 `text-slate-500`（#64748b）在浅底上 4.32–4.39:1，差 4.5:1 门槛一线；书单 hub 与搜索页统一升级 `text-slate-600`（≈7:1）。系统性根因同步治理：light-dark 映射层的 `--theme-muted`（text-gray-600/700 的落点）由 #64748b 加深到 #5a677b——与 `.text-muted` 已用的加深值一致，浅底全背景 ≥5.2:1。TTS 语速/音色 select 继承 label 的 `text-muted` 颜色导致同病，补 `text-navy`。
+  - **label-content-name-mismatch ×4**：阅读工具栏三个按钮（A−/A+/行距）可见文字不在可及名称里 → aria-label 改为包含可见文字（如「A− 缩小字号」）；静态站品牌链接 `aria-label="uRead 首页"` 覆盖可见文字「uRead READ · REFLECT · REVISIT」→ 删除 aria-label，可及名称由内容计算；夜间切换按钮 aria-label 同步带上 ☾/☀ 字形。
+  - **link-in-text-block ×5**：404 页内链、笔记详情面包屑「公开笔记」只靠颜色区分 → 常驻 `underline`；两个静态页生成器（`scripts/books-index.mjs`、`book-library/build.py`）正文 `a` 默认下划线（导航链接类选择器已有 text-decoration:none，不受影响）。
+  - **heading-order ×1**：笔记详情页段落标题用 h3 直接挂在 h1 标题下跳级 → 改 h2（样式全由 `.note-section-heading` 类控制，视觉零变化）。
+  - **暗色复扫新增两项（阅读主题子树旧病，本批扫描暴露）**：① 系统暗色下阅读主题选择 chip 的 `text-brand` 被全局映射翻成浅蓝 #8fbcff 落在白纸面上（1.94:1）→ 品牌色控件在阅读主题内闭环，跟随 `--note-accent`（纸色主题亮色模式零变化）；② 原生 select 在系统暗色下 UA 画深灰底、阅读主题又锁深色文字（2.75:1）→ article 按阅读主题下发 `color-scheme`（极夜=dark，其余=light），表单控件跟随纸张明暗。
+  - **data-discover ×1**：追查为 react-router 内部属性注入，非本项目代码，无需处理。
+- 保留决策：笔记正文 Markdown 内的标题层级由作者内容决定，渲染器不改写（SafeMarkdown 忠实呈现原则）。
+- +3 用例（工具栏可及名称含可见文字 + 段落标题 h2 不跳级；静态页下划线与品牌链接护栏；品牌色控件阅读主题闭环护栏），基线 350 → 353，双环境实测（352+1 / 341+12）。
+
 ### 桌面深查·书籍区块（0.45.0 · 2026-12-21）
 - 书籍区块首次系统走查（2128 本书籍索引 + 详情页 + 筛选交互 + /read/ 分页机制）：
   - **修复：静态书籍页的笔记链接绕过永久 URL 纪律**——`scripts/books-index.mjs` 聚合时丢掉了 `note_id`，渲染只用 slug 路径；笔记改名即断链，与站内 `noteHref()`（note_id 优先）纪律相悖。两处聚合补 `note_id`、渲染按 `/^n-[0-9a-f]{16}$/` 校验后优先永久 URL；重新生成后 **2043 本书籍页全部走 /read/n-\<hex\>，0 本残留 slug**。
