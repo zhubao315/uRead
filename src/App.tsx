@@ -73,10 +73,10 @@ const NotFound = () => (
         仪表板
       </Link>
       ，或者
-      <Link to="/find" className="mx-1 text-brand hover:underline">
+      <Link to="/find" className="mx-1 text-brand underline hover:text-blue-800">
         搜索公开内容
       </Link>
-      <Link to="/workspace" className="ml-2 text-brand hover:underline">管理工作台</Link>
+      <Link to="/workspace" className="ml-2 text-brand underline hover:text-blue-800">管理工作台</Link>
       。
     </p>
   </section>
