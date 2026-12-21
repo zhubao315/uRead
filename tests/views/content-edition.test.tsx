@@ -1,8 +1,8 @@
 /** Content Edition 首页 / 书单中枢 / 分组搜索：只渲染真实产物，验证两类内容不混流。 */
 // @vitest-environment jsdom
 import '@testing-library/jest-dom/vitest';
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { MemoryRouter } from 'react-router-dom';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { MemoryRouter, useLocation } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import ContentHomeView from '../../src/views/ContentHomeView';
@@ -98,4 +98,48 @@ describe('统一搜索', () => {
     expect(await screen.findByRole('heading', { name: /读书笔记/ })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: '三体' })).toBeInTheDocument();
   });
+
+  it('类型筛选走 URL：带 type=note 进入只显示笔记，点击类型更新地址栏', async () => {
+    render(
+      <MemoryRouter initialEntries={['/find?q=三体&type=note']}>
+        <FindView />
+        <FindLocationProbe />
+      </MemoryRouter>,
+    );
+    expect(await screen.findByRole('heading', { name: /读书笔记/ })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: /书籍（/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '书籍' }));
+    // 书籍零命中 + type=book：空态要出现且能一键清除筛选，不能白屏。
+    expect(await screen.findByRole('button', { name: '清除类型筛选' })).toBeInTheDocument();
+    await waitFor(() => expect(screen.getByTestId('find-loc')).toHaveTextContent('type=book'));
+  });
+
+  it('笔记结果按相关性排序：标题命中排在正文命中之前', async () => {
+    const titleHit = { ...note, slug: 'A__三体问题', title: '三体问题' };
+    const bodyHit = { ...note, slug: 'B__林中散步', title: '林中散步', excerpt: '顺带提了一句三体' };
+    vi.stubGlobal('fetch', vi.fn(async (input: string) => {
+      const url = String(input);
+      const body = url.includes('notes/index.json') ? [titleHit, bodyHit]
+        : url.includes('lists/manifest.json') ? listsManifest
+          : url.includes('lists/themes.json') ? []
+            : url.includes('lists/booklists.json') ? []
+              : url.includes('books/aggregate.json') ? { books: [] } : [];
+      return {
+        ok: true, status: 200,
+        headers: { get: () => 'application/json' },
+        json: async () => body,
+      } as unknown as Response;
+    }));
+    render(<MemoryRouter initialEntries={['/find?q=三体']}><FindView /></MemoryRouter>);
+    const section = await screen.findByRole('region', { name: '读书笔记' });
+    const titles = [...section.querySelectorAll('a')].map((a) => a.textContent);
+    expect(titles[0]).toContain('三体问题');
+    expect(titles[1]).toContain('林中散步');
+  });
 });
+
+/** 地址栏探针：断言搜索状态真的写进了 URL（可分享、可前进后退）。 */
+function FindLocationProbe() {
+  const location = useLocation();
+  return <span data-testid="find-loc">{location.search}</span>;
+}
