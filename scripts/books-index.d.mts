@@ -16,4 +16,4 @@ export interface RealCover { src: string; stem?: string; douban?: string; }
 export type RealCoverMap = Record<string, RealCover>;
 export function buildBookCatalog(notes: unknown[], lists: unknown[], libraryBooks?: unknown[]): BookCatalog;
 export function renderBookIndex(books: BookEntry[], libraryBooks?: Array<{ id: string; title: string; author: string; format: string; cover: string }>, coverMap?: RealCoverMap): string;
-export function renderBookDetail(book: BookEntry, coverMap?: RealCoverMap): string;
+export function renderBookDetail(book: BookEntry, coverMap?: RealCoverMap, options?: { readerIds?: Iterable<string> | Set<string> }): string;
