@@ -149,11 +149,22 @@ export function loadBacklinks(): Promise<Record<string, string[]>> {
 /**
  * 全文搜索索引：slug → 去语法纯文本（sync-notes 生成的 search-text.json）。
  * 首次调用才下载，模块级缓存——只有真正搜索的人为它付流量。
+ *
+ * 传输实测 ~9MB（gzip），所以两件事都必须做：
+ *   1. URL 带清单版本：同步后版本变 → URL 变 → 必然重取；版本不变 →
+ *      浏览器 HTTP 缓存直接命中，重复访客不再重付 9MB；
+ *   2. 调用方尽早触发（聚焦搜索框即预取），别等用户敲完第一个字才干等。
  */
 let searchTextPromise: Promise<Record<string, string>> | null = null;
-export function loadSearchText(priority: 'high' | 'low' | 'auto' = 'auto'): Promise<Record<string, string>> {
+export function loadSearchText(
+  priority: 'high' | 'low' | 'auto' = 'auto',
+  version = '',
+): Promise<Record<string, string>> {
   searchTextPromise ??= (async () => {
-    const response = await fetch(`${SITE_BASE}notes/search-text.json`, { cache: 'no-store', priority });
+    const url = version
+      ? `${SITE_BASE}notes/search-text.json?v=${encodeURIComponent(version)}`
+      : `${SITE_BASE}notes/search-text.json`;
+    const response = await fetch(url, { cache: version ? 'default' : 'no-store', priority });
     if (!response.ok) throw new Error(`${response.status} search-text.json`);
     const data = (await response.json()) as { entries?: Record<string, string> } | Record<string, string>;
     return (data as { entries?: Record<string, string> }).entries ?? (data as Record<string, string>);
@@ -163,6 +174,11 @@ export function loadSearchText(priority: 'high' | 'low' | 'auto' = 'auto'): Prom
     throw error;
   });
   return searchTextPromise;
+}
+
+/** 仅供测试：清空模块级缓存，避免跨用例串扰（生产代码不调用）。 */
+export function resetSearchTextCache(): void {
+  searchTextPromise = null;
 }
 
 /**
