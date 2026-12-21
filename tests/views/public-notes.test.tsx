@@ -147,6 +147,20 @@ describe('公开笔记列表', () => {
     expect(images[0].getAttribute('src')).toBe('/uRead/media/books/aaaaaaaa.jpg');
     expect(images[0].getAttribute('loading')).toBe('lazy');
   });
+
+  it('可听为 0 时头部不显示「0 篇可听」', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string) => {
+      const url = String(input);
+      const quiet = { ...noteA, audio: false };
+      const body = url.includes('manifest.json') ? { ...manifest, audio_count: 0 }
+        : url.includes('index.json') ? [quiet] : [];
+      return { ok: true, status: 200, json: async () => body } as Response;
+    }));
+    render(<MemoryRouter><PublicNotesView /></MemoryRouter>);
+    const header = await screen.findByText(/共 3 篇/);
+    expect(header.textContent).not.toContain('可听');
+    expect(screen.queryByText(/可听/)).not.toBeInTheDocument();
+  });
 });
 
 describe('公开笔记详情', () => {
