@@ -36,12 +36,12 @@ const BooklistsHubView: React.FC = () => {
 
   return (
     <section className="mx-auto max-w-6xl px-5 py-8 font-inter text-body">
-      <p className="text-sm text-slate-500">公开内容 / 书单</p>
+      <p className="text-sm text-slate-600">公开内容 / 书单</p>
       <h1 className="mt-1 text-3xl font-semibold text-ink">主题书单</h1>
       <p className="mt-2 text-sm text-slate-600">
         主题阅读与具体书单保留各自类型与原始说明；共 {items.length} 份内容。
       </p>
-      <p className="mt-1 text-xs text-slate-500">
+      <p className="mt-1 text-xs text-slate-600">
         旧入口 <Link to="/themes" className="text-brand hover:underline">/themes</Link>
         {' / '}<Link to="/lists" className="text-brand hover:underline">/lists</Link> 继续有效。
       </p>
@@ -49,7 +49,7 @@ const BooklistsHubView: React.FC = () => {
       {inProgress.length ? (
         <section aria-labelledby="in-progress-title" className="mt-8">
           <h2 id="in-progress-title" className="text-lg font-semibold text-ink">接着读</h2>
-          <p className="mt-1 text-xs text-slate-500">这些书单有你留下的阅读进度，只存在本机浏览器。</p>
+          <p className="mt-1 text-xs text-slate-600">这些书单有你留下的阅读进度，只存在本机浏览器。</p>
           <ul className="mt-3 grid gap-3 md:grid-cols-2">
             {inProgress.map((item) => (
               <li key={item.id}>
@@ -57,7 +57,7 @@ const BooklistsHubView: React.FC = () => {
                   className="block rounded border border-slate-200 bg-white p-4 hover:border-brand">
                   <span className="text-xs text-accent">{item.kind === 'theme' ? '主题阅读' : '书单'}</span>
                   <p className="mt-1 font-medium text-ink">{item.title}</p>
-                  <span className="mt-2 flex items-center gap-2 text-xs text-slate-500">
+                  <span className="mt-2 flex items-center gap-2 text-xs text-slate-600">
                     <span className="h-1.5 w-24 overflow-hidden rounded-full bg-mist">
                       <span
                         className="block h-1.5 rounded-full bg-emerald-500"
@@ -95,7 +95,7 @@ const BooklistsHubView: React.FC = () => {
               <Link to={item.kind === 'theme' ? `/themes/${item.id}` : `/lists/${item.id}`}
                 className="mt-1 block text-lg font-medium text-ink hover:underline">{item.title}</Link>
               <p className="mt-2 line-clamp-3 text-sm text-slate-600">{item.description || '（无摘要）'}</p>
-              <p className="mt-3 text-xs text-slate-500">{item.book_count} 本书 · {item.linked_notes} 本有笔记</p>
+              <p className="mt-3 text-xs text-slate-600">{item.book_count} 本书 · {item.linked_notes} 本有笔记</p>
             </div>
           </li>
         ))}
