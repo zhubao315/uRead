@@ -36,4 +36,17 @@ describe('暗色模式 CSS 护栏', () => {
     expect(css).toContain('[data-reading-theme] .text-brand { color: var(--note-accent) !important; }');
     expect(css).toContain('[data-reading-theme] .border-brand { border-color: var(--note-accent) !important; }');
   });
+
+  it('视图用到的语义色类都有 light-dark 映射：暗色下不保持深色', () => {
+    // 0.49.0 全站暗色复扫的根因清单：这些类此前只有亮色值（slate-600 单页 105 处）。
+    for (const cls of ['.text-slate-600', '.text-amber-700', '.text-amber-800', '.text-emerald-700', '.text-green-700', '.text-red-600']) {
+      expect(css).toMatch(new RegExp(`${cls.replace('.', '\\.')} \\{ color: light-dark\\(`));
+    }
+  });
+
+  it('语义色在阅读主题内跟随纸张：正/警示色由主题变量提供', () => {
+    expect(css).toContain('[data-reading-theme] .text-emerald-700');
+    expect(css).toContain('color: var(--note-positive) !important;');
+    expect(css).toContain('color: var(--note-warning) !important;');
+  });
 });
