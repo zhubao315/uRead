@@ -57,7 +57,7 @@ body {
 }
 
 /* Glassmorphism cards */
-.card-glass { background: var(--surface); border: var(--border-hairline); box-shadow: var(--shadow-card); }
+.card-glass { background: var(--theme-surface); border: var(--border-hairline); box-shadow: var(--shadow-card); }
 
 /* Smooth transitions */
 .transition-all-200 {
@@ -153,6 +153,14 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 .text-body { color: var(--theme-text) !important; }
 .text-muted,
 .text-gray-500 { color: light-dark(#5a677b, #94a3b8) !important; }
+/* 暗色复扫（0.49.0）补的映射：这些类此前只有亮色值，暗底上保持深色文字。
+   亮值一律取 Tailwind 原值（亮色模式零变化），暗值取同色系 300 档。 */
+.text-slate-600 { color: light-dark(#475569, #cbd5e1) !important; }
+.text-amber-700 { color: light-dark(#b45309, #fcd34d) !important; }
+.text-amber-800 { color: light-dark(#92400e, #fcd34d) !important; }
+.text-emerald-700 { color: light-dark(#047857, #6ee7b7) !important; }
+.text-green-700 { color: light-dark(#15803d, #86efac) !important; }
+.text-red-600 { color: light-dark(#dc2626, #fca5a5) !important; }
 .text-gold,
 .text-accent { color: light-dark(#8b5e12, #e3b072) !important; }
 .text-brand,
@@ -181,6 +189,7 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 [data-reading-theme] .bg-blue-50,
 [data-reading-theme] [class*='bg-blue-50'],
 [data-reading-theme] .bg-emerald-50 { background-color: var(--note-tint) !important; }
+[data-reading-theme] .card-glass { background-color: var(--note-bg) !important; }
 [data-reading-theme] .border-gray-200,
 [data-reading-theme] .border-gray-300 { border-color: var(--note-muted) !important; }
 
@@ -224,6 +233,11 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
    text-brand 翻成浅蓝落在白纸面上（实测 1.94:1），阅读主题子树必须自己闭环。 */
 [data-reading-theme] .text-brand { color: var(--note-accent) !important; }
 [data-reading-theme] .border-brand { border-color: var(--note-accent) !important; }
+/* 语义色同理：跟随纸张的正/警示色，而不是系统暗色的亮色档。 */
+[data-reading-theme] .text-emerald-700,
+[data-reading-theme] .text-green-700 { color: var(--note-positive) !important; }
+[data-reading-theme] .text-amber-700,
+[data-reading-theme] .text-amber-800 { color: var(--note-warning) !important; }
 [data-reading-theme] [data-note-audio],
 [data-reading-theme] [data-note-tts] { background: var(--note-bg) !important; border-color: var(--note-muted) !important; }
 
@@ -247,6 +261,8 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 
 /* Modern text layout: short headings balanced, long copy pretty. */
 .note-section-heading, .note-article h1, .note-article h2, .note-article h3 { text-wrap: balance; }
+/* 正文内链接常驻下划线：只靠颜色区分时，链接色与正文色对比不足 3:1（实测 2.09）。 */
+[data-reading-theme] a { text-decoration: underline; text-underline-offset: 2px; }
 .note-article p, .note-article blockquote, .note-article li { text-wrap: pretty; }
 
 /* 编辑式标题字体：中文宋体层级，仅用于标题与品牌语 */
@@ -258,7 +274,7 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 /* 工作台：专业工具风格，表格/表单优先，与公开阅读站视觉区分。 */
 .workspace-shell .container { max-width: 1180px; }
 .workspace-shell h1, .workspace-shell h2 { font-family: var(--font-sans); }
-.workspace-shell .card-glass { background: var(--surface); box-shadow: var(--shadow-card); }
+.workspace-shell .card-glass { background: var(--theme-surface); box-shadow: var(--shadow-card); }
 
 /* 统一键盘焦点可见性 */
 :where(a, button, input, select, textarea, [tabindex]):focus-visible {
