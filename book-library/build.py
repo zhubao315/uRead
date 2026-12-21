@@ -307,7 +307,7 @@ INDEX_HTML = """<!doctype html>
 body{{font-family:system-ui,-apple-system,"PingFang SC",sans-serif;margin:0;padding:0;color:light-dark(#1f2937,#f1f5f9);background:light-dark(#fff,#0f172a)}}
 .uread-page{{max-width:860px;margin:2rem auto;padding:0 1rem}}
 h1{{font-size:1.8rem}} ul{{list-style:none;padding:0}} li{{border:1px solid light-dark(#e5e7eb,#334155);border-radius:12px;padding:1rem;margin:.75rem 0}}
-a{{color:light-dark(#1d4ed8,#93c5fd);text-decoration:none}} a:hover{{text-decoration:underline}}
+a{{color:light-dark(#1d4ed8,#93c5fd);text-decoration:underline}} a:hover{{text-decoration:underline}}
 li span{{display:block;color:light-dark(#6b7280,#cbd5e1);font-size:.9rem;margin:.35rem 0}}
 .cover{{float:left;width:72px;height:100px;object-fit:cover;margin:0 1rem 1rem 0;border-radius:6px}}
 li:after{{content:"";display:block;clear:both}}
