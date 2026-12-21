@@ -3,6 +3,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildLlmsTxt } from './llms-txt-lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://zhubao315.github.io/uRead/';
@@ -48,4 +49,5 @@ await mkdir(path.join(ROOT, 'dist'), { recursive: true });
 await writeFile(path.join(ROOT, 'dist/sitemap.xml'), sitemap, 'utf8');
 await writeFile(path.join(ROOT, 'dist/rss.xml'), rss, 'utf8');
 await writeFile(path.join(ROOT, 'dist/robots.txt'), robots, 'utf8');
-console.log(`发现文件已生成：${urls.length} 条 URL / ${latest.length} 条 RSS`);
+await writeFile(path.join(ROOT, 'dist/llms.txt'), buildLlmsTxt({ site: SITE, notes, themes, lists, books }), 'utf8');
+console.log(`发现文件已生成：${urls.length} 条 URL / ${latest.length} 条 RSS / llms.txt`);
