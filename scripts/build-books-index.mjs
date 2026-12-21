@@ -35,6 +35,6 @@ await writeFile(path.join(DIST_BOOKS, 'aggregate.json'), JSON.stringify({
 for (const book of books) {
   const dir = path.join(DIST_BOOKS, book.id);
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, 'index.html'), renderBookDetail(book), 'utf8');
+  await writeFile(path.join(dir, 'index.html'), renderBookDetail(book, undefined, { readerIds: new Set(library.map((item) => item.id)) }), 'utf8');
 }
 console.log(`书籍索引已生成：${summary.book_count} 条（书单 ${summary.from_booklist} / 笔记 ${summary.from_note}），关联笔记 ${summary.linked_notes}，未关联 ${summary.unlinked_notes}`);
