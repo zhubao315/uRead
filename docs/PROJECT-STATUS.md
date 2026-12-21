@@ -21,7 +21,7 @@ uRead 是**本地优先的阅读与知识工作台**：个人数据只进浏览�
 
 | 口径 | 真实值 | 复核命令 |
 | --- | --- | --- |
-| 版本 | 0.42.0 | `node -p "require('./package.json').version"` |
+| 版本 | 0.43.0 | `node -p "require('./package.json').version"` |
 | 单元测试 | 242 passed / 12 skipped / 254（38 文件；无共享契约环境实测，README §7 有两组口径） | `npm test`（CI 用 `npm run test:coverage` 跑同一套用例） |
 | 全量门禁 | PASS=37 FAIL=0 | `cd .. && ROUND=74 bash scripts/quality_round.sh` |
 | 发布检查 | 35/35 | `cd .. && python3 scripts/release_check.py` |
