@@ -29,6 +29,11 @@ beforeEach(() => {
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 describe('统一阅读入口', () => {
+  it('加载中也保持 h1 结构：页面标题不因加载态消失', () => {
+    render(<MemoryRouter><ReaderHubView /></MemoryRouter>);
+    expect(screen.getByRole('heading', { level: 1, name: '继续阅读' })).toBeInTheDocument();
+  });
+
   it('把可听笔记与书放在同一列表，并给出各自跳转', async () => {
     render(<MemoryRouter><ReaderHubView /></MemoryRouter>);
     expect(await screen.findByText('思考，快与慢')).toBeInTheDocument();
