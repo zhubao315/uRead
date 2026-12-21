@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+### RSS/JSON Feed 深化（0.48.0 · 2026-12-21）
+- 旧 RSS 只有标题/链接/摘要三要素：没有 `pubDate`（订阅器无法排序、去重只能靠 guid）、没有 `lastBuildDate`/`language`、没有 `atom:link` 自引用（某些聚合器会重复拉取）、条目没有标签分类；也没有任何页面声明 feed 地址（自动发现失效），更没有 JSON Feed。
+- 抽取纯函数库 `scripts/feed-lib.mjs`（+ `feed-lib.d.mts`）供构建与单测共用：
+  - **RSS 2.0**：补 `language`、`lastBuildDate`（取最新条目日期）、`atom:link rel=self`，每条 `<pubDate>`（RFC 822、UTC 可复现）与 `<category>`（笔记标签），地址一律永久 URL（`note_id` 优先）。
+  - **JSON Feed 1.1**：新增 `feed.json`（版本、home/feed url、语言、条目 id/url/title/content_text/date_modified/tags，缺字段不输出空值）。
+  - 日期、转义、条数上限（30）与排序全部收进纯函数，`build-discovery` 只做 IO；sitemap 的笔记地址复用同一个 `notePath()`，URL 纪律只剩一处。
+- `index.html` 头部声明两个 feed 的 `rel="alternate"`（Vite 按 base 重写成 `/uRead/rss.xml`、`/uRead/feed.json`），订阅器可自动发现。
+- 实测产物：`dist/rss.xml` 30 条、`dist/feed.json` 30 条，XML 可解析、JSON 可解析，首条 `pubDate` 与分类（三个标签）正确。
+- +9 用例（永久 URL、RFC 822、排序截断、RSS 频道/条目/转义/上限/缺日期、JSON Feed 结构与空字段），基线 365 → 374，双环境实测（373+1 / 362+12）。
+
 ### 书稿 CTA 单一数据源 + 占位机制（0.47.0 · 2026-12-21）
 - 书稿数据此前**三处各存一份**：应用 `src/data/ownBooks.ts`、静态书籍页生成器 `OWN_BOOK_LINKS`、封面映射 `media/own-book-covers.json`。改一本或换一个阅读器 id 要同步三处，任何一处漏改都会造成「应用里有入口、静态页没有」的静默漂移；静态页还无条件拼阅读器链接，id 失效即死链。
 - 收敛为唯一数据源 **`src/data/own-books.json`**：`ownBooks.ts` 只做类型化与派生 `readerUrl`，`scripts/books-index.mjs` 直接读同一 JSON（`OWN_BOOK_LINKS` 删除）。
