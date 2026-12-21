@@ -102,7 +102,7 @@ const PublicListDetailView: React.FC<{ kind: 'theme' | 'booklist' }> = ({ kind }
                 <button
                   type="button"
                   aria-pressed={readBooks.includes(book.name)}
-                  aria-label={readBooks.includes(book.name) ? `把 ${book.name} 标为未读` : `把 ${book.name} 标为已读`}
+                  aria-label={readBooks.includes(book.name) ? `已读：把 ${book.name} 标为未读` : `未读：把 ${book.name} 标为已读`}
                   title="进度只存在本机浏览器"
                   onClick={() => setProgress({ id, books: toggleReadBook(id, book.name) })}
                   className={`ml-auto rounded border px-2 py-0.5 text-xs ${readBooks.includes(book.name) ? 'border-emerald-300 bg-emerald-50 text-emerald-700' : 'border-gray-200 text-gray-500 hover:border-emerald-300 hover:text-emerald-600'}`}
