@@ -35,6 +35,16 @@ describe('书籍索引聚合', () => {
     expect(detailOf('活着')).toContain(`../read/${encodeURIComponent('B1__活着')}/`);
   });
 
+  it('a11y：静态页正文链接默认下划线，品牌链接不覆盖可及名称', () => {
+    const { books } = buildBookCatalog([note('note-1', '三体（全集）', '刘慈欣')], []);
+    const index = renderBookIndex(books, []);
+    // link-in-text-block：正文内链接不能只靠颜色区分，必须带下划线。
+    expect(index).toContain('a{color:var(--brand);text-decoration:underline}');
+    // label-content-name-mismatch：品牌链接的可及名称由可见文字计算，不再用不匹配的 aria-label 覆盖。
+    expect(index).toContain('class="uread-brand" href="/uRead/"');
+    expect(index).not.toContain('aria-label="uRead 首页"');
+  });
+
   it('同名不同作者不合并，保留两条原始书名', () => {
     const { books } = buildBookCatalog([
       note('a', '《人生》', '路遥'), note('b', '《人生》', '季羡林'),
