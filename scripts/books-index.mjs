@@ -10,6 +10,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { excerptFromBody } from './plain-text.mjs';
+import { resolveOwnBookCta } from '../src/domain/own-book-cta.mjs';
 
 const sha12 = (value) => createHash('sha256').update(value).digest('hex').slice(0, 12);
 const norm = (value) => String(value ?? '').replace(/[《》\s]/g, '').toLowerCase();
@@ -253,27 +254,14 @@ ${SITE_NAV}
 </body></html>`;
 }
 
-/** 自著书稿：uRead 书籍详情 → 主站落地页 + 在线阅读器。按关联笔记 slug 匹配。 */
-const OWN_BOOK_LINKS = {
-  'B5-科技科普__《知识库工程学》-朱宝': {
-    landing: 'https://zhubao315.github.io/books/knowledge-base-engineering/',
-    readerId: '38036cf7bf29',
-  },
-  'B6-投资理财__《投资的纪律》-朱宝': {
-    landing: 'https://zhubao315.github.io/books/investment-discipline/',
-    readerId: 'a2e2ed0dd1d8',
-  },
-  'B3-认知成长__《AI时代，如何真正学会》-朱宝': {
-    landing: 'https://zhubao315.github.io/books/ai-era-learning/',
-    readerId: 'dd24f66b8e72',
-  },
-  'B3-认知成长__《千分之一的你》-朱宝': {
-    landing: 'https://zhubao315.github.io/books/one-in-a-thousand/',
-    readerId: 'df4c81f86b08',
-  },
-};
+/** 自著书稿：与 React 端共用 src/data/own-books.json 这一份数据源，按关联笔记 slug 匹配。 */
+const OWN_BOOKS = JSON.parse(readFileSync(new URL('../src/data/own-books.json', import.meta.url), 'utf8')).books;
+const OWN_BOOKS_BY_SLUG = Object.fromEntries(OWN_BOOKS.map((book) => [book.slug, book]));
 
-export function renderBookDetail(book, coverMap = REAL_COVERS) {
+export function renderBookDetail(book, coverMap = REAL_COVERS, options = {}) {
+  // 只有调用方给出目录时才核对在线阅读目标；没给就不臆断不可用。
+  const hasReaderIds = options.readerIds != null;
+  const readerIds = options.readerIds instanceof Set ? options.readerIds : new Set(options.readerIds ?? []);
   const notes = book.notes.map((note) => {
     // 永久 URL 纪律（与 src/data/noteRoutes.ts 的 noteHref 一致）：有合法 note_id 就走
     // /read/n-<hex>——slug 改名不断链；没有才退回 slug。
@@ -291,11 +279,18 @@ export function renderBookDetail(book, coverMap = REAL_COVERS) {
     <li><a href="..${entry.href}/">${esc(entry.title)}</a>${entry.recommendation ? `<span class="small"> — ${esc(entry.recommendation)}</span>` : ''}</li>`).join('') || '<li class="small">未收录在公开书单里。</li>';
   const aliases = book.aliases.length ? `<p class="small">原始 wikilink：${book.aliases.map(esc).join(' / ')}</p>` : '';
   const reader = book.library_book_id ? `<p><a href="./reader.html?id=${encodeURIComponent(book.library_book_id)}">在线阅读原文 →</a></p>` : '';
-  const ownNote = book.notes.find((note) => OWN_BOOK_LINKS[note.slug]);
-  const ownBook = ownNote ? OWN_BOOK_LINKS[ownNote.slug] : null;
-  const ownBookLink = ownBook
-    ? `<p><a href="${ownBook.landing}">作者书稿落地页（核心观点 · 笔记 · 互引）→</a></p>`
-      + `<p><a href="../reader.html?id=${ownBook.readerId}">在线阅读全书 →</a></p>`
+  const ownNote = book.notes.find((note) => OWN_BOOKS_BY_SLUG[note.slug]);
+  const ownBook = ownNote ? OWN_BOOKS_BY_SLUG[ownNote.slug] : null;
+  // 占位机制：目录里没有这本书时只显示占位文字，绝不生成打不开的阅读器链接。
+  const cta = ownBook
+    ? resolveOwnBookCta(ownBook, hasReaderIds ? { readerAvailable: readerIds.has(ownBook.readerId) } : {})
+    : null;
+  const ownBookLink = cta
+    ? [
+      cta.landing ? `<p><a href="${esc(cta.landing)}">作者书稿落地页（核心观点 · 笔记 · 互引）→</a></p>` : '',
+      cta.readerId ? `<p><a href="../reader.html?id=${encodeURIComponent(cta.readerId)}">在线阅读全书 →</a></p>` : '',
+      ...cta.placeholders.map((text) => `<p class="small">${esc(text)}</p>`),
+    ].join('')
     : '';
   return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
