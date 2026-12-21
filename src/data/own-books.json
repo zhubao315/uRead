@@ -1,0 +1,33 @@
+{
+  "note": "四部自著书稿的唯一数据源：uRead 笔记 slug → 主站落地页 / 在线阅读器。应用（src/data/ownBooks.ts）、静态书籍页（scripts/books-index.mjs）与封面映射校验都从这里读，不再各自维护一份。只放真实存在的链接；缺少目标时渲染占位文字，不生成假链接。",
+  "books": [
+    {
+      "slug": "B5-科技科普__《知识库工程学》-朱宝",
+      "title": "知识库工程学",
+      "direction": "THINK",
+      "landingUrl": "https://zhubao315.github.io/books/knowledge-base-engineering/",
+      "readerId": "38036cf7bf29"
+    },
+    {
+      "slug": "B6-投资理财__《投资的纪律》-朱宝",
+      "title": "投资的纪律",
+      "direction": "THINK",
+      "landingUrl": "https://zhubao315.github.io/books/investment-discipline/",
+      "readerId": "a2e2ed0dd1d8"
+    },
+    {
+      "slug": "B3-认知成长__《AI时代，如何真正学会》-朱宝",
+      "title": "AI时代，如何真正学会",
+      "direction": "THINK",
+      "landingUrl": "https://zhubao315.github.io/books/ai-era-learning/",
+      "readerId": "dd24f66b8e72"
+    },
+    {
+      "slug": "B3-认知成长__《千分之一的你》-朱宝",
+      "title": "千分之一的你",
+      "direction": "CREATE",
+      "landingUrl": "https://zhubao315.github.io/books/one-in-a-thousand/",
+      "readerId": "df4c81f86b08"
+    }
+  ]
+}
