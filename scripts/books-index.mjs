@@ -159,7 +159,7 @@ const bookCover = (book, realPrefix, mediaPrefix, coverMap = REAL_COVERS) => {
 const STYLE = `:root{--navy:light-dark(#17243A,#f1f5f9);--heading:light-dark(#172033,#f1f5f9);--brand:light-dark(#2457A6,#93c5fd);--page:light-dark(#f8fafc,#0f172a);--line:light-dark(#e5e7eb,#334155);--muted:light-dark(#64748B,#cbd5e1);--surface:light-dark(#fff,#1e293b)}
 body{font-family:Inter,sans-serif;margin:0;padding:0;color:var(--navy);background:var(--page)}
 .uread-page{max-width:1280px;margin:2rem auto;padding:0 1rem}
-h1,h2{color:var(--heading)} a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+h1,h2{color:var(--heading)} a{color:var(--brand);text-decoration:underline} a:hover{text-decoration:underline}
 .card{border:1px solid var(--line);border-radius:8px;padding:1rem;margin:.6rem 0;background:var(--surface);box-shadow:0 1px 2px rgba(23,36,58,.06)}
 .small{color:var(--muted);font-size:.85rem} mark{background:light-dark(#DCE8F8,#1e3a8a)}
 input{width:100%;max-width:32rem;padding:.6rem .8rem;border:1px solid light-dark(#cbd5e1,#475569);border-radius:4px;font:inherit;background:var(--surface);color:var(--navy)}
