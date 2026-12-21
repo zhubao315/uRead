@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### 书稿 CTA 单一数据源 + 占位机制（0.47.0 · 2026-12-21）
+- 书稿数据此前**三处各存一份**：应用 `src/data/ownBooks.ts`、静态书籍页生成器 `OWN_BOOK_LINKS`、封面映射 `media/own-book-covers.json`。改一本或换一个阅读器 id 要同步三处，任何一处漏改都会造成「应用里有入口、静态页没有」的静默漂移；静态页还无条件拼阅读器链接，id 失效即死链。
+- 收敛为唯一数据源 **`src/data/own-books.json`**：`ownBooks.ts` 只做类型化与派生 `readerUrl`，`scripts/books-index.mjs` 直接读同一 JSON（`OWN_BOOK_LINKS` 删除）。
+- 新增**占位机制** `src/domain/own-book-cta.mjs`（纯函数，应用与静态生成器共用）：只渲染真实存在的目标——落地页缺失或非 http(s)、阅读器 id 非法、或书库目录里查不到这本书时，输出诚实占位文字（「书稿链接整理中」/「在线阅读整理中」，两项都缺收敛成一句），绝不拼出看起来能点的死链。
+- 静态生成器 `renderBookDetail` 新增 `readerIds` 选项：`build-books-index.mjs` 传入真实 `catalog.json` id 集合，目录查不到即降级占位；调用方不传目录时不臆断不可用。
+- +12 用例：单一数据源一致性（slug 唯一 / https / 12 位 hex / 对应公开笔记真实存在 / 封面映射同集合 / readerUrl 派生）、占位矩阵 5 项、静态页 CTA 三态（有目录 / 空目录 / 未核对）、组件 2 项；基线 353 → 365，双环境实测（364+1 / 353+12）。
+
 ### 无障碍批次·第一批（0.46.0 · 2026-12-21）
 - 用 axe-core 对 8 个线上代表页（首页/主题详情/笔记详情/书籍页/书库/搜索/404 等）做自动扫描，31 项发现收敛为 5 类根因，全部修复：
   - **color-contrast ×25**：根因是 `text-slate-500`（#64748b）在浅底上 4.32–4.39:1，差 4.5:1 门槛一线；书单 hub 与搜索页统一升级 `text-slate-600`（≈7:1）。系统性根因同步治理：light-dark 映射层的 `--theme-muted`（text-gray-600/700 的落点）由 #64748b 加深到 #5a677b——与 `.text-muted` 已用的加深值一致，浅底全背景 ≥5.2:1。TTS 语速/音色 select 继承 label 的 `text-muted` 颜色导致同病，补 `text-navy`。
