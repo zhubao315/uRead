@@ -5,7 +5,7 @@ const baseClasses =
 
 const variants = {
   primary: 'bg-blue-600 hover:bg-blue-700 text-white shadow-sm',
-  secondary: 'bg-cyan-600 hover:bg-cyan-700 text-white shadow-sm',
+  secondary: 'bg-cyan-700 hover:bg-cyan-800 text-white shadow-sm',
   outline: 'border border-gray-300 hover:bg-gray-50 text-gray-700 bg-transparent',
   ghost: 'text-gray-700 hover:bg-gray-100 bg-transparent',
 };
