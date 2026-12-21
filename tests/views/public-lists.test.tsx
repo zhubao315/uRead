@@ -66,10 +66,15 @@ describe('书单详情', () => {
     renderDetail();
     await screen.findByText('《沉思录》');
     expect(screen.getByText(/已读 0 \/ 2/)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: '把 《沉思录》 标为已读' }));
+    // 可及名称必须包含按钮上的可见文字（axe label-content-name-mismatch）。
+    const markRead = screen.getByRole('button', { name: '未读：把 《沉思录》 标为已读' });
+    expect(markRead).toHaveTextContent('未读');
+    fireEvent.click(markRead);
     await waitFor(() => expect(screen.getByText(/已读 1 \/ 2/)).toBeInTheDocument());
     expect(JSON.parse(localStorage.getItem('uread:list-progress:list001') ?? '[]')).toEqual(['《沉思录》']);
-    fireEvent.click(screen.getByRole('button', { name: '把 《沉思录》 标为未读' }));
+    const markUnread = screen.getByRole('button', { name: '已读：把 《沉思录》 标为未读' });
+    expect(markUnread).toHaveTextContent('已读');
+    fireEvent.click(markUnread);
     await waitFor(() => expect(screen.getByText(/已读 0 \/ 2/)).toBeInTheDocument());
     localStorage.clear();
   });
