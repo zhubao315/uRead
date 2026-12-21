@@ -131,8 +131,65 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
 .text-gray-600 { color: var(--theme-muted) !important; }
 .border-gray-200 { border-color: var(--theme-line) !important; }
 
-/* 暗色阅读：上一段只覆盖少数几个类，自定义色与常见浅色底仍是白块。
-   主题真相仍是 <meta name="color-scheme">，这里只做 CSS 映射，不加 class/data 属性。 */
+/* 系统暗色补全：上一段只翻转了少数类，文字翻了浅色而表面没翻——
+   实测（Playwright colorScheme:dark）出现「浅字浮在浅底上」的整片不可见。
+   这里把视图实际在用的表面/文字/边框类全部补进同一套 light-dark() 映射，
+   暗值与下面「显式暗色」段保持一致；亮值取 Tailwind 原值，亮色模式零变化。 */
+.bg-page { background-color: light-dark(#f3f6fa, #0f172a) !important; }
+.bg-surface { background-color: var(--theme-surface) !important; }
+.bg-gray-100 { background-color: light-dark(#f3f4f6, #1e293b) !important; }
+.bg-mist { background-color: light-dark(#dce8f8, #16233a) !important; }
+.bg-mist\/40 { background-color: light-dark(rgba(220, 232, 248, 0.4), #16233a) !important; }
+.bg-surface\/90 { background-color: light-dark(rgba(255, 255, 255, 0.9), rgba(30, 41, 59, 0.9)) !important; }
+.bg-blue-50 { background-color: light-dark(#eff6ff, #1e293b) !important; }
+.bg-violet-50 { background-color: light-dark(#f5f3ff, #1e293b) !important; }
+.bg-amber-50 { background-color: light-dark(#fffbeb, #1e293b) !important; }
+.bg-green-50,
+.bg-emerald-50 { background-color: light-dark(#f0fdf4, #1e293b) !important; }
+.bg-red-50 { background-color: light-dark(#fef2f2, #1e293b) !important; }
+.text-gray-800 { color: var(--theme-strong) !important; }
+.text-navy,
+.text-ink,
+.text-body { color: var(--theme-text) !important; }
+.text-muted,
+.text-gray-500 { color: light-dark(#5a677b, #94a3b8) !important; }
+.text-gold,
+.text-accent { color: light-dark(#8b5e12, #e3b072) !important; }
+.text-brand,
+.text-blue-700,
+.text-blue-600,
+.text-violet-700 { color: light-dark(#2457a6, #8fbcff) !important; }
+.border-border,
+.border-gray-300 { border-color: light-dark(#e2e8f0, #334155) !important; }
+.border-mist { border-color: light-dark(#dce8f8, #334155) !important; }
+.border-blue-200 { border-color: light-dark(#bfdbfe, #334155) !important; }
+.border-amber-200 { border-color: light-dark(#fde68a, #334155) !important; }
+.border-green-200 { border-color: light-dark(#bbf7d0, #334155) !important; }
+.border-red-200 { border-color: light-dark(#fecaca, #334155) !important; }
+
+/* 阅读主题自成一色（纯白/羊皮纸/护眼绿/极夜由 --note-* 变量注入）：
+   全局暗色映射不许伸进文章表面内部——实测踩坑：主题内按钮 bg-white 被翻成
+   深色、文字被阅读主题锁成深色，深底深字不可见。表面跟随阅读主题变量。 */
+[data-reading-theme] .bg-white,
+[data-reading-theme] [class*='bg-white'],
+[data-reading-theme] .bg-surface,
+[data-reading-theme] [class*='bg-surface'],
+[data-reading-theme] .bg-gray-50,
+[data-reading-theme] .bg-gray-100 { background-color: var(--note-bg) !important; }
+[data-reading-theme] .bg-mist,
+[data-reading-theme] [class*='bg-mist'],
+[data-reading-theme] .bg-blue-50,
+[data-reading-theme] [class*='bg-blue-50'],
+[data-reading-theme] .bg-emerald-50 { background-color: var(--note-tint) !important; }
+[data-reading-theme] .border-gray-200,
+[data-reading-theme] .border-gray-300 { border-color: var(--note-muted) !important; }
+
+/* 显式暗色（用户点过 ☾）：只重定义 CSS 变量供自定义 CSS 消费
+   （focus 轮廓、note-section 等）。类名映射已全部收敛到上面第一段
+   light-dark() 块——meta=dark 时 :root 的 color-scheme 即 dark，
+   light-dark() 自动取暗值，系统暗色与显式暗色走同一条路。
+   此前两段并存：值九成重复、:has() 嵌套选择器权重 (0,4,1) 压过
+   阅读主题的 (0,2,0)，显式暗色下文章内文字被强行翻浅——已实测并移除。 */
 :root:has(> head > meta[name="color-scheme"][content="dark"]) {
   --brand: #7FB0FF;
   --ink: #F1F5F9;
@@ -142,55 +199,6 @@ body { background-color: var(--theme-page) !important; color: var(--theme-text) 
   --line: #334155;
   --surface: #1E293B;
   --mist: #16233A;
-
-  .bg-surface,
-  .bg-white,
-  [class*='bg-white'],
-  .bg-gray-50,
-  .bg-gray-100,
-  .bg-mist\/40,
-  .bg-blue-50,
-  .bg-violet-50,
-  .bg-amber-50,
-  .bg-green-50,
-  .bg-red-50 { background-color: #1E293B !important; }
-
-  .bg-page { background-color: #0F172A !important; }
-
-  .text-navy,
-  .text-ink,
-  .text-body,
-  .text-gray-900,
-  .text-gray-800,
-  .text-gray-700,
-  .text-gray-600 { color: #E2E8F0 !important; }
-
-  .text-muted,
-  .text-gray-500 { color: #94A3B8 !important; }
-
-  /* 金色在深色底上要反过来用亮色，否则调暗后会掉到 3:1 以下。 */
-  .text-gold,
-  .text-accent { color: #E3B072 !important; }
-
-  .text-brand,
-  .text-blue-700,
-  .text-blue-600,
-  .text-violet-700 { color: #8FBCFF !important; }
-
-  .border-border,
-  .border-gray-200,
-  .border-gray-300,
-  .border-mist,
-  .border-blue-200,
-  .border-amber-200,
-  .border-green-200,
-  .border-red-200 { border-color: #334155 !important; }
-
-  .note-section-excerpt { background: #232A36 !important; }
-  .note-section-heading { color: #F1F5F9 !important; }
-  .note-section-label { border-color: #475569 !important; }
-  .note-article blockquote { color: #CBD5E1 !important; border-color: #475569 !important; }
-  ::selection { background: #1E40AF; color: #F1F5F9; }
 }
 
 /* 阅读主题只作用于当前文章，优先级高于全局明暗映射；不写入全局状态。 */
