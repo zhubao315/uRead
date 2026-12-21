@@ -86,7 +86,8 @@ const Navbar: React.FC = () => {
             <img src={`${SITE_BASE}brand/logo-symbol.svg`} alt="" className="w-9 h-9 shrink-0" />
             <div>
               <span className="text-xl font-semibold tracking-tight text-navy">uRead</span>
-              <p className="text-xs font-medium tracking-[0.12em] text-muted -mt-0.5">READ · REFLECT · REVISIT</p>
+              {/* 移动端隐藏副标语：logo 下方 + 品牌栏 + 首页 hero 会连排三次同一句话 */}
+              <p className="hidden md:block text-xs font-medium tracking-[0.12em] text-muted -mt-0.5">READ · REFLECT · REVISIT</p>
             </div>
           </Link>
 
@@ -138,7 +139,10 @@ const Navbar: React.FC = () => {
       {/* 移动端只保留品牌栏 + 菜单，内容导航交给底部 MobileBottomNav */}
       <div className="md:hidden border-t border-border bg-surface">
         <div className="container mx-auto flex items-center justify-between px-4 py-2">
-          <span className="text-xs tracking-[0.16em] text-muted">READ · REFLECT · REVISIT</span>
+          {/* 首页 hero 就在下一屏，同句标语不连排两次；其余页面这里是唯一品牌标语，保留 */}
+          {location.pathname !== '/' && (
+            <span className="text-xs tracking-[0.16em] text-muted">READ · REFLECT · REVISIT</span>
+          )}
           <div className="flex items-center gap-2">
             <button type="button" onClick={toggleTheme} aria-label={dark ? '切换到日间模式' : '切换到夜间模式'}
               className="min-h-[44px] min-w-[44px] rounded border border-border px-3 text-sm">
