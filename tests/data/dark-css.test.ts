@@ -30,4 +30,10 @@ describe('暗色模式 CSS 护栏', () => {
     expect(block).not.toContain('.text-navy');
     expect(block).toContain('--brand');
   });
+
+  it('品牌色控件在阅读主题内闭环：强调色跟随纸张，不吃全局暗色映射', () => {
+    // 0.46.0 实测：系统暗色下 text-brand 被翻成浅蓝 #8fbcff 落在白纸面上 1.94:1。
+    expect(css).toContain('[data-reading-theme] .text-brand { color: var(--note-accent) !important; }');
+    expect(css).toContain('[data-reading-theme] .border-brand { border-color: var(--note-accent) !important; }');
+  });
 });
