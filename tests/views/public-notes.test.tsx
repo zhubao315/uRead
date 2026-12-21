@@ -238,6 +238,18 @@ describe('公开笔记详情', () => {
     expect(document.querySelector('audio')).toBeNull();
   });
 
+  it('a11y：阅读工具栏可及名称包含可见文字，段落标题 h1→h2 不跳级', async () => {
+    renderDetail(noteA.slug);
+    expect(await screen.findByRole('button', { name: 'A− 缩小字号' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'A+ 放大字号' })).toBeInTheDocument();
+    // 行距按钮的可见文字「行距 x.x」必须出现在可及名称里（axe label-content-name-mismatch）。
+    const lineHeight = screen.getByRole('button', { name: /^行距 [\d.]+，点击切换$/ });
+    expect(lineHeight).toHaveTextContent(/^行距 [\d.]+$/);
+    // 段落标题直接挂在 h1 标题下：必须是 h2，不能 h1→h3 跳级（axe heading-order）。
+    await waitFor(() => expect(document.querySelector('.note-section-heading')).not.toBeNull());
+    expect(document.querySelector('.note-section-heading')?.tagName).toBe('H2');
+  });
+
   it('已发布的 wikilink 可点，未发布的只显示文字', async () => {
     renderDetail(noteA.slug);
     await waitFor(() => expect(document.querySelector('article')).not.toBeNull());
