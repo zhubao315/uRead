@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { loadPublicLists, type PublicList } from '../data/publicLists';
+import { inProgressLists, progressLabel } from '../domain/listProgress';
 import CollectionArtwork from '../components/media/CollectionArtwork';
 
 /** 统一「主题书单」入口：保留 THEME / BOOKLIST 两种类型，不合并丢失说明。 */
@@ -26,6 +27,9 @@ const BooklistsHubView: React.FC = () => {
     return words.every((word) => hay.includes(word));
   }), [items, kind, query]);
 
+  // 接着读：本机真有进度的清单才出现（进度只存本地，不上传、不编造）。
+  const inProgress = useMemo(() => (items ? inProgressLists(items) : []), [items]);
+
   if (items === null) {
     return <p className="mx-auto max-w-5xl px-4 py-12 font-inter text-body">正在读取书单…</p>;
   }
@@ -41,6 +45,33 @@ const BooklistsHubView: React.FC = () => {
         旧入口 <Link to="/themes" className="text-brand hover:underline">/themes</Link>
         {' / '}<Link to="/lists" className="text-brand hover:underline">/lists</Link> 继续有效。
       </p>
+
+      {inProgress.length ? (
+        <section aria-labelledby="in-progress-title" className="mt-8">
+          <h2 id="in-progress-title" className="text-lg font-semibold text-ink">接着读</h2>
+          <p className="mt-1 text-xs text-slate-500">这些书单有你留下的阅读进度，只存在本机浏览器。</p>
+          <ul className="mt-3 grid gap-3 md:grid-cols-2">
+            {inProgress.map((item) => (
+              <li key={item.id}>
+                <Link to={item.kind === 'theme' ? `/themes/${item.id}` : `/lists/${item.id}`}
+                  className="block rounded border border-slate-200 bg-white p-4 hover:border-brand">
+                  <span className="text-xs text-accent">{item.kind === 'theme' ? '主题阅读' : '书单'}</span>
+                  <p className="mt-1 font-medium text-ink">{item.title}</p>
+                  <span className="mt-2 flex items-center gap-2 text-xs text-slate-500">
+                    <span className="h-1.5 w-24 overflow-hidden rounded-full bg-mist">
+                      <span
+                        className="block h-1.5 rounded-full bg-emerald-500"
+                        style={{ width: `${item.totalCount ? Math.round((item.readCount / item.totalCount) * 100) : 0}%` }}
+                      />
+                    </span>
+                    {progressLabel(item.readCount, item.totalCount)}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <div className="mt-6 flex flex-wrap gap-3">
         <label htmlFor="booklists-search" className="sr-only">搜索书单</label>
