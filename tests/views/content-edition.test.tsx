@@ -20,7 +20,10 @@ const theme = {
   tags: [], updated: '', body: '', books: [], book_count: 23, linked_notes: 20,
   source_ref: { path: '', sha: '' }, content_hash: 't1',
 };
-const booklist = { ...theme, id: 'l1', kind: 'booklist' as const, title: '2026年度书单', description: '年度计划', book_count: 47 };
+const booklist = {
+  ...theme, id: 'l1', kind: 'booklist' as const, title: '2026年度书单', description: '年度计划', book_count: 47,
+  books: [{ name: '书A', author: '', note: '', note_slug: '', note_title: '', detail: '' }],
+};
 const listsManifest = { version: 'v2', theme_count: 1, booklist_count: 1, generated_at: '', source: '', note_path: '' };
 const book = { id: 'b1', title: '朱光潜作品集', author: '朱光潜', format: 'epub', cover: '' };
 // 首页从 index.json 取轻量笔记，再用 publishing/homepage.json 选精选内容。
@@ -50,7 +53,7 @@ beforeEach(() => {
     } as unknown as Response;
   }));
 });
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); localStorage.clear(); });
 
 describe('内容门户首页', () => {
   it('展示真实数字、精选书单与主题，搜索指向统一检索', async () => {
@@ -70,6 +73,22 @@ describe('统一书单中枢', () => {
     fireEvent.click(screen.getByRole('button', { name: '书单' }));
     expect(screen.queryByText('人生哲学')).not.toBeInTheDocument();
     expect(screen.getByText('2026年度书单')).toBeInTheDocument();
+  });
+
+  it('接着读：本机真有进度才出现，带进度与直达链接', async () => {
+    localStorage.setItem('uread:list-progress:l1', JSON.stringify(['书A']));
+    render(<MemoryRouter><BooklistsHubView /></MemoryRouter>);
+    expect(await screen.findByText('接着读')).toBeInTheDocument();
+    // 网格卡片里也有同名链接，断言收敛到「接着读」区块内部。
+    const section = screen.getByRole('region', { name: '接着读' });
+    expect(section.querySelector('a')?.getAttribute('href')).toBe('/lists/l1');
+    expect(screen.getByText('已读 1 / 1')).toBeInTheDocument();
+  });
+
+  it('没有本机进度时不渲染「接着读」区块（不编造）', async () => {
+    render(<MemoryRouter><BooklistsHubView /></MemoryRouter>);
+    await screen.findByText('人生哲学');
+    expect(screen.queryByText('接着读')).not.toBeInTheDocument();
   });
 });
 
