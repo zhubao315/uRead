@@ -13,6 +13,7 @@
  */
 
 import { closeSync, openSync, readSync } from 'node:fs';
+import { buildFallbackRoutes, STATIC_ROUTES } from './deep-link-routes.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -23,7 +24,6 @@ const DIST = path.join(ROOT, 'dist');
 const INDEX = path.join(DIST, 'index.html');
 const SITE = 'https://zhubao315.github.io/uRead';
 
-const STATIC_ROUTES = ['library', 'notes', 'booklists', 'cards', 'search', 'find', 'read', 'reader', 'workspace', 'workspace/booklists', 'themes', 'lists'];
 
 const shell = await readFile(INDEX, 'utf8');
 const notes = JSON.parse(await readFile(path.join(ROOT, 'public', 'notes', 'index.json'), 'utf8'));
@@ -251,16 +251,9 @@ const injectSeo = (html, seo) => {
   return out;
 };
 
-const targets = [
-  ...STATIC_ROUTES.map((route) => ({ route, seo: null })),
-  ...notes.map((note) => ({ route: `read/${note.note_id || note.slug}`, seo: seoFor(`read/${note.note_id}`) })),
-  // 旧中文 slug 地址已有外部分享，fallback 页继续保留（目录名用解码后的原始字符，
-  // 服务器会先 percent-decode 请求路径再找文件），客户端加载后 Replace 到永久 ID。
-  ...notes.filter((note) => note.note_id && note.slug !== note.note_id).map((note) => ({ route: `read/${note.slug}`, seo: seoFor(`read/${note.slug}`) })),
-  // 改名历史里的旧地址同样保留 fallback，客户端按 id-map.renamed 解析。
-  ...renamed.map((entry) => ({ route: `read/${entry.from}`, seo: seoFor(`read/${entry.from}`) })),
-  ...collectionByRoute.keys().map((route) => ({ route, seo: seoFor(route) })),
-];
+// 路由公式在 deep-link-routes.mjs（与状态基线核对共用同一份）。
+const targets = buildFallbackRoutes({ notes, renamed, themes, booklists })
+  .map((route) => ({ route, seo: seoFor(route) }));
 for (const { route, seo } of targets) {
   const dir = path.join(DIST, route);
   await mkdir(dir, { recursive: true });
