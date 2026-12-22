@@ -4,6 +4,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compareBaseline } from './content-baseline.mjs';
+import { collectStatusFacts, renderStatusFacts, replaceStatusFacts } from './project-status.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = async (file) => JSON.parse(await readFile(path.join(ROOT, file), 'utf8'));
@@ -48,5 +49,11 @@ const lines = [
   '原始内容哈希与计数见 `content-inventory.json`；同名候选与未解析书目均按原样保留，不自动合并。',
 ];
 await writeFile(path.join(ROOT, 'docs/migration/reconciliation.md'), lines.join('\n'), 'utf8');
+
+// 状态基线的数字块随产物刷新：同步流水线会跑本脚本，文档不再靠人手更新而漂移。
+const statusDoc = path.join(ROOT, 'docs', 'PROJECT-STATUS.md');
+const statusMarkdown = await readFile(statusDoc, 'utf8');
+await writeFile(statusDoc, replaceStatusFacts(statusMarkdown, renderStatusFacts(collectStatusFacts(ROOT))), 'utf8');
+
 console.log(problems.length ? `对账未通过：${problems.join('；')}` : '对账通过：内容完整，允许发布');
 if (problems.length) process.exit(1);
