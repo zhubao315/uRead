@@ -6,7 +6,7 @@
 
 让读过的书，留下值得反复阅读的内容。
 
-[![version](https://img.shields.io/badge/version-0.52.0-2457A6?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.53.0-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENSE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
 [![tests](https://img.shields.io/badge/tests-242%20passed%20%C2%B7%2012%20skipped-2E7D5B?style=flat-square)](#7-质量与门禁)
@@ -46,7 +46,7 @@ uRead 有两块彼此独立、共用同一个站点的产品：
 | 密钥 | 不含任何 token | 不含任何 token |
 | 适合 | 分享给别人的阅读档案 | 自己的资料、笔记、卡片与阅读记录 |
 
-> **当前版本：0.52.0**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
+> **当前版本：0.53.0**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
 
 **真实内容基线**（来自当前构建产物，不是规划数字）：
 
