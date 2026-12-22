@@ -1,6 +1,6 @@
 {
   "name": "uread",
-  "version": "0.51.0",
+  "version": "0.52.0",
   "description": "uRead · 本地优先的个人深度阅读与结构化笔记工作台",
   "private": true,
   "type": "module",
@@ -34,6 +34,8 @@
     "publish:check": "node scripts/publish-check.mjs",
     "publish:report": "node scripts/publish-check.mjs --write",
     "content:inventory": "node scripts/content-inventory.mjs",
+    "status:write": "node scripts/project-status.mjs --write",
+    "status:check": "node scripts/project-status.mjs",
     "books:index": "node scripts/build-books-index.mjs",
     "homepage:snapshot": "node scripts/build-homepage-snapshot.mjs",
     "verify:release": "node scripts/check-bundle-budget.mjs && node scripts/reconcile-release.mjs",
@@ -49,9 +51,7 @@
     "booklist-art:audit": "node scripts/booklist-art.mjs --audit",
     "booklist-art:generate": "node scripts/booklist-art.mjs --generate",
     "booklist-art:status": "node scripts/booklist-art.mjs --status",
-    "books:covers": "node scripts/build-book-covers.mjs",
-    "books:sync": "node scripts/sync-books.mjs",
-    "books:sync:dry": "node scripts/sync-books.mjs --dry-run"
+    "books:covers": "node scripts/build-book-covers.mjs"
   },
   "keywords": [
     "reading",
