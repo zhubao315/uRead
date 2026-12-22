@@ -84,6 +84,7 @@ export function setupReaderUI({ view, controller }) {
     $('btn-immersive')?.setAttribute('aria-pressed', String(immersive));
     $('btn-immersive-exit')?.toggleAttribute('hidden', !immersive);
     if (immersive) {
+      showControls(); // 进入沉浸后 3 秒自动收起控制条（下一次指针移动再唤醒）
       if (root.requestFullscreen && !document.fullscreenElement) {
         root.requestFullscreen().catch(() => { /* CSS 降级已经生效 */ });
       }
