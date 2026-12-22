@@ -63,6 +63,9 @@ jobs:
       - name: 构建体积门禁
         run: npm run budget:check
 
+      - name: 媒体体积预算
+        run: npm run media:budget
+
       - name: 安装 Playwright Chromium
         run: npx playwright install --with-deps chromium
 
