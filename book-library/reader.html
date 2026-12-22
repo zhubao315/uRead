@@ -14,14 +14,19 @@
   #toc { max-width: min(42vw, 14rem); }
   button:hover, select:hover { background: light-dark(#f3f4f6,#334155); }
   #meta { color: light-dark(#6b7280,#cbd5e1); font-size: .85rem; }
-  #stage { height: calc(100dvh - 120px); }
-  @media (max-width: 640px) { .reader-bar { top: 56px; } #stage { height: calc(100dvh - 168px); } h1 { width: 100%; } #progress { margin-left: auto; } }
+  @media (max-width: 640px) {
+    /* 单行横向滚动：按钮保持自然宽度，书名只留给屏幕阅读器（错误信息另在 #notice 可见）。 */
+    .reader-bar { top: 56px; flex-wrap: nowrap; overflow-x: auto; }
+    .reader-bar > * { flex-shrink: 0; }
+    .reader-bar h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    #progress { margin-left: auto; }
+  }
   foliate-view { display: block; width: 100%; height: 100%; }
   iframe { width: 100%; height: 100%; border: 0; }
   #notice { padding: 1rem; color: #b91c1c; }
 </style>
 </head>
-<body>
+<body class="reader-page">
 <!--SITE_NAV-->
 <header class="reader-bar" aria-label="阅读工具">
   <a href="index.html">← 书库</a>
@@ -35,19 +40,19 @@
   <span id="progress"></span>
 </header>
 <button id="btn-immersive-exit" type="button" hidden aria-label="退出沉浸阅读">退出沉浸</button>
-<div id="stage">
+<main id="stage">
   <div id="notice"></div>
-</div>
+</main>
 
-<div class="bottom-tools" aria-label="移动端阅读工具">
+<nav class="bottom-tools" aria-label="移动端阅读工具">
   <button id="btn-immersive-listen" type="button" aria-label="听">▶ 听</button>
-  <button id="btn-font-down" type="button" aria-label="缩小字号">A−</button>
-  <button id="btn-font-up" type="button" aria-label="放大字号">A＋</button>
-  <button id="btn-line-down" type="button" aria-label="缩小行距">↕−</button>
-  <button id="btn-line-up" type="button" aria-label="放大行距">↕＋</button>
+  <button id="btn-font-down" type="button" aria-label="A− 缩小字号">A−</button>
+  <button id="btn-font-up" type="button" aria-label="A＋ 放大字号">A＋</button>
+  <button id="btn-line-down" type="button" aria-label="↕− 缩小行距">↕−</button>
+  <button id="btn-line-up" type="button" aria-label="↕＋ 放大行距">↕＋</button>
   <button id="btn-theme" type="button" aria-label="切换主题">主题</button>
   <button id="btn-margin" type="button" aria-label="调整页边距">边距</button>
-</div>
+</nav>
 
 <button id="player-mini" type="button" aria-label="展开播放器">
   <span class="mini-title" id="mini-title">正在朗读</span>
@@ -157,6 +162,9 @@ try {
       $('prev').addEventListener('click', () => view.renderer.prev());
       $('next').addEventListener('click', () => view.renderer.next());
       window.addEventListener('keydown', (event) => {
+        // 焦点在表单控件/播放器里时不翻页：方向键属于 select、输入框和滑块。
+        const target = event.target;
+        if (target instanceof Element && target.closest('input, select, textarea, button, #player, #player-mini')) return;
         if (event.key === 'ArrowLeft') { view.renderer.prev(); controller.onUserNavigate(); }
         else if (event.key === 'ArrowRight') { view.renderer.next(); controller.onUserNavigate(); }
       });
@@ -192,8 +200,10 @@ try {
 
       view.addEventListener('relocate', (event) => {
         const fraction = event.detail?.fraction;
-        $('progress').textContent = typeof fraction === 'number'
-          ? `${Math.round(fraction * 100)}%` : '';
+        // 首屏布局完成前会先发一次空 relocate：非有限值不渲染，避免进度显示 NaN%。
+        if (typeof fraction === 'number' && Number.isFinite(fraction)) {
+          $('progress').textContent = `${Math.round(fraction * 100)}%`;
+        }
       });
 
       // 音色可能在页面加载后才就绪。
