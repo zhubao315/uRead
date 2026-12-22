@@ -51,12 +51,20 @@ test('阅读进度落盘并在刷新后恢复', async ({ page }) => {
     select.dispatchEvent(new Event('change'));
   });
   const key = `uread:book:${BOOK}`;
-  await page.waitForFunction((k) => localStorage.getItem(k), key);
+  // relocate 会先落一个 fraction 为 null 的中间位置：等到真正的进度再断言。
+  await page.waitForFunction((k) => {
+    const saved = JSON.parse(localStorage.getItem(k) || 'null');
+    return typeof saved?.fraction === 'number' && saved.fraction > 0.01;
+  }, key, { timeout: 20_000 });
   const saved = await page.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), key);
   expect(saved.fraction).toBeGreaterThan(0.01);
 
   await page.reload();
   await readerReady(page);
+  await page.waitForFunction(() => {
+    const fraction = (window as unknown as { __ureadReader?: ReaderHandle }).__ureadReader?.view?.lastLocation?.fraction;
+    return typeof fraction === 'number';
+  });
   const restored = await page.evaluate(() => (
     window as unknown as { __ureadReader?: ReaderHandle }
   ).__ureadReader?.view?.lastLocation?.fraction);
