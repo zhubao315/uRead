@@ -8,7 +8,8 @@ menus:
 description: "uRead 当前状态的唯一基线：版本、真实能力、复核命令与已知限制。历史审计仅作时点快照。"
 ---
 
-> 状态基准：**2026-11-24** · 版本 **0.34.5**
+> 状态基准：本文件即当前基线。第 2 节的数字由 `scripts/project-status.mjs` 从产物生成
+> （`npm run status:write` 刷新，单测核对），不手写。
 > 本文件是「现在是什么样」的唯一入口。历史审计（`docs/audit/*`）只代表审计当天的代码，
 > 不得作为当前待办清单使用——已有多次 AI 智能体读到旧文档后重做已完成功能的风险。
 
@@ -17,19 +18,21 @@ description: "uRead 当前状态的唯一基线：版本、真实能力、复核
 uRead 是**本地优先的阅读与知识工作台**：个人数据只进浏览器 IndexedDB（八类 store，无账号、无服务端）；
 公开内容是另一套**构建期生成的静态只读产物**，两者不共享写入路径。
 
-## 2. 可复核数字（全部跑过，不是 README 抄的）
+## 2. 可复核数字
 
+<!-- STATUS:FACTS -->
 | 口径 | 真实值 | 复核命令 |
 | --- | --- | --- |
-| 版本 | 0.51.0 | `node -p "require('./package.json').version"` |
-| 单元测试 | 242 passed / 12 skipped / 254（38 文件；无共享契约环境实测，README §7 有两组口径） | `npm test`（CI 用 `npm run test:coverage` 跑同一套用例） |
-| 全量门禁 | PASS=37 FAIL=0 | `cd .. && ROUND=74 bash scripts/quality_round.sh` |
-| 发布检查 | 35/35 | `cd .. && python3 scripts/release_check.py` |
-| 变异 | 92 处 / 26 套件 | `cd .. && python3 scripts/mutation_check.py` |
-| 公开笔记 | 1739 篇 / 0 篇匹配音频（TTS 停机；孤儿音频清单见 `publishing/PREVIEW.md` 工作流） | `cat public/notes/manifest.json` |
-| 公开栏目 | 10 主题 / 39 书单 | `cat public/lists/manifest.json` |
-| 书库 | 2 本（EPUB + PDF） | `cat dist/books/catalog.json` |
-| 深链回退 | 1691 条路由 | `npm run build:fallbacks` 输出 |
+| 版本 | 0.52.0 | `node -p "require('./package.json').version"` |
+| 公开笔记 | 1911 篇 / 0 篇匹配音频 | `cat public/notes/manifest.json` |
+| 公开栏目 | 10 主题 / 41 书单 | `cat public/lists/manifest.json` |
+| 书库 | 5 本（approved 0 / 遗产冻结 5） | `cat book-library/distribution-manifest.json` |
+| 深链回退 | 3936 条路由 | `npm run build:fallbacks`（与本块同一条公式） |
+<!-- /STATUS:FACTS -->
+
+单元测试数见 README §7（唯一出处，双环境口径在那里维护）。
+工作区门禁：`cd .. && ROUND=74 bash scripts/quality_round.sh`；发布检查 `python3 scripts/release_check.py`；变异 `python3 scripts/mutation_check.py`。
+音频：TTS 停机期间公开笔记无匹配音频；孤儿音频清单见 `publishing/PREVIEW.md` 工作流。
 
 ## 3. 真实能力清单
 
@@ -59,8 +62,8 @@ uRead 是**本地优先的阅读与知识工作台**：个人数据只进浏览�
 
 - 公开笔记没有 backlinks / graph view / transclusion；不迁 Quartz 的决定见 `IMPLEMENTATION_PLAN.md` 轮次 33。
 - 栏目同步靠本机 cron，不是 webhook；页面 30 秒检查 manifest 版本。
-- 58 MiB PDF 触发 GitHub 大文件告警；公开产物预算 300 MiB。
-- 本沙箱没有浏览器；真机触摸/横竖屏/离线项由 `MULTI_DEVICE.md` 人工验收。
+- 公开产物偏重：`public/` 约 313 MiB（media 209 / notes 105）；媒体压缩是已识别的优化项。
+- 真机触摸 / 横竖屏由 `MULTI_DEVICE.md` 人工验收；桌面与移动视口、离线、明暗与 axe 已由 Playwright e2e 自动覆盖。
 
 ## 6. 复核入口
 
