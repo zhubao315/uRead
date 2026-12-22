@@ -1,6 +1,6 @@
 {
   "name": "uread",
-  "version": "0.52.0",
+  "version": "0.53.0",
   "description": "uRead · 本地优先的个人深度阅读与结构化笔记工作台",
   "private": true,
   "type": "module",
@@ -70,6 +70,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.39.0",
     "@playwright/test": "^1.65.1",
     "@testing-library/jest-dom": "^6.9.0",
