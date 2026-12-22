@@ -66,4 +66,8 @@ test('静态书籍阅读器零违规（明/暗）', async ({ page }) => {
     await page.waitForTimeout(350);
     expect(await violationsOf(page), scheme).toEqual([]);
   }
+  // 搜索与标记面板展开态也要零违规（底部抽屉 + 列表结构）。
+  await page.locator('#btn-search').click();
+  await expect(page.locator('#reader-panel')).toHaveAttribute('aria-expanded', 'true');
+  expect(await violationsOf(page), 'panel').toEqual([]);
 });

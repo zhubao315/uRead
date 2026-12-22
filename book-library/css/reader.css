@@ -194,3 +194,61 @@ body.is-listening #player-mini { display: flex; }
 /* 阅读器自带底部工具条：站点的移动端底部导航在阅读页上正好盖住它（实测同一 56px），
    且导航功能已由顶部站点导航提供，这里不重复。 */
 .reader-page .uread-bottom-nav { display: none; }
+
+/* ---------- 书内搜索与标记面板 ---------- */
+#reader-panel {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 45;
+  max-height: min(70dvh, 40rem);
+  overflow: auto;
+  background: var(--ur-bar);
+  border-top: 1px solid var(--ur-border);
+  border-radius: 1rem 1rem 0 0;
+  box-shadow: 0 -10px 40px rgba(0,0,0,.22);
+  padding: .8rem 1rem calc(1rem + env(safe-area-inset-bottom));
+  transform: translateY(105%);
+  transition: transform .25s ease;
+  color: var(--ur-fg);
+}
+#reader-panel.expanded { transform: translateY(0); }
+#reader-panel .panel-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+#search-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .6rem 0; }
+#search-form input[type="search"] {
+  flex: 1 1 12rem;
+  min-height: 40px;
+  padding: .4rem .6rem;
+  border: 1px solid var(--ur-border);
+  border-radius: .5rem;
+  background: var(--ur-panel);
+  color: inherit;
+}
+.panel-scope { display: flex; align-items: center; gap: .25rem; font-size: .8rem; color: var(--ur-muted); }
+.panel-status { font-size: .78rem; color: var(--ur-muted); }
+#search-results, #marks-list { list-style: none; margin: .4rem 0; padding: 0; display: grid; gap: .3rem; }
+.search-hit, .marks-jump {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--ur-border);
+  border-radius: .5rem;
+  background: transparent;
+  color: inherit;
+  padding: .45rem .6rem;
+}
+.search-hit:hover, .marks-jump:hover { background: var(--ur-panel); }
+.search-hit-label { display: block; font-size: .72rem; color: var(--ur-muted); }
+.search-hit-excerpt { display: block; font-size: .85rem; line-height: 1.5; }
+.search-hit mark { background: rgba(250,204,21,.45); color: inherit; border-radius: 2px; }
+#marks-list li { display: flex; gap: .4rem; align-items: center; }
+#marks-list .marks-jump { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.marks-delete {
+  border: 1px solid var(--ur-border);
+  border-radius: .5rem;
+  background: transparent;
+  color: var(--ur-muted);
+  padding: .35rem .5rem;
+  font-size: .78rem;
+}
+.marks-delete:hover { color: #dc2626; border-color: #dc2626; }
+.marks-empty { font-size: .8rem; color: var(--ur-muted); }
+#marks-title { font-size: .95rem; margin: .8rem 0 .3rem; }

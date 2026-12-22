@@ -254,5 +254,5 @@ export function setupReaderUI({ view, controller }) {
   view?.addEventListener?.('load', () => { applyDocStyle(); });
   if (settings.immersive) setImmersive(true);
 
-  return { showNotice, setImmersive, renderState, renderSegment, renderVoices, applyDocStyle };
+  return { showNotice, setImmersive, setPlayerExpanded, renderState, renderSegment, renderVoices, applyDocStyle };
 }

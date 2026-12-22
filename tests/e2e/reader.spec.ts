@@ -70,3 +70,66 @@ test('阅读进度落盘并在刷新后恢复', async ({ page }) => {
   ).__ureadReader?.view?.lastLocation?.fraction);
   expect(restored).toBeGreaterThan(saved.fraction * 0.8);
 });
+
+/** 首屏是封面/空白页：翻一页并等到正文渲染出来。 */
+const goToContent = async (page: import('@playwright/test').Page) => {
+  await page.locator('#next').click();
+  await page.waitForFunction(
+    () => (((window as unknown as { __ureadReader?: { view: { renderer: { getContents: () => Array<{ doc: Document }> } } } })
+      .__ureadReader?.view.renderer.getContents()[0]?.doc?.body?.textContent) || '').trim().length > 40,
+    undefined,
+    { timeout: 15_000 },
+  );
+};
+
+/** 在阅读器 iframe 里选中一个可读段落（模拟用户拖选）。 */
+const selectParagraph = (page: import('@playwright/test').Page) => page.evaluate(() => {
+  const view = (window as unknown as { __ureadReader: { view: { renderer: { getContents: () => Array<{ doc: Document }> } } } }).__ureadReader.view;
+  const doc = view.renderer.getContents()[0]?.doc;
+  if (!doc) throw new Error('没有渲染中的文档');
+  const target = [...doc.querySelectorAll('p')].find((p) => (p.textContent || '').trim().length > 10) || doc.body;
+  const range = doc.createRange();
+  range.selectNodeContents(target);
+  const selection = doc.getSelection()!;
+  selection.removeAllRanges();
+  selection.addRange(range);
+  doc.dispatchEvent(new Event('selectionchange'));
+});
+
+test('标记选中文字后持久化，刷新后仍在标记夹里', async ({ page }) => {
+  await page.goto(`books/reader.html?id=${BOOK}`);
+  await readerReady(page);
+  await goToContent(page);
+  await selectParagraph(page);
+  const mark = page.locator('#btn-mark');
+  await expect(mark).toBeEnabled();
+  await mark.click();
+  const key = `uread:highlights:${BOOK}`;
+  const saved = await page.evaluate((k) => JSON.parse(localStorage.getItem(k) || '[]'), key);
+  expect(saved).toHaveLength(1);
+  expect(saved[0].cfi).toMatch(/^epubcfi\(/);
+
+  await page.reload();
+  await readerReady(page);
+  await expect(page.locator('#marks-count')).toHaveText('1');
+  await page.locator('#btn-marks').click();
+  await expect(page.locator('#marks-list li')).toHaveCount(1);
+});
+
+test('书内搜索当前章节：给出结果并把命中词高亮', async ({ page }) => {
+  await page.goto(`books/reader.html?id=${BOOK}`);
+  await readerReady(page);
+  await goToContent(page);
+  // 搜当前页真实存在的词，不依赖某本书的固定文案。
+  const query = await page.evaluate(() => {
+    const doc = (window as unknown as { __ureadReader: { view: { renderer: { getContents: () => Array<{ doc: Document }> } } } })
+      .__ureadReader.view.renderer.getContents()[0]?.doc;
+    return ((doc?.body?.textContent || '').match(/[\u4e00-\u9fff]{3,6}/) || ['知识'])[0];
+  });
+  await page.locator('#btn-search').click();
+  await page.locator('#search-input').fill(query);
+  await page.locator('#search-form button[type="submit"]').click();
+  await expect(page.locator('#search-results li').first()).toBeVisible({ timeout: 30_000 });
+  await expect(page.locator('#search-status')).toHaveText(/找到 \d+ 处/);
+  await expect(page.locator('#search-results mark').first()).toBeVisible();
+});

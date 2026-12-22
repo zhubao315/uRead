@@ -35,6 +35,9 @@
   <button id="prev" type="button">上一页</button>
   <button id="next" type="button">下一页</button>
   <select id="toc" aria-label="目录"><option value="">目录</option></select>
+  <button id="btn-search" type="button" aria-expanded="false" aria-controls="reader-panel">搜索</button>
+  <button id="btn-mark" type="button" disabled aria-label="标记选中文字">标记</button>
+  <button id="btn-marks" type="button" aria-expanded="false" aria-controls="reader-panel">标记夹 <span id="marks-count">0</span></button>
   <button id="btn-listen" type="button" aria-label="听">听</button>
   <button id="btn-immersive" type="button" aria-pressed="false" aria-label="沉浸阅读">沉浸阅读</button>
   <span id="progress"></span>
@@ -92,6 +95,22 @@
   </div>
   <p class="player-hint">当前使用浏览器原生语音：屏幕关闭后朗读会停止。请开启「保持屏幕常亮」，设置会自动记住。</p>
 </section>
+
+<section id="reader-panel" role="dialog" aria-label="搜索与标记" aria-expanded="false">
+  <div class="panel-head">
+    <strong>搜索与标记</strong>
+    <button id="btn-close-panel" type="button" aria-label="收起搜索与标记">收起</button>
+  </div>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="在本书中搜索…" aria-label="在本书中搜索">
+    <button type="submit">搜索</button>
+    <label class="panel-scope"><input type="checkbox" id="search-scope"> 整本书</label>
+    <span id="search-status" role="status" class="panel-status"></span>
+  </form>
+  <ol id="search-results" aria-label="搜索结果"></ol>
+  <h2 id="marks-title">标记</h2>
+  <ol id="marks-list" aria-label="已保存的标记"></ol>
+</section>
 <div id="notice-toast" role="status" hidden></div>
 
 <script type="module">
@@ -99,6 +118,7 @@ import './vendor/foliate-js/view.js';
 import { Overlayer } from './vendor/foliate-js/overlayer.js';
 import { BookSpeechController } from './js/book-speech.js';
 import { setupReaderUI } from './js/reader-ui.js';
+import { setupReaderNotes } from './js/reader-notes-ui.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -158,6 +178,7 @@ try {
       });
       controller.setOverlayerClass(Overlayer);
       const ui = setupReaderUI({ view, book, isEpub: true, controller });
+      setupReaderNotes({ view, book, Overlayer, showNotice: (message) => ui.showNotice(message), collapsePlayer: () => ui.setPlayerExpanded(false) });
 
       $('prev').addEventListener('click', () => view.renderer.prev());
       $('next').addEventListener('click', () => view.renderer.next());
