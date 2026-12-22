@@ -4,7 +4,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildLlmsTxt } from './llms-txt-lib.mjs';
-import { buildJsonFeed, buildRssFeed, FEED_NOTE_LIMIT, notePath } from './feed-lib.mjs';
+import { excerptFromBody } from './plain-text.mjs';
+import { buildJsonFeed, buildRssFeed, collectionFeedNotes, FEED_NOTE_LIMIT, notePath } from './feed-lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://zhubao315.github.io/uRead/';
@@ -40,6 +41,28 @@ ${urls.map((u) => entry(u, lastmod((noteByUrl.get(u) ?? collectionByUrl.get(u))?
 const rss = buildRssFeed({ site: SITE, notes });
 const jsonFeed = buildJsonFeed({ site: SITE, notes });
 
+// 分栏目订阅：主题与书单各自一份 RSS + JSON Feed，条目是该栏目引用的笔记。
+const collectionFeeds = [];
+for (const [section, items] of [['themes', themes], ['lists', lists]]) {
+  for (const collection of items) {
+    const dir = path.join(ROOT, 'dist', section, collection.id);
+    await mkdir(dir, { recursive: true });
+    const feedNotes = collectionFeedNotes(notes, collection);
+    const homeUrl = `${SITE}${section}/${collection.id}/`;
+    const options = {
+      site: SITE,
+      notes: feedNotes,
+      title: `${collection.title} · uRead`,
+      description: excerptFromBody(collection.description) || `${collection.title}：主题阅读与书单推荐`,
+      homeUrl,
+      feedUrl: `${homeUrl}rss.xml`,
+    };
+    await writeFile(path.join(dir, 'rss.xml'), buildRssFeed(options), 'utf8');
+    await writeFile(path.join(dir, 'feed.json'), buildJsonFeed({ ...options, feedUrl: `${homeUrl}feed.json` }), 'utf8');
+    collectionFeeds.push(`${section}/${collection.id} (${feedNotes.length})`);
+  }
+}
+
 const robots = `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`;
 await mkdir(path.join(ROOT, 'dist'), { recursive: true });
 await writeFile(path.join(ROOT, 'dist/sitemap.xml'), sitemap, 'utf8');
@@ -47,4 +70,4 @@ await writeFile(path.join(ROOT, 'dist/rss.xml'), rss, 'utf8');
 await writeFile(path.join(ROOT, 'dist/feed.json'), jsonFeed, 'utf8');
 await writeFile(path.join(ROOT, 'dist/robots.txt'), robots, 'utf8');
 await writeFile(path.join(ROOT, 'dist/llms.txt'), buildLlmsTxt({ site: SITE, notes, themes, lists, books }), 'utf8');
-console.log(`发现文件已生成：${urls.length} 条 URL / ${FEED_NOTE_LIMIT} 条上限的 RSS + JSON Feed / llms.txt`);
+console.log(`发现文件已生成：${urls.length} 条 URL / ${FEED_NOTE_LIMIT} 条上限的 RSS + JSON Feed / ${collectionFeeds.length} 份栏目 feed / llms.txt`);

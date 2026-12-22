@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   buildJsonFeed,
   buildRssFeed,
+  collectionFeedNotes,
   FEED_NOTE_LIMIT,
   latestFeedNotes,
   notePath,
@@ -108,5 +109,47 @@ describe('JSON Feed 1.1', () => {
     const feed = JSON.parse(buildJsonFeed({ site: SITE, notes: [note(1, { updated: '', tags: [] })] }));
     expect(feed.items[0]).not.toHaveProperty('date_modified');
     expect(feed.items[0]).not.toHaveProperty('tags');
+  });
+});
+
+describe('分栏目 feed', () => {
+  const options = {
+    site: SITE,
+    notes: [note(1)],
+    title: '年度书单 · uRead',
+    description: '十本值得重读的书',
+    homeUrl: `${SITE}lists/l1/`,
+    feedUrl: `${SITE}lists/l1/rss.xml`,
+  };
+
+  it('RSS 用自己的标题、说明、主页与 self 地址，条目地址仍是全站永久 URL', () => {
+    const xml = buildRssFeed(options);
+    expect(xml).toContain('<title>年度书单 · uRead</title>');
+    expect(xml).toContain('<description>十本值得重读的书</description>');
+    expect(xml).toContain(`<link>${SITE}lists/l1/</link>`);
+    expect(xml).toContain(`<atom:link href="${SITE}lists/l1/rss.xml" rel="self"`);
+    expect(xml).toContain(`<link>${SITE}read/n-0000000000000001</link>`);
+  });
+
+  it('JSON Feed 同步使用栏目地址', () => {
+    const feed = JSON.parse(buildJsonFeed({ ...options, feedUrl: `${SITE}lists/l1/feed.json` }));
+    expect(feed.title).toBe('年度书单 · uRead');
+    expect(feed.home_page_url).toBe(`${SITE}lists/l1/`);
+    expect(feed.feed_url).toBe(`${SITE}lists/l1/feed.json`);
+    expect(feed.items[0].url).toBe(`${SITE}read/n-0000000000000001`);
+  });
+
+  it('栏目条目按 note_slug 取笔记，slug 缺失才用 note_id，重复只留一次', () => {
+    const notes = [note(1), note(2), note(3)];
+    const picked = collectionFeedNotes(notes, {
+      books: [
+        { note_slug: notes[0].slug },
+        { note_id: notes[1].note_id },
+        { note_slug: notes[0].slug },
+        { note_slug: '不存在的', note_id: notes[2].note_id },
+        {},
+      ],
+    });
+    expect(picked.map((item) => item.title)).toEqual(['书名1', '书名2', '书名3']);
   });
 });

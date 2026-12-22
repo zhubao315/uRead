@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### 发现层深化（0.59.0 · 2026-12-22）
+- **分栏目订阅**：10 个主题 + 41 份书单各生成一份 RSS 与 JSON Feed（`/themes/<id>/`、`/lists/<id>/` 下），条目是该栏目引用的笔记（note_slug 权威、note_id 兜底、去重），频道标题/说明/主页/self 地址都是栏目自己的；栏目回退页头部声明这两个 feed。
+- **分享卡片核对固化**：新增 `scripts/share-tags.mjs`（规则可单测）与 `seo:check`，在构建产物上逐页核对 3873 个页面：canonical 必须是永久地址、og:url 与 canonical 一致、og:image 绝对 https 且文件真实存在、声明大图卡片就必须有图、JSON-LD 可解析、栏目页有 feed 声明。接入 CI 与 `verify:release`。
+- 核对发现并修正：栏目 feed 的说明直接用了原始 Markdown（含 `[[wikilink]]`），改为与页面同一套 `excerptFromBody` 纯文本。
+- 逐篇分享卡片实测已完备（og:title/type/url/image + 尺寸/alt/描述、twitter 大图、canonical），不需要重做。
+- +8 用例（栏目 feed 标题/地址 2、栏目条目选取 1、分享标签规则 5），基线 430 → 438，双环境实测（437+1 / 426+12）。
+
 ### PWA 更新流程体验（0.58.0 · 2026-12-22）
 - 更新提示此前只是「刷新」：等待中的 worker 没激活，刷新后仍是旧外壳。现在「立即更新」先向等待中的 worker 发 `SKIP_WAITING`，收到 `controllerchange` 才刷新；且**只有用户点过更新才会刷新**——首次安装的 `clients.claim()` 同样触发 `controllerchange`，实测会把页面直接刷掉（e2e 里表现为 axe 采样中途 «Execution context was destroyed»）。
 - Service Worker 不再在 install 里自动 `skipWaiting`：新外壳先等待，由用户决定切换时机，避免正在阅读的标签页被换成新旧混合资源；新增 `message` 监听处理 `SKIP_WAITING`。

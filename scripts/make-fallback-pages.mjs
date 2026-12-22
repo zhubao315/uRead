@@ -211,6 +211,12 @@ const seoFor = (route) => {
       imageWidth: art ? 640 : undefined,
       imageHeight: art ? 360 : undefined,
       imageAlt: `${collection.title}配图`,
+      // 分栏目订阅：与 build-discovery 生成的 feed 路径一一对应。
+      feed: {
+        title: collection.title,
+        rss: `${SITE}/${collection.section}/${collection.id}/rss.xml`,
+        json: `${SITE}/${collection.section}/${collection.id}/feed.json`,
+      },
       jsonLd,
     };
   }
@@ -245,6 +251,9 @@ const injectSeo = (html, seo) => {
     replaceTag(/<meta name="twitter:card" content="summary"\s*\/?>/, '<meta name="twitter:card" content="summary_large_image" />');
   }
   // 结构化数据：爬虫与分享平台都读得懂「这是一篇关于某本书的笔记 / 一份书单」。
+  if (seo.feed) {
+    out = out.replace('</head>', `    <link rel="alternate" type="application/rss+xml" title="${esc(seo.feed.title)}（RSS）" href="${esc(seo.feed.rss)}" />\n    <link rel="alternate" type="application/feed+json" title="${esc(seo.feed.title)}（JSON Feed）" href="${esc(seo.feed.json)}" />\n  </head>`);
+  }
   if (seo.jsonLd) {
     out = out.replace('</head>', `    <script type="application/ld+json">${JSON.stringify(seo.jsonLd)}</script>\n  </head>`);
   }

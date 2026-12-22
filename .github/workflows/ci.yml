@@ -63,6 +63,9 @@ jobs:
       - name: 构建体积门禁
         run: npm run budget:check
 
+      - name: 分享卡片与发现层标签核对
+        run: npm run seo:check
+
       - name: 媒体体积预算
         run: npm run media:budget
 

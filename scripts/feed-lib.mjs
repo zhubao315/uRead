@@ -40,7 +40,15 @@ export function latestFeedNotes(notes, limit = FEED_NOTE_LIMIT) {
     .slice(0, limit);
 }
 
-export function buildRssFeed({ site, notes, limit = FEED_NOTE_LIMIT }) {
+export function buildRssFeed({
+  site,
+  notes,
+  limit = FEED_NOTE_LIMIT,
+  title = 'uRead 最新读书笔记',
+  description = '个人阅读档案与知识沉淀：最新公开读书笔记',
+  homeUrl = site,
+  feedUrl = `${site}rss.xml`,
+}) {
   const items = latestFeedNotes(notes, limit);
   const lastBuildDate = items.map((note) => rfc822(note.updated)).find(Boolean) ?? '';
   const itemXml = items.map((note) => {
@@ -57,25 +65,33 @@ export function buildRssFeed({ site, notes, limit = FEED_NOTE_LIMIT }) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>uRead 最新读书笔记</title>
-  <link>${site}</link>
-  <description>个人阅读档案与知识沉淀：最新公开读书笔记</description>
+  <title>${esc(title)}</title>
+  <link>${homeUrl}</link>
+  <description>${esc(description)}</description>
   <language>zh-CN</language>${lastBuildDate ? `\n  <lastBuildDate>${lastBuildDate}</lastBuildDate>` : ''}
-  <atom:link href="${site}rss.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="${feedUrl}" rel="self" type="application/rss+xml"/>
 ${itemXml}
 </channel>
 </rss>
 `;
 }
 
-export function buildJsonFeed({ site, notes, limit = FEED_NOTE_LIMIT }) {
+export function buildJsonFeed({
+  site,
+  notes,
+  limit = FEED_NOTE_LIMIT,
+  title = 'uRead 最新读书笔记',
+  description = '个人阅读档案与知识沉淀：最新公开读书笔记',
+  homeUrl = site,
+  feedUrl = `${site}feed.json`,
+}) {
   const items = latestFeedNotes(notes, limit);
   return `${JSON.stringify({
     version: 'https://jsonfeed.org/version/1.1',
-    title: 'uRead 最新读书笔记',
-    home_page_url: site,
-    feed_url: `${site}feed.json`,
-    description: '个人阅读档案与知识沉淀：最新公开读书笔记',
+    title,
+    home_page_url: homeUrl,
+    feed_url: feedUrl,
+    description,
     language: 'zh-CN',
     items: items.map((note) => ({
       id: `${site}${notePath(note)}`,
@@ -86,4 +102,19 @@ export function buildJsonFeed({ site, notes, limit = FEED_NOTE_LIMIT }) {
       ...(note.tags?.length ? { tags: note.tags } : {}),
     })),
   }, null, 2)}\n`;
+}
+
+/**
+ * 某个主题/书单里被引用到的笔记（去重，保持首次出现顺序）。
+ * 书单条目以 note_slug 为权威关联；note_id 只在 slug 缺失时兜底。
+ */
+export function collectionFeedNotes(notes, collection) {
+  const bySlug = new Map(notes.map((note) => [note.slug, note]));
+  const byId = new Map(notes.filter((note) => note.note_id).map((note) => [note.note_id, note]));
+  const picked = new Map();
+  for (const book of collection.books ?? []) {
+    const note = (book.note_slug && bySlug.get(book.note_slug)) || (book.note_id && byId.get(book.note_id));
+    if (note) picked.set(note.slug, note);
+  }
+  return [...picked.values()];
 }
