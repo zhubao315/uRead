@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### PWA 更新流程体验（0.58.0 · 2026-12-22）
+- 更新提示此前只是「刷新」：等待中的 worker 没激活，刷新后仍是旧外壳。现在「立即更新」先向等待中的 worker 发 `SKIP_WAITING`，收到 `controllerchange` 才刷新；且**只有用户点过更新才会刷新**——首次安装的 `clients.claim()` 同样触发 `controllerchange`，实测会把页面直接刷掉（e2e 里表现为 axe 采样中途 «Execution context was destroyed»）。
+- Service Worker 不再在 install 里自动 `skipWaiting`：新外壳先等待，由用户决定切换时机，避免正在阅读的标签页被换成新旧混合资源；新增 `message` 监听处理 `SKIP_WAITING`。
+- 提示可「稍后」收起；打开页面与回到前台时主动 `registration.update()` 查新版本。
+- 新增离线/恢复提示：离线时说明「已缓存的页面仍可打开」（与离线外壳的真实能力一致），恢复联网后确认一句，4 秒自动消失。
+- +7 用例（更新流程 4：首次安装不提示、SKIP_WAITING 后 controllerchange 才刷新且 claim 不刷新、updatefound 安装完成才提示、稍后收起；离线提示 2；SW 策略 1：install 不自动 skipWaiting），基线 423 → 430，双环境实测（429+1 / 418+12）。
+
 ### 覆盖率补齐（0.57.0 · 2026-12-22）
 - 覆盖率门禁一直只报不追：分支 68.6% 是最弱环节。本批对两个最弱模块做定向补测（18 个新用例）：
   - `src/data/db.ts`（46% 分支）：IndexedDB 不可用、打开被占用（blocked）、打开超时后**下一次调用必须能重试**、迟到成功的连接必须关闭、无 error 时的默认错误、closeDatabase、迁移幂等（已存在的 store 不重建、索引照常补）。

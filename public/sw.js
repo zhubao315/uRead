@@ -64,9 +64,13 @@ async function putBounded(cacheName, request, response, maxEntries) {
 }
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(SHELL_CACHE).then((cache) => cache.addAll([...SHELL, ...PRECACHE])).then(() => self.skipWaiting()),
-  );
+  // 不自动 skipWaiting：新外壳先等待，由页面上的「立即更新」提示决定何时切换，
+  // 避免正在阅读的标签页被换成新旧混合的资源。
+  event.waitUntil(caches.open(SHELL_CACHE).then((cache) => cache.addAll([...SHELL, ...PRECACHE])));
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {

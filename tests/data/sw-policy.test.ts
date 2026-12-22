@@ -55,4 +55,12 @@ describe('Service Worker 缓存策略', () => {
     expect(sw).toContain("key.startsWith('uread-') && !ALL_CACHES.includes(key)");
     expect(sw).toMatch(/const SHELL_CACHE = 'uread-shell-v\d+'/);
   });
+
+  it('新外壳不自动接管：install 不 skipWaiting，由页面的更新提示发消息激活', () => {
+    // 自动 skipWaiting 会把正在阅读的页面换成新旧混合资源；现在等用户点「立即更新」。
+    const install = sw.slice(sw.indexOf("addEventListener('install'"), sw.indexOf("addEventListener('message'"));
+    expect(install).not.toContain('self.skipWaiting()');
+    expect(sw).toContain("event.data?.type === 'SKIP_WAITING'");
+    expect(sw).toContain('self.skipWaiting()');
+  });
 });
