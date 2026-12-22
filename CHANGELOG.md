@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### 媒体资产优化（0.55.0 · 2026-12-22）
+- `public/media` 有 209 MiB、1888 个文件（1835 张 JPG，最大 1436×1833），而界面里封面最大只显示 ~200px。新增 `scripts/media-optimizer.mjs`（纯计划函数 + ImageMagick 执行）：长边 >800 的图缩到 800、去元数据、JPEG q82 / WebP q80 重压；**文件名与扩展名不变**（多份 manifest 按路径引用，永久地址纪律优先于格式转换），所以所有引用零改动。
+- 一次执行：990 张超尺寸，989 张实际变小（1 张重压后反而更大，保留原图），**204.3 → 107.1 MiB（省 97.2 MiB，−48%）**；重复运行幂等（长边达标即不再编码）。
+- 新增体积预算门禁 `media:budget`（总 ≤110 MiB、单文件 ≤260 KiB）并接入 CI；超标提示运行 `npm run media:optimize`。
+- 验证：页面封面 naturalWidth 全部 ≤800 且正常加载；全量构建、单测、e2e、文档站、电子书分发门禁通过。
+- +3 用例（尺寸计划幂等、预算违规矩阵、真实媒体在预算内），基线 395 → 398，双环境实测（397+1 / 386+12）。
+
 ### 依赖维护（0.54.0 · 2026-12-22）
 - 清掉积压的 6 个 Dependabot 升级：`@types/node` 26.6.12、`postcss` 8.5.35、`autoprefixer` 10.7.1、`vitest` 5.1.2、`@vitest/coverage-v8` 5.1.2（与 vitest 同步），`actions/upload-pages-artifact` v3 → v4。
 - `npm audit fix` 修掉开发依赖里的 2 个漏洞（minimatch 经 typescript-eslint，含 1 个 critical）：`npm audit` 现在 **0 vulnerabilities**（生产依赖此前已是 0）。
