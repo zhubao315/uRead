@@ -1,6 +1,6 @@
 {
   "name": "uread",
-  "version": "0.54.0",
+  "version": "0.55.0",
   "description": "uRead · 本地优先的个人深度阅读与结构化笔记工作台",
   "private": true,
   "type": "module",
@@ -48,6 +48,8 @@
     "media:audit": "node scripts/media-audit.mjs",
     "media:validate": "node scripts/media-validate.mjs",
     "media:build": "node scripts/media-build.mjs",
+    "media:optimize": "node scripts/media-optimizer.mjs --write",
+    "media:budget": "node scripts/media-optimizer.mjs --check",
     "booklist-art:audit": "node scripts/booklist-art.mjs --audit",
     "booklist-art:generate": "node scripts/booklist-art.mjs --generate",
     "booklist-art:status": "node scripts/booklist-art.mjs --status",
