@@ -162,6 +162,7 @@ select { background-color: var(--theme-surface); color: var(--theme-text); }
 .text-amber-800 { color: light-dark(#92400e, #fcd34d) !important; }
 .text-amber-900 { color: light-dark(#78350f, #fcd34d) !important; }
 .text-emerald-700 { color: light-dark(#047857, #6ee7b7) !important; }
+.text-emerald-800 { color: light-dark(#065f46, #6ee7b7) !important; }
 .text-green-700 { color: light-dark(#15803d, #86efac) !important; }
 .text-red-600 { color: light-dark(#dc2626, #fca5a5) !important; }
 .text-gold,
@@ -239,6 +240,7 @@ select { background-color: var(--theme-surface); color: var(--theme-text); }
 [data-reading-theme] .border-brand { border-color: var(--note-accent) !important; }
 /* 语义色同理：跟随纸张的正/警示色，而不是系统暗色的亮色档。 */
 [data-reading-theme] .text-emerald-700,
+[data-reading-theme] .text-emerald-800,
 [data-reading-theme] .text-green-700 { color: var(--note-positive) !important; }
 [data-reading-theme] .text-amber-700,
 [data-reading-theme] .text-amber-800 { color: var(--note-warning) !important; }
