@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 依赖维护（0.54.0 · 2026-12-22）
+- 清掉积压的 6 个 Dependabot 升级：`@types/node` 26.6.12、`postcss` 8.5.35、`autoprefixer` 10.7.1、`vitest` 5.1.2、`@vitest/coverage-v8` 5.1.2（与 vitest 同步），`actions/upload-pages-artifact` v3 → v4。
+- `npm audit fix` 修掉开发依赖里的 2 个漏洞（minimatch 经 typescript-eslint，含 1 个 critical）：`npm audit` 现在 **0 vulnerabilities**（生产依赖此前已是 0）。
+- 升级后全量复跑：单测 395（394+1 / 383+12 双环境）、e2e 79 passed、build、docs 站自检、电子书分发门禁全部通过。
+
 ### 测试稳定性修复（0.53.1 · 2026-12-22）
 - 0.51.0 新增的阅读器进度 e2e 在 CI 偶发失败：`lastLocation` 会先以 `fraction: null` 落盘，测试读到了中间值。现在等待「fraction 是数字且 > 0.01」再断言，刷新恢复后同样等待有效位置；`--repeat-each=3` 实测 12/12 通过。
 
