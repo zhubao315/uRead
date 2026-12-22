@@ -6,7 +6,7 @@
 
 让读过的书，留下值得反复阅读的内容。
 
-[![version](https://img.shields.io/badge/version-0.51.0-2457A6?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.52.0-2457A6?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-C58B42?style=flat-square)](LICENSE)
 [![site](https://img.shields.io/badge/site-GitHub%20Pages-17243A?style=flat-square)](https://zhubao315.github.io/uRead/)
 [![tests](https://img.shields.io/badge/tests-242%20passed%20%C2%B7%2012%20skipped-2E7D5B?style=flat-square)](#7-质量与门禁)
@@ -46,7 +46,7 @@ uRead 有两块彼此独立、共用同一个站点的产品：
 | 密钥 | 不含任何 token | 不含任何 token |
 | 适合 | 分享给别人的阅读档案 | 自己的资料、笔记、卡片与阅读记录 |
 
-> **当前版本：0.51.0**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
+> **当前版本：0.52.0**（变更记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
 
 **真实内容基线**（来自当前构建产物，不是规划数字）：
 
@@ -259,7 +259,7 @@ APPROVE=1 npm run publish:approve  # 人工确认后更新批准基线
 
 ## 7. 质量与门禁
 
-单元测试：**npm test 报 388 passed / 1 跳过，共 389 个用例**（57 个测试文件，含软删除与回收站 5 项）。其中契约核对组依赖工作区共享契约文件（`../schemas/KnowledgeAsset.py`）：上述数字是**本工作区（有契约文件）的实测**；无契约文件的环境改为枚举一致组（12 项）跳过、显式提示组执行，那种环境下报 **377 passed / 12 跳过，共 389 个用例**（两组数字的 passed + skipped 都等于总数，总数不变——跳过不等于消失，由 `tests/data/ui-invariants.test.ts` 验算）。
+单元测试：**npm test 报 394 passed / 1 跳过，共 395 个用例**（58 个测试文件，含软删除与回收站 5 项）。其中契约核对组依赖工作区共享契约文件（`../schemas/KnowledgeAsset.py`）：上述数字是**本工作区（有契约文件）的实测**；无契约文件的环境改为枚举一致组（12 项）跳过、显式提示组执行，那种环境下报 **383 passed / 12 跳过，共 395 个用例**（两组数字的 passed + skipped 都等于总数，总数不变——跳过不等于消失，由 `tests/data/ui-invariants.test.ts` 验算）。
 
 ```bash
 npm run typecheck        # tsc --noEmit
