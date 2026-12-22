@@ -23,7 +23,7 @@ uRead 是**本地优先的阅读与知识工作台**：个人数据只进浏览�
 <!-- STATUS:FACTS -->
 | 口径 | 真实值 | 复核命令 |
 | --- | --- | --- |
-| 版本 | 0.53.1 | `node -p "require('./package.json').version"` |
+| 版本 | 0.54.0 | `node -p "require('./package.json').version"` |
 | 公开笔记 | 1911 篇 / 0 篇匹配音频 | `cat public/notes/manifest.json` |
 | 公开栏目 | 10 主题 / 41 书单 | `cat public/lists/manifest.json` |
 | 书库 | 5 本（approved 0 / 遗产冻结 5） | `cat book-library/distribution-manifest.json` |
