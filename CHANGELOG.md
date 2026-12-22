@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 仓库卫生（0.60.0 · 2026-12-22）
+- e2e 交付截图此前每次都重写 `screenshots/`（13 MB 二进制），导致每次推送都有无意义的截图变更：现在默认写到 gitignored 的 `test-results/screenshots/`，只有需要更新 `docs/design/` 引用的截图时才 `UPDATE_SCREENSHOTS=1 npm run test:e2e`（CONTRIBUTING 已写明）。实测跑完 e2e 后 `screenshots/` 的 sha256 零变化。
+- 仓库历史含多年公开产物，完整克隆很重：CONTRIBUTING 增加浅克隆（`--depth 1`）与按需 `--unshallow` 的建议。自本会话起推送工具改为单提交推送（不再每个文件一个提交），从源头减少历史继续膨胀。
+- 推送工具（仓库外）把 `coverage/` 加入排除名单；补齐主题 vendor 里两个远端独有的文件，工作区与远端逐文件比对不再有内容差异。
+
 ### 发现层深化（0.59.0 · 2026-12-22）
 - **分栏目订阅**：10 个主题 + 41 份书单各生成一份 RSS 与 JSON Feed（`/themes/<id>/`、`/lists/<id>/` 下），条目是该栏目引用的笔记（note_slug 权威、note_id 兜底、去重），频道标题/说明/主页/self 地址都是栏目自己的；栏目回退页头部声明这两个 feed。
 - **分享卡片核对固化**：新增 `scripts/share-tags.mjs`（规则可单测）与 `seo:check`，在构建产物上逐页核对 3873 个页面：canonical 必须是永久地址、og:url 与 canonical 一致、og:image 绝对 https 且文件真实存在、声明大图卡片就必须有图、JSON-LD 可解析、栏目页有 feed 声明。接入 CI 与 `verify:release`。

@@ -2,6 +2,18 @@
 
 感谢你为 uRead 项目做出贡献！我们欢迎所有形式的贡献，包括新功能、bug修复、文档改进等。
 
+## 克隆与本地环境
+
+仓库历史包含多年的公开产物（电子书、封面、截图），完整克隆体积很大。日常开发请用浅克隆：
+
+```bash
+git clone --depth 1 https://github.com/zhubao315/uRead.git
+cd uRead
+npm ci
+```
+
+需要完整历史（例如排查旧提交）时再 `git fetch --unshallow`。
+
 ## 如何贡献
 
 ### 1. Fork 项目
@@ -32,6 +44,15 @@ npm run format
 ```bash
 npm run build
 ```
+
+单元测试与端到端测试：
+
+```bash
+npm test
+npm run test:e2e
+```
+
+e2e 的交付截图默认写到 gitignored 的 `test-results/screenshots/`；只有需要更新 `docs/design/` 引用的截图时才运行 `UPDATE_SCREENSHOTS=1 npm run test:e2e`，并把 `screenshots/` 的变更单独提交。
 
 ### 6. 提交更改
 ```bash

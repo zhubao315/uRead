@@ -5,7 +5,13 @@ import { fileURLToPath } from 'node:url';
 import { expect, test } from '@playwright/test';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SHOTS = path.resolve(__dirname, '../../screenshots');
+/**
+ * 默认写到 gitignored 的 test-results/：每次 e2e 都重写 13 MB 二进制会让
+ * 每次推送都产生无意义的截图变更。需要更新 docs/design 引用的交付截图时：
+ * UPDATE_SCREENSHOTS=1 npm run test:e2e
+ */
+const UPDATE = process.env.UPDATE_SCREENSHOTS === '1';
+const SHOTS = path.resolve(__dirname, UPDATE ? '../../screenshots' : '../../test-results/screenshots');
 mkdirSync(SHOTS, { recursive: true });
 
 const shot = async (page: import('@playwright/test').Page, name: string) => {
