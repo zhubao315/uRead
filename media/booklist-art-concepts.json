@@ -766,6 +766,53 @@
       "palette": "deep teal, ink blue, warm sand gold and muted ivory",
       "composition": "low horizon line in the lower third, archipelago clustered slightly right of center, generous negative space of sky and water",
       "materials": "matte paper-cut sea layers, subtle paper grain, faint metallic light on the water surface"
+    },
+    "8f85e7534d07": {
+      "theme": "2027 年度输入与输出闭环：24 本主读、24 件可验证交付",
+      "keywords": [
+        "annual reading plan",
+        "input to output",
+        "twenty-four books",
+        "deliverables",
+        "human AI collaboration"
+      ],
+      "visual_concept": "A twin-column ledger of twenty-four bound volumes balancing against twenty-four luminous delivered objects across a single calibrated horizon",
+      "motif": "two balanced rows of minimal book spines and finished artifacts",
+      "palette": "deep indigo, warm brass, off-white paper and restrained teal",
+      "composition": "books on the left column, delivered forms on the right, central axis of equilibrium, generous margin",
+      "materials": "matte board, fine brass rules, soft paper grain"
+    },
+    "c41d7f45f844": {
+      "theme": "全球家族谱系与基因溯源：姓氏、谱牒、移民史与古 DNA 的证据方法",
+      "keywords": [
+        "genealogy",
+        "surnames",
+        "archival evidence",
+        "migration history",
+        "ancient DNA",
+        "family tree"
+      ],
+      "visual_concept": "A branching genealogical tree rooted in layered archival sheets with faint genetic helix traces linking distant migrations",
+      "motif": "branching lineage lines over translucent map layers and subtle helix strands",
+      "palette": "sepia parchment, ink navy, muted oxblood and warm gold",
+      "composition": "rooted tree rising from the lower center, branches spreading upward into open space",
+      "materials": "aged vellum layers, engraved ink lines, delicate gold inlay"
+    },
+    "449dd77fde75": {
+      "theme": "全球葡萄酒知识与品鉴研究：风土、酿造、品鉴变量与产业体系",
+      "keywords": [
+        "wine",
+        "terroir",
+        "viticulture",
+        "tasting variables",
+        "cellar",
+        "global regions"
+      ],
+      "visual_concept": "A contour-map of vineyard terroir encircling a crystal tasting glass where twelve subtle sensory variables radiate outward",
+      "motif": "topographic contour lines, glass silhouette and radial tasting notes",
+      "palette": "burgundy, deep olive, amber and warm ivory",
+      "composition": "glass slightly right of center, contour regions lower left, quiet negative space above",
+      "materials": "crystal refraction, matte paper topography, subdued metallic accents"
     }
   }
 }

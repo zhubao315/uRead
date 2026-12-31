@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:55:15.124Z",
+  "generated_at": "2026-12-31T01:30:32.845Z",
   "model": "minimax-h3-image",
   "size": "2048x2048",
   "items": [
@@ -154,6 +154,82 @@
       "generated_at": "2026-11-26T09:45:38.631Z",
       "elapsed_ms": 6561,
       "bytes": 6742137
+    },
+    {
+      "id": "8f85e7534d07",
+      "kind": "booklist",
+      "title": "2027年度",
+      "description": "一句话：24 本主读 · 24 件输出——读是输入，写是交付，人机协同加工，把读到的能力落成真实、可验证的结果。",
+      "books": [
+        {
+          "name": "我的读书哲学",
+          "author": "",
+          "detail": "第一轮**人攻 AI 守**（我讲概念，AI 挑剔追问）；第二轮**AI 攻人守**（AI 高密度输出，我审判质疑）"
+        },
+        {
+          "name": "《艺术的故事》-贡布里希",
+          "author": "精读",
+          "detail": "审美长随笔（对外发布）"
+        },
+        {
+          "name": "《谈美》-朱光潜",
+          "author": "泛读",
+          "detail": "审美短评 1 篇"
+        },
+        {
+          "name": "《美学散步》-宗白华",
+          "author": "精读",
+          "detail": "美学对照长文（与谈美合写）"
+        },
+        {
+          "name": "《美的历程》-李泽厚",
+          "author": "精读",
+          "detail": "中国审美叙事随笔（对外）"
+        },
+        {
+          "name": "《阅读是一座随身携带的避难所：毛姆读书随笔》-毛姆",
+          "author": "泛读",
+          "detail": "「作家读书法」卡片 2 张"
+        },
+        {
+          "name": "《华杉读书笔记》-华杉",
+          "author": "泛读",
+          "detail": "国学重读法卡片 1 张"
+        },
+        {
+          "name": "《读书随感》-赫尔曼·黑塞",
+          "author": "泛读",
+          "detail": "读写共生宣言素材 1 篇"
+        },
+        {
+          "name": "《读书·治学·写作》-季羡林",
+          "author": "泛读",
+          "detail": "写作习惯清单 2 条"
+        },
+        {
+          "name": "《非暴力沟通》-马歇尔·卢森堡",
+          "author": "精读",
+          "detail": "关系行动 2 条 + 1 次真实对话记录"
+        }
+      ],
+      "theme": "2027 年度输入与输出闭环：24 本主读、24 件可验证交付",
+      "theme_en": "a 2027 reading cycle of twenty-four core books balanced against twenty-four verifiable outputs through human and AI collaboration",
+      "keywords": [
+        "annual reading plan",
+        "input to output",
+        "twenty-four books",
+        "deliverables",
+        "human AI collaboration"
+      ],
+      "visual_concept": "A twin-column ledger of twenty-four bound volumes balancing against twenty-four luminous delivered objects across a single calibrated horizon",
+      "image_prompt": "Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram.\nABSOLUTE REQUIREMENT: the final image must contain ZERO letters, words, numbers, characters, runes, glyphs, signatures, captions or any marks resembling writing. Express the subject only through form, space, light and material.\nVisual brief: A twin-column ledger of twenty-four bound volumes balancing against twenty-four luminous delivered objects across a single calibrated horizon.\nMain visual subject: two balanced rows of minimal book spines and finished artifacts. Keep it uninscribed, blank and unlabeled.\nComposition: books on the left column, delivered forms on the right, central axis of equilibrium, generous margin. Keep the subject inside the central 16:9 safe crop of the square canvas.\nEnvironment: a calm, self-contained conceptual space; no recognizable real-world location or existing artwork.\nArt direction: sophisticated contemporary editorial art, museum-quality visual storytelling, refined conceptual illustration, exceptional artistic composition.\nColor palette: deep indigo, warm brass, off-white paper and restrained teal. Restrained saturation, harmonious tonal range.\nLighting: deliberate directional light, soft gradients, quiet shadows, a clear hierarchy between subject and ground.\nMaterials and textures: matte board, fine brass rules, soft paper grain; tactile depth without busy ornament or written marks.\nVisual atmosphere: contemplative, intelligent, quietly ambitious.\nFormat: square 1:1 composition, high-resolution 2048x2048 artwork, visually recognizable at small thumbnail sizes. Preserve generous negative space around the subject.\nNever include text, typography, book titles, author names, map labels, street names, legends, inscriptions, runes, carved symbols, annotations, numbers, logos, watermarks, QR codes, UI elements, random glyphs, copied covers, glowing particle clutter, neon overload or visually noisy decoration.",
+      "image_path": "media/booklists/8f85e7534d07.webp",
+      "status": "pending",
+      "attempts": 0,
+      "error": "",
+      "generated_at": "",
+      "elapsed_ms": 0,
+      "bytes": 0
     },
     {
       "id": "1789d1068c78",
@@ -2400,6 +2476,160 @@
       "generated_at": "2026-11-26T09:49:27.901Z",
       "elapsed_ms": 6330,
       "bytes": 3196699
+    },
+    {
+      "id": "c41d7f45f844",
+      "kind": "booklist",
+      "title": "uRoot全球家族谱系与基因溯源书单",
+      "description": "面向 uRoot 长期知识工程的专业阅读体系：24 本核心书目 · 6 大知识板块 · 24 篇深度阅读笔记（全部已入库），覆盖姓氏学、谱牒学、宗族人类学、移民史、档案证据方法与遗传/古 DNA 科学。",
+      "books": [
+        {
+          "name": "《中国姓氏大辞典》-袁义达 邱家儒",
+          "author": "核心必读",
+          "detail": "袁义达、邱家儒"
+        },
+        {
+          "name": "《中国家谱通论》-王鹤鸣",
+          "author": "王鹤鸣",
+          "detail": "上海古籍出版社｜2010｜535 页"
+        },
+        {
+          "name": "《中国家谱总目》-上海图书馆 王鹤鸣",
+          "author": "核心工具书",
+          "detail": "上海图书馆编｜王鹤鸣主编"
+        },
+        {
+          "name": "《中国的家谱》-徐建华",
+          "author": "徐建华",
+          "detail": "百花文艺出版社｜2002｜211 页"
+        },
+        {
+          "name": "《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip",
+          "author": "Linda Yip",
+          "detail": "Linda Yip"
+        },
+        {
+          "name": "《乡土中国》-费孝通",
+          "author": "费孝通",
+          "detail": "北京大学出版社（初版 1947 年）｜1947"
+        },
+        {
+          "name": "《中国东南的宗族组织》-莫里斯·弗里德曼",
+          "author": "核心必读",
+          "detail": "莫里斯·弗里德曼（Maurice Freedman）著｜刘晓春译"
+        },
+        {
+          "name": "《Chinese Lineage and Society》-Maurice Freedman",
+          "author": "Maurice Freedman",
+          "detail": "Maurice Freedman"
+        },
+        {
+          "name": "《中国移民史》-葛剑雄",
+          "author": "核心必读",
+          "detail": "葛剑雄主编｜葛剑雄、吴松弟、曹树基著"
+        },
+        {
+          "name": "《The Chinese Diaspora》-Laurence J. C. Ma Carolyn Cartier",
+          "author": "核心必读",
+          "detail": "Laurence J. C. Ma、Carolyn Cartier 编"
+        }
+      ],
+      "theme": "全球家族谱系与基因溯源：姓氏、谱牒、移民史与古 DNA 的证据方法",
+      "theme_en": "global genealogy and genetic ancestry through surnames, archival records, migration history and ancient DNA evidence",
+      "keywords": [
+        "genealogy",
+        "surnames",
+        "archival evidence",
+        "migration history",
+        "ancient DNA",
+        "family tree"
+      ],
+      "visual_concept": "A branching genealogical tree rooted in layered archival sheets with faint genetic helix traces linking distant migrations",
+      "image_prompt": "Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram.\nABSOLUTE REQUIREMENT: the final image must contain ZERO letters, words, numbers, characters, runes, glyphs, signatures, captions or any marks resembling writing. Express the subject only through form, space, light and material.\nVisual brief: A branching genealogical tree rooted in layered archival sheets with faint genetic helix traces linking distant migrations.\nMain visual subject: branching lineage lines over translucent map layers and subtle helix strands. Keep it uninscribed, blank and unlabeled.\nComposition: rooted tree rising from the lower center, branches spreading upward into open space. Keep the subject inside the central 16:9 safe crop of the square canvas.\nEnvironment: a calm, self-contained conceptual space; no recognizable real-world location or existing artwork.\nArt direction: sophisticated contemporary editorial art, museum-quality visual storytelling, refined conceptual illustration, exceptional artistic composition.\nColor palette: sepia parchment, ink navy, muted oxblood and warm gold. Restrained saturation, harmonious tonal range.\nLighting: deliberate directional light, soft gradients, quiet shadows, a clear hierarchy between subject and ground.\nMaterials and textures: aged vellum layers, engraved ink lines, delicate gold inlay; tactile depth without busy ornament or written marks.\nVisual atmosphere: contemplative, intelligent, quietly ambitious.\nFormat: square 1:1 composition, high-resolution 2048x2048 artwork, visually recognizable at small thumbnail sizes. Preserve generous negative space around the subject.\nNever include text, typography, book titles, author names, map labels, street names, legends, inscriptions, runes, carved symbols, annotations, numbers, logos, watermarks, QR codes, UI elements, random glyphs, copied covers, glowing particle clutter, neon overload or visually noisy decoration.",
+      "image_path": "media/booklists/c41d7f45f844.webp",
+      "status": "pending",
+      "attempts": 0,
+      "error": "",
+      "generated_at": "",
+      "elapsed_ms": 0,
+      "bytes": 0
+    },
+    {
+      "id": "449dd77fde75",
+      "kind": "booklist",
+      "title": "uWine全球葡萄酒知识与品鉴研究书单",
+      "description": "面向 uWine 的专业阅读体系：25 本核心书目 · 7 个研究方向 · 25 篇精读笔记（全部已入库），用全球优秀葡萄酒著作补充、验证并深化 [[一杯酒的变量]] 的 12 Variables Framework。",
+      "books": [
+        {
+          "name": "《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas",
+          "author": "核心必读 · 专业百科",
+          "detail": "Julia Harding、Jancis Robinson、Tara Q. Thomas"
+        },
+        {
+          "name": "《The Wine Bible, 3rd Edition》-Karen MacNeil",
+          "author": "Karen MacNeil",
+          "detail": "Karen MacNeil"
+        },
+        {
+          "name": "《Wine Folly: Magnum Edition》-Madeline Puckette Justin Hammack",
+          "author": "核心必读 · 视觉化学习",
+          "detail": "Madeline Puckette、Justin Hammack"
+        },
+        {
+          "name": "《葡萄酒全书》-林裕森",
+          "author": "林裕森",
+          "detail": "中信出版社｜2010 年版及后续修订版"
+        },
+        {
+          "name": "《苏富比葡萄酒百科全书》-汤姆·史蒂文森",
+          "author": "Tom Stevenson",
+          "detail": "Tom Stevenson"
+        },
+        {
+          "name": "《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz",
+          "author": "核心必读 · 品种研究",
+          "detail": "Jancis Robinson、Julia Harding、José Vouillamoz"
+        },
+        {
+          "name": "《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊",
+          "author": "核心必读 · 产区地图",
+          "detail": "Hugh Johnson、Jancis Robinson"
+        },
+        {
+          "name": "《Viticulture, 3rd Edition》-Stephen Skelton",
+          "author": "Stephen Skelton MW",
+          "detail": "Stephen Skelton MW"
+        },
+        {
+          "name": "《Terroir and Other Myths of Winegrowing》-Mark A. Matthews",
+          "author": "重点推荐 · 批判性研究",
+          "detail": "Mark A. Matthews"
+        },
+        {
+          "name": "《Inside Bordeaux》-Jane Anson",
+          "author": "Jane Anson",
+          "detail": "Jane Anson"
+        }
+      ],
+      "theme": "全球葡萄酒知识与品鉴研究：风土、酿造、品鉴变量与产业体系",
+      "theme_en": "global wine knowledge, terroir, winemaking and structured tasting research across twelve sensory variables",
+      "keywords": [
+        "wine",
+        "terroir",
+        "viticulture",
+        "tasting variables",
+        "cellar",
+        "global regions"
+      ],
+      "visual_concept": "A contour-map of vineyard terroir encircling a crystal tasting glass where twelve subtle sensory variables radiate outward",
+      "image_prompt": "Create a premium editorial abstract artwork. This is NOT a book cover, poster, magazine cover, map or labeled diagram.\nABSOLUTE REQUIREMENT: the final image must contain ZERO letters, words, numbers, characters, runes, glyphs, signatures, captions or any marks resembling writing. Express the subject only through form, space, light and material.\nVisual brief: A contour-map of vineyard terroir encircling a crystal tasting glass where twelve subtle sensory variables radiate outward.\nMain visual subject: topographic contour lines, glass silhouette and radial tasting notes. Keep it uninscribed, blank and unlabeled.\nComposition: glass slightly right of center, contour regions lower left, quiet negative space above. Keep the subject inside the central 16:9 safe crop of the square canvas.\nEnvironment: a calm, self-contained conceptual space; no recognizable real-world location or existing artwork.\nArt direction: sophisticated contemporary editorial art, museum-quality visual storytelling, refined conceptual illustration, exceptional artistic composition.\nColor palette: burgundy, deep olive, amber and warm ivory. Restrained saturation, harmonious tonal range.\nLighting: deliberate directional light, soft gradients, quiet shadows, a clear hierarchy between subject and ground.\nMaterials and textures: crystal refraction, matte paper topography, subdued metallic accents; tactile depth without busy ornament or written marks.\nVisual atmosphere: contemplative, intelligent, quietly ambitious.\nFormat: square 1:1 composition, high-resolution 2048x2048 artwork, visually recognizable at small thumbnail sizes. Preserve generous negative space around the subject.\nNever include text, typography, book titles, author names, map labels, street names, legends, inscriptions, runes, carved symbols, annotations, numbers, logos, watermarks, QR codes, UI elements, random glyphs, copied covers, glowing particle clutter, neon overload or visually noisy decoration.",
+      "image_path": "media/booklists/449dd77fde75.webp",
+      "status": "pending",
+      "attempts": 0,
+      "error": "",
+      "generated_at": "",
+      "elapsed_ms": 0,
+      "bytes": 0
     },
     {
       "id": "c2fcf770bf5d",
