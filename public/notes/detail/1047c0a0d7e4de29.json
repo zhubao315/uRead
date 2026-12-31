@@ -1,0 +1,29 @@
+{
+  "slug": "B5-科技科普__《Human Evolutionary Genetics》-Mark Jobling 等",
+  "note_id": "n-9dc79f2f26145e1a",
+  "title": "《Human Evolutionary Genetics》-Mark Jobling 等",
+  "author": "Mark Jobling、Edward Hollox、Matthew Hurles、Toomas Kivisild、Chris Tyler-Smith",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Human Evolutionary Genetics, Second Edition"
+  ],
+  "body": "\n# 《Human Evolutionary Genetics》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Human Evolutionary Genetics》（原书：Human Evolutionary Genetics, Second Edition）\n- **著者/编者**：Mark Jobling、Edward Hollox、Matthew Hurles、Toomas Kivisild、Chris Tyler-Smith\n- **出版**：Garland Science｜2013 第二版｜650 页\n- **ISBN**：9780815341482\n- **推荐等级**：专业进阶 · 学术教材｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：人类进化遗传学系统教材，奠定遗传变异、单倍群与群体遗传结构理论基础，是 DNA 模块科学审核的底层参照。\n\n## 2. 作者、语境与写作动机\n\nMark Jobling、Edward Hollox、Matthew Hurles、Toomas Kivisild、Chris Tyler-Smith 著，Garland Science 2013 年第二版，650 页，ISBN 9780815341482。作者团队涵盖人类遗传学、Y 染色体与线粒体研究、群体基因组学等领域。本书是本书单中理论密度最高的教材，系统处理变异产生机制、中性理论、连锁与重组、单倍型与单倍群、群体结构以及人类演化分析框架。\n\n## 3. 论证结构与内容骨架\n\n1. **变异机制**：讲解突变、重组、连锁不平衡与遗传标记的产生和传播规律。\n2. **性别特异遗传系统**：专题处理 Y 染色体与线粒体的遗传方式、单倍群树构建与命名逻辑。\n3. **群体遗传学**：介绍遗传漂变、基因流、选择、瓶颈与群体结构推断方法。\n4. **演化与人群史**：把上述工具用于人类迁徙、分化与混合问题的定量分析。\n\n## 4. 核心观点拆解\n\n1. **单倍群树是假设驱动的谱系结构**：Y/mtDNA 树由定义性 SNP 与样本构建，节点会随新样本与测序深度修订；任何静态树都必须版本化。\n2. **遗传变异的频率变化常由随机过程主导**：漂变与瓶颈可在无选择压力下显著改变群体频率，不能把 frequency 差异直接解释为适应性或身份差异。\n3. **重组决定常染色体的信息衰减速度**：常染色体每代重组使远端片段迅速碎裂，因此近亲匹配灵敏、远祖定位困难。\n4. **方法先于结论**：理解样本量、ascertainment bias（发现样本偏误）与统计模型，比记住某个群体结论更重要。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| 单倍群（Haplogroup） | 由一组共同 SNP 定义的单倍型分支，常用于 Y 与线粒体谱系分层。 |\n| 连锁不平衡（LD） | 相邻位点非随机共同遗传的现象，是关联定位与片段推断的基础。 |\n| 遗传漂变 / 瓶颈 | 随机抽样与群体规模骤减导致的等位基因频率改变。 |\n| Ascertainment 偏误 | 因初始发现样本偏向特定人群而造成的变异频率与树结构系统性偏差。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `YTreeNode 与单倍群模型` | 以「定义性 SNP + 数据源 + 版本 + 时间戳 + 许可」建模节点，支持树版本比对与回溯。 |\n| `科学审核基线` | DNA 与人群历史内容上线前按本书概念做术语与推理审查，禁止把单倍群直接等同于民族或姓氏。 |\n| `统计表达规范` | 所有频率、分化时间与混合比例必须带估计方法、置信区间与来源论文。 |\n| `数据模型约束` | 区分 Y / mtDNA / 常染色体的遗传路径与信息衰减特性，避免用同一套匹配逻辑处理不同数据类型。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 出版于 2013 年，应作为基础教材使用，不能代替当前单倍群树与最新古 DNA 论文。\n- 教材面向研究生与研究者，面向普通用户须经 [[《A Brief History of Everyone Who Ever Lived》-Adam Rutherford]] 式的科普转译。\n- 侧重群体与机制层面，不提供商业 DNA 平台的匹配算法或家谱证明流程。\n\n## 8. 精读后的可执行清单\n\n1. 为任何 Y 树或单倍群数据建立版本号、出处、许可与生效日期，禁止静态硬编码。\n2. 审核遗传类内容时逐项检查：数据类型是否答对问题、是否混淆群体与个体、是否遗漏统计不确定性。\n3. 引用人数、年代或混合比例时回溯原始论文，标注发表年份与样本限制。\n4. 把本书作为团队内部遗传学培训与术语表的权威基线。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《Who We Are and How We Got Here》-David Reich]]\n- 延伸对照：[[《A Brief History of Everyone Who Ever Lived》-Adam Rutherford]]\n- 延伸对照：[[《The Complete Guide to FamilyTreeDNA》-Roberta Estes]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《Human Evolutionary Genetics》-Mark Jobling 等.md",
+    "sha": "a142c6f39131e58342f20d4974246233c6ed045d",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AHuman%20Evolutionary%20Genetics%E3%80%8B-Mark%20Jobling%20%E7%AD%89.md"
+  },
+  "content_hash": "1047c0a0d7e4de29",
+  "audio": false
+}

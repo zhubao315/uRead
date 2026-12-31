@@ -1,0 +1,30 @@
+{
+  "slug": "B2-实用技能__《The Researcher's Guide to American Genealogy》-Val D. Greenwood",
+  "note_id": "n-0a35694d4750f4b8",
+  "title": "《The Researcher's Guide to American Genealogy》-Val D. Greenwood",
+  "author": "Val D. Greenwood",
+  "category": "B2-实用技能",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/技能",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/历史地理",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "The Researcher's Guide to American Genealogy, 4th Edition"
+  ],
+  "body": "\n# 《The Researcher's Guide to American Genealogy》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《The Researcher's Guide to American Genealogy》（原书：The Researcher's Guide to American Genealogy, 4th Edition）\n- **著者/编者**：Val D. Greenwood\n- **出版**：Genealogical Publishing Company｜2017 第四版｜778 页\n- **ISBN**：9780806320663\n- **推荐等级**：重点参考｜**分类归属**：B2（∑ B2-实用技能）\n- **一句话定位**：美国家谱研究综合指南，系统梳理人口普查、移民、民事登记、土地与地方档案的检索价值与局限。\n\n## 2. 作者、语境与写作动机\n\nVal D. Greenwood 著，Genealogical Publishing Company 2017 年第四版，778 页。它是美国家谱研究的资源型手册，按记录类型与历史时期介绍各类档案的生成机制、覆盖范围、可检索字段与常见陷阱。对服务海外华人寻根的 uRoot 而言，它提供的是「美国档案地形图」，但不可直接套用到中国档案环境。\n\n## 3. 论证结构与内容骨架\n\n1. **记录类型学**：逐一讲解人口普查、生命登记、移民归化、土地、税务、遗嘱、墓志与报刊等来源。\n2. **年代与辖区**：说明联邦与各州档案的制度差异、记录起始年代及隐私封存期。\n3. **检索策略**：给出从已知信息反查记录、再以记录扩展线索的循环式研究流程。\n4. **数字资源**：梳理在线数据库与原始档案之间的对应关系及转录误差风险。\n\n## 4. 核心观点拆解\n\n1. **先理解记录为何产生，再检索它**：人口普查按户主登记、土地记录按地块登记、归化按法院登记；不知道生成机制就会误判「查不到」的含义。\n2. **负面结果也是证据**：某年某地查无此人，须结合该年登记范围、姓名拼写与辖区边界，才能推断为线索而非结论。\n3. **在线索引不等于原始记录**：索引存在误读与漏收，关键字段（年龄、出生地、亲属关系）须回看扫描原件。\n4. **美国经验需本地化**：户籍、宗族与档案制度中美差异巨大，美国的登记逻辑不能直接移植到中国地方档案。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| 人口普查记录 | 按固定周期生成的住户级快照，是重建家庭结构与迁徙年代的主干来源。 |\n| 民事登记（Vital Records） | 出生、婚姻与死亡登记，提供亲缘关系的直接文书证据，受州法与隐私期约束。 |\n| 归化 / 入境记录 | 移民身份转换文件，常保留原姓名、原籍与抵美信息。 |\n| 辖区变化 | 县、镇、Enumerator District 等边界随年代变动，检索须按当时辖区而非今地图。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `美国档案资源表` | 按记录类型 × 年代 × 州/县建立入口、覆盖年度与字段说明的结构化索引。 |\n| `搜索策略模板` | 把「已知锚点 → 反查记录 → 新线索 → 再检索」固化为迭代工作流。 |\n| `索引与原件分层` | 所有由在线索引提取的字段默认标为 `index_only`，复核影像后才升级。 |\n| `跨国方法适配` | 单独维护中国档案映射表，避免把美国记录类型硬套到中国文献。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 聚焦美国，对加拿大、澳大利亚、东南亚及中国大陆档案制度不适用。\n- 2017 第四版，在线数据库与隐私法规持续变化，具体入口与开放年限须实时核验。\n- 是资源指南而非身份证明教程，论证方法须回到 [[《Mastering Genealogical Proof》-Thomas W. Jones]]。\n\n## 8. 精读后的可执行清单\n\n1. 先按目标人物的年代与居住州县，列出当时存在的记录类型与起始年份。\n2. 用人口普查锁定家庭结构，再用民事登记与移民/归化记录补证具体关系。\n3. 所有在线索引命中均回查原件影像，核对年龄、出生地与拼写。\n4. 将「查无记录」连同检索范围写入研究日志，避免把检索空白误读为事实。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B2-实用技能]]\n- 延伸对照：[[《The Chinese in America》-Iris Chang]]\n- 延伸对照：[[《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip]]\n- 延伸对照：[[《Evidence Explained》-Elizabeth Shown Mills]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B2-实用技能]]*\n",
+  "source_ref": {
+    "path": "B2-实用技能/《The Researcher's Guide to American Genealogy》-Val D. Greenwood.md",
+    "sha": "73a5ce6f5bb6a55bdc0b5af949011c25914b413d",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B2-%E5%AE%9E%E7%94%A8%E6%8A%80%E8%83%BD/%E3%80%8AThe%20Researcher's%20Guide%20to%20American%20Genealogy%E3%80%8B-Val%20D.%20Greenwood.md"
+  },
+  "content_hash": "a1cf8e89a8ccf041",
+  "audio": false
+}

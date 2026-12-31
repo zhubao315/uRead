@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-21T09:55:14.269Z",
+  "generated_at": "2026-12-31T01:30:32.203Z",
   "source": "real public artifacts + local caches, never hardcoded",
   "counts": {
-    "notes": 1911,
-    "notes_with_source_path": 1911,
+    "notes": 1953,
+    "notes_with_source_path": 1953,
     "notes_with_audio": 0,
     "themes": 10,
-    "booklists": 41,
-    "lists_total": 51,
-    "booklist_items": 902,
-    "resolved_book_links": 782,
-    "unresolved_book_links": 120,
-    "raw_book_entries": 807,
-    "duplicate_book_candidates": 58,
+    "booklists": 44,
+    "lists_total": 54,
+    "booklist_items": 983,
+    "resolved_book_links": 852,
+    "unresolved_book_links": 131,
+    "raw_book_entries": 888,
+    "duplicate_book_candidates": 65,
     "library_books": 5,
     "audio_files": 0
   },
   "manifests": {
-    "notes": "d012eb0f94d550cc",
-    "lists": "8b4ee37220ac4ace"
+    "notes": "6b78dfca029941c6",
+    "lists": "68aeb8a41c2a0cf7"
   },
   "hashes": {
     "notes": [
@@ -2213,9 +2213,9 @@
         "path": "B1-文学虚构/《在细雨中呼喊》-余华.md"
       },
       {
-        "id": "B1-文学虚构__《造彩虹的人》-未知",
+        "id": "B1-文学虚构__《造彩虹的人》-东野圭吾",
         "hash": "0ef150831f45a12e",
-        "path": "B1-文学虚构/《造彩虹的人》-未知.md"
+        "path": "B1-文学虚构/《造彩虹的人》-东野圭吾.md"
       },
       {
         "id": "B1-文学虚构__《摘星》-林笛儿",
@@ -2414,7 +2414,7 @@
       },
       {
         "id": "B1-文学虚构__∑ B1-文学虚构",
-        "hash": "9c0c526d0c15dd98",
+        "hash": "a97565e1c5715f1a",
         "path": "B1-文学虚构/∑ B1-文学虚构.md"
       },
       {
@@ -2739,7 +2739,7 @@
       },
       {
         "id": "B2-实用技能__《酒食圣经》-凯伦·佩吉、安德鲁·唐纳柏格",
-        "hash": "b2450e33167cdd45",
+        "hash": "a3c84c3c926fdaf3",
         "path": "B2-实用技能/《酒食圣经》-凯伦·佩吉、安德鲁·唐纳柏格.md"
       },
       {
@@ -2853,6 +2853,11 @@
         "path": "B2-实用技能/《耐力：无伤、燃脂、轻松的MAF训练法》-菲利普·马费通.md"
       },
       {
+        "id": "B2-实用技能__《男人持续力：石原结实的男人强壮修炼术》-石原结实",
+        "hash": "772f075983b54204",
+        "path": "B2-实用技能/《男人持续力：石原结实的男人强壮修炼术》-石原结实.md"
+      },
+      {
         "id": "B2-实用技能__《男性的盆底：性功能与控尿恢复训练指南》-克雷格·贝里",
         "hash": "a4c6a4e24079c5e4",
         "path": "B2-实用技能/《男性的盆底：性功能与控尿恢复训练指南》-克雷格·贝里.md"
@@ -2963,8 +2968,13 @@
         "path": "B2-实用技能/《葡萄酒品尝：技巧与实践》-迈克尔·布罗德本特.md"
       },
       {
+        "id": "B2-实用技能__《葡萄酒品尝学（第二版）》-李华等",
+        "hash": "917066ab019e3f7b",
+        "path": "B2-实用技能/《葡萄酒品尝学（第二版）》-李华等.md"
+      },
+      {
         "id": "B2-实用技能__《葡萄酒全书》-林裕森",
-        "hash": "958c580c40688216",
+        "hash": "3309bb3d92d4c940",
         "path": "B2-实用技能/《葡萄酒全书》-林裕森.md"
       },
       {
@@ -3493,9 +3503,29 @@
         "path": "B2-实用技能/《ERP原理·设计·实施》-罗鸿.md"
       },
       {
+        "id": "B2-实用技能__《Evidence Explained》-Elizabeth Shown Mills",
+        "hash": "c7ef3f0a83590150",
+        "path": "B2-实用技能/《Evidence Explained》-Elizabeth Shown Mills.md"
+      },
+      {
+        "id": "B2-实用技能__《Flawless》-Jamie Goode",
+        "hash": "44f6accefa8e4f58",
+        "path": "B2-实用技能/《Flawless》-Jamie Goode.md"
+      },
+      {
         "id": "B2-实用技能__《Flink入门与实战》-徐葳",
         "hash": "ba5ec89160883a0b",
         "path": "B2-实用技能/《Flink入门与实战》-徐葳.md"
+      },
+      {
+        "id": "B2-实用技能__《Genealogy Standards》-Board for Certification of Genealogists",
+        "hash": "01a1ff1b2e6d53ab",
+        "path": "B2-实用技能/《Genealogy Standards》-Board for Certification of Genealogists.md"
+      },
+      {
+        "id": "B2-实用技能__《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip",
+        "hash": "6028b928f9f41ae7",
+        "path": "B2-实用技能/《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip.md"
       },
       {
         "id": "B2-实用技能__《Google工作整理术》-道格拉斯·梅里尔 詹姆斯·马丁",
@@ -3513,6 +3543,11 @@
         "path": "B2-实用技能/《Kali Linux高级渗透测试》-维杰·库马尔·维卢 罗伯特·贝格斯.md"
       },
       {
+        "id": "B2-实用技能__《Mastering Genealogical Proof》-Thomas W. Jones",
+        "hash": "9a543a94c9a06213",
+        "path": "B2-实用技能/《Mastering Genealogical Proof》-Thomas W. Jones.md"
+      },
+      {
         "id": "B2-实用技能__《Odoo快速入门与实战：Python开发ERP指南》-刘金亮",
         "hash": "79ba7388973bdc5c",
         "path": "B2-实用技能/《Odoo快速入门与实战：Python开发ERP指南》-刘金亮.md"
@@ -3521,6 +3556,11 @@
         "id": "B2-实用技能__《PostgreSQL修炼之道：从小工到专家》-唐成",
         "hash": "ebaeb43505d3c909",
         "path": "B2-实用技能/《PostgreSQL修炼之道：从小工到专家》-唐成.md"
+      },
+      {
+        "id": "B2-实用技能__《Professional Genealogy》-Elizabeth Shown Mills",
+        "hash": "64dce9551af02443",
+        "path": "B2-实用技能/《Professional Genealogy》-Elizabeth Shown Mills.md"
       },
       {
         "id": "B2-实用技能__《Prometheus监控实战》-詹姆斯·特恩布尔",
@@ -3553,8 +3593,23 @@
         "path": "B2-实用技能/《Spring Cloud、Nginx高并发核心编程》-尼恩.md"
       },
       {
+        "id": "B2-实用技能__《The Researcher's Guide to American Genealogy》-Val D. Greenwood",
+        "hash": "a1cf8e89a8ccf041",
+        "path": "B2-实用技能/《The Researcher's Guide to American Genealogy》-Val D. Greenwood.md"
+      },
+      {
+        "id": "B2-实用技能__《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay",
+        "hash": "be834e8496a5e2e7",
+        "path": "B2-实用技能/《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay.md"
+      },
+      {
+        "id": "B2-实用技能__《The Wine Bible, 3rd Edition》-Karen MacNeil",
+        "hash": "5637da91a56f3719",
+        "path": "B2-实用技能/《The Wine Bible, 3rd Edition》-Karen MacNeil.md"
+      },
+      {
         "id": "B2-实用技能__∑ B2-实用技能",
-        "hash": "75af832734becc1e",
+        "hash": "6f095ca0faa2b715",
         "path": "B2-实用技能/∑ B2-实用技能.md"
       },
       {
@@ -5024,7 +5079,7 @@
       },
       {
         "id": "B3-认知成长__《AI时代，如何真正学会》-朱宝",
-        "hash": "d248bafc97262d20",
+        "hash": "1b466ed73a146a16",
         "path": "B3-认知成长/《AI时代，如何真正学会》-朱宝.md"
       },
       {
@@ -5039,7 +5094,7 @@
       },
       {
         "id": "B3-认知成长__∑ B3-认知成长",
-        "hash": "53d343b3e0e35a8b",
+        "hash": "ba44da4e069fc22b",
         "path": "B3-认知成长/∑ B3-认知成长.md"
       },
       {
@@ -5974,7 +6029,7 @@
       },
       {
         "id": "B4-历史社科__《乡土中国》-费孝通",
-        "hash": "168f6ee284e8fce1",
+        "hash": "77bed2f9d03b9ed1",
         "path": "B4-历史社科/《乡土中国》-费孝通.md"
       },
       {
@@ -6118,6 +6173,16 @@
         "path": "B4-历史社科/《中国，少了一味药》-慕容雪村.md"
       },
       {
+        "id": "B4-历史社科__《中国的家谱》-徐建华",
+        "hash": "e179659f532a6a73",
+        "path": "B4-历史社科/《中国的家谱》-徐建华.md"
+      },
+      {
+        "id": "B4-历史社科__《中国东南的宗族组织》-莫里斯·弗里德曼",
+        "hash": "fa531051a852188a",
+        "path": "B4-历史社科/《中国东南的宗族组织》-莫里斯·弗里德曼.md"
+      },
+      {
         "id": "B4-历史社科__《中国共产党章程》-法律出版社",
         "hash": "e30aeec1e1ac42e1",
         "path": "B4-历史社科/《中国共产党章程》-法律出版社.md"
@@ -6126,6 +6191,16 @@
         "id": "B4-历史社科__《中国古建筑物语》-张克群",
         "hash": "78e6eff25d5032c8",
         "path": "B4-历史社科/《中国古建筑物语》-张克群.md"
+      },
+      {
+        "id": "B4-历史社科__《中国家谱通论》-王鹤鸣",
+        "hash": "0453659ed3ea5582",
+        "path": "B4-历史社科/《中国家谱通论》-王鹤鸣.md"
+      },
+      {
+        "id": "B4-历史社科__《中国家谱总目》-上海图书馆 王鹤鸣",
+        "hash": "335d9468312dc1a2",
+        "path": "B4-历史社科/《中国家谱总目》-上海图书馆 王鹤鸣.md"
       },
       {
         "id": "B4-历史社科__《中国历代政治得失》-钱穆",
@@ -6146,6 +6221,16 @@
         "id": "B4-历史社科__《中国文明基础性》-梁启超等",
         "hash": "030ab0fe1a0c9278",
         "path": "B4-历史社科/《中国文明基础性》-梁启超等.md"
+      },
+      {
+        "id": "B4-历史社科__《中国姓氏大辞典》-袁义达 邱家儒",
+        "hash": "9267b2bdfeecf092",
+        "path": "B4-历史社科/《中国姓氏大辞典》-袁义达 邱家儒.md"
+      },
+      {
+        "id": "B4-历史社科__《中国移民史》-葛剑雄",
+        "hash": "0a5b857b19dab7dd",
+        "path": "B4-历史社科/《中国移民史》-葛剑雄.md"
       },
       {
         "id": "B4-历史社科__《中庸》-子思",
@@ -6178,8 +6263,43 @@
         "path": "B4-历史社科/《自私的基因》-理查德·道金斯.md"
       },
       {
+        "id": "B4-历史社科__《Chinese Lineage and Society》-Maurice Freedman",
+        "hash": "db2d84c389855b5c",
+        "path": "B4-历史社科/《Chinese Lineage and Society》-Maurice Freedman.md"
+      },
+      {
+        "id": "B4-历史社科__《The Chinese Diaspora》-Laurence J. C. Ma Carolyn Cartier",
+        "hash": "bb087f2729a29788",
+        "path": "B4-历史社科/《The Chinese Diaspora》-Laurence J. C. Ma Carolyn Cartier.md"
+      },
+      {
+        "id": "B4-历史社科__《The Chinese in America》-Iris Chang",
+        "hash": "07f050a7df829b2b",
+        "path": "B4-历史社科/《The Chinese in America》-Iris Chang.md"
+      },
+      {
+        "id": "B4-历史社科__《The Encyclopedia of the Chinese Overseas》-Lynn Pan",
+        "hash": "8757c3af92605f7f",
+        "path": "B4-历史社科/《The Encyclopedia of the Chinese Overseas》-Lynn Pan.md"
+      },
+      {
+        "id": "B4-历史社科__《The History of Wine in 100 Bottles》-Oz Clarke",
+        "hash": "d158835fc5108e70",
+        "path": "B4-历史社科/《The History of Wine in 100 Bottles》-Oz Clarke.md"
+      },
+      {
+        "id": "B4-历史社科__《The Oral History Reader》-Robert Perks Alistair Thomson",
+        "hash": "f5370b5d3e4163c2",
+        "path": "B4-历史社科/《The Oral History Reader》-Robert Perks Alistair Thomson.md"
+      },
+      {
+        "id": "B4-历史社科__《Wine and War》-Donald Kladstrup Petie Kladstrup",
+        "hash": "244eb10421ec5383",
+        "path": "B4-历史社科/《Wine and War》-Donald Kladstrup Petie Kladstrup.md"
+      },
+      {
         "id": "B4-历史社科__∑ B4-历史社科",
-        "hash": "16193656648dd4a9",
+        "hash": "90ce45d09e0e676f",
         "path": "B4-历史社科/∑ B4-历史社科.md"
       },
       {
@@ -6568,8 +6688,18 @@
         "path": "B5-科技科普/《葡萄酒的自然史》-塔特萨尔.md"
       },
       {
+        "id": "B5-科技科普__《葡萄酒工艺学（第二版）》-李华等",
+        "hash": "860e30760bd791e4",
+        "path": "B5-科技科普/《葡萄酒工艺学（第二版）》-李华等.md"
+      },
+      {
+        "id": "B5-科技科普__《葡萄酒化学》-潘秋红等",
+        "hash": "a9313cb7ab1c0a36",
+        "path": "B5-科技科普/《葡萄酒化学》-潘秋红等.md"
+      },
+      {
         "id": "B5-科技科普__《葡萄酒科学》-杰米·古德",
-        "hash": "01f6e37d7b25fb92",
+        "hash": "b1a4b24279d7a741",
         "path": "B5-科技科普/《葡萄酒科学》-杰米·古德.md"
       },
       {
@@ -6624,7 +6754,7 @@
       },
       {
         "id": "B5-科技科普__《人工智能》-李开复 王咏刚",
-        "hash": "70f751a4ae3e6f11",
+        "hash": "c46b09f64dd82313",
         "path": "B5-科技科普/《人工智能》-李开复 王咏刚.md"
       },
       {
@@ -6749,7 +6879,7 @@
       },
       {
         "id": "B5-科技科普__《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊",
-        "hash": "1d2e7f09dde7734e",
+        "hash": "001054123560fce7",
         "path": "B5-科技科普/《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊.md"
       },
       {
@@ -6794,7 +6924,7 @@
       },
       {
         "id": "B5-科技科普__《苏富比葡萄酒百科全书》-汤姆·史蒂文森",
-        "hash": "e47a204c7c6d6fe2",
+        "hash": "24d1968c9aafb238",
         "path": "B5-科技科普/《苏富比葡萄酒百科全书》-汤姆·史蒂文森.md"
       },
       {
@@ -7068,6 +7198,11 @@
         "path": "B5-科技科普/《自然语言处理综论》-Daniel Jurafsky.md"
       },
       {
+        "id": "B5-科技科普__《自主智能：AI经济、商业变革与个人崛起》-弗朗西斯科·哈维尔·坎波斯·萨巴拉",
+        "hash": "b1b0a7e014c81709",
+        "path": "B5-科技科普/《自主智能：AI经济、商业变革与个人崛起》-弗朗西斯科·哈维尔·坎波斯·萨巴拉.md"
+      },
+      {
         "id": "B5-科技科普__《最好的告别》-阿图·葛文德",
         "hash": "4159dccd8bad9e28",
         "path": "B5-科技科普/《最好的告别》-阿图·葛文德.md"
@@ -7076,6 +7211,11 @@
         "id": "B5-科技科普__《最强身心》-山田知生",
         "hash": "82bc26ce61924517",
         "path": "B5-科技科普/《最强身心》-山田知生.md"
+      },
+      {
+        "id": "B5-科技科普__《A Brief History of Everyone Who Ever Lived》-Adam Rutherford",
+        "hash": "f6bae63c078be8b4",
+        "path": "B5-科技科普/《A Brief History of Everyone Who Ever Lived》-Adam Rutherford.md"
       },
       {
         "id": "B5-科技科普__《Agentic Artificial Intelligence》-未知",
@@ -7153,6 +7293,21 @@
         "path": "B5-科技科普/《DK葡萄酒百科全书》-佚名.md"
       },
       {
+        "id": "B5-科技科普__《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne",
+        "hash": "f5ade1b5d157ca99",
+        "path": "B5-科技科普/《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne.md"
+      },
+      {
+        "id": "B5-科技科普__《Human Evolutionary Genetics》-Mark Jobling 等",
+        "hash": "1047c0a0d7e4de29",
+        "path": "B5-科技科普/《Human Evolutionary Genetics》-Mark Jobling 等.md"
+      },
+      {
+        "id": "B5-科技科普__《Inside Bordeaux》-Jane Anson",
+        "hash": "27e8a5fb266f904f",
+        "path": "B5-科技科普/《Inside Bordeaux》-Jane Anson.md"
+      },
+      {
         "id": "B5-科技科普__《Inside Burgundy》-贾斯珀·莫里斯",
         "hash": "56e33769445af923",
         "path": "B5-科技科普/《Inside Burgundy》-贾斯珀·莫里斯.md"
@@ -7183,9 +7338,34 @@
         "path": "B5-科技科普/《Longevity Guidebook》-彼得·戴曼迪斯.md"
       },
       {
+        "id": "B5-科技科普__《Port and the Douro, 5th Edition》-Richard Mayson",
+        "hash": "cfacf240ecc83b8b",
+        "path": "B5-科技科普/《Port and the Douro, 5th Edition》-Richard Mayson.md"
+      },
+      {
+        "id": "B5-科技科普__《Terroir and Other Myths of Winegrowing》-Mark A. Matthews",
+        "hash": "c68c94d8354a9b11",
+        "path": "B5-科技科普/《Terroir and Other Myths of Winegrowing》-Mark A. Matthews.md"
+      },
+      {
         "id": "B5-科技科普__《TESCREAL与优生学》-蒙特利尔伦理研究中心",
         "hash": "c83d84100e307c4a",
         "path": "B5-科技科普/《TESCREAL与优生学》-蒙特利尔伦理研究中心.md"
+      },
+      {
+        "id": "B5-科技科普__《The Complete Guide to FamilyTreeDNA》-Roberta Estes",
+        "hash": "5a910f3f0f17e43b",
+        "path": "B5-科技科普/《The Complete Guide to FamilyTreeDNA》-Roberta Estes.md"
+      },
+      {
+        "id": "B5-科技科普__《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger",
+        "hash": "eaf213ca871a9701",
+        "path": "B5-科技科普/《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger.md"
+      },
+      {
+        "id": "B5-科技科普__《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas",
+        "hash": "0995be8c456490ea",
+        "path": "B5-科技科普/《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas.md"
       },
       {
         "id": "B5-科技科普__《ThoughtWorks技术雷达：有态度的前沿技术解析（ThoughtWorks洞见）》-ThoughtWorks中国",
@@ -7193,13 +7373,28 @@
         "path": "B5-科技科普/《ThoughtWorks技术雷达：有态度的前沿技术解析（ThoughtWorks洞见）》-ThoughtWorks中国.md"
       },
       {
+        "id": "B5-科技科普__《Viticulture, 3rd Edition》-Stephen Skelton",
+        "hash": "3c65bb25f9967b9e",
+        "path": "B5-科技科普/《Viticulture, 3rd Edition》-Stephen Skelton.md"
+      },
+      {
         "id": "B5-科技科普__《We Are as Gods：A Survival Guide for the Age of Abundance》-彼得·戴曼迪斯 史蒂芬·科特勒",
         "hash": "e84f2cd6c748b775",
         "path": "B5-科技科普/《We Are as Gods：A Survival Guide for the Age of Abundance》-彼得·戴曼迪斯 史蒂芬·科特勒.md"
       },
       {
+        "id": "B5-科技科普__《Who We Are and How We Got Here》-David Reich",
+        "hash": "8910a27a8a08ffed",
+        "path": "B5-科技科普/《Who We Are and How We Got Here》-David Reich.md"
+      },
+      {
+        "id": "B5-科技科普__《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz",
+        "hash": "e67f1923cabd778f",
+        "path": "B5-科技科普/《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz.md"
+      },
+      {
         "id": "B5-科技科普__∑ B5-科技科普",
-        "hash": "d218345062739014",
+        "hash": "4d029db7b6d9641c",
         "path": "B5-科技科普/∑ B5-科技科普.md"
       },
       {
@@ -7853,8 +8048,23 @@
         "path": "B6-投资理财/《SAP财务管控财务总监背后的“管理大师”》-任振清.md"
       },
       {
+        "id": "B6-投资理财__《Wine Economics》-Stefano Castriota",
+        "hash": "cd6edbdb5f439523",
+        "path": "B6-投资理财/《Wine Economics》-Stefano Castriota.md"
+      },
+      {
+        "id": "B6-投资理财__《Wine Marketing and Sales, 3rd Edition》-Liz Thach Janeen Olsen Paul Wagner",
+        "hash": "2ba64412c4c2b762",
+        "path": "B6-投资理财/《Wine Marketing and Sales, 3rd Edition》-Liz Thach Janeen Olsen Paul Wagner.md"
+      },
+      {
+        "id": "B6-投资理财__《Wine Wars》-Mike Veseth",
+        "hash": "d9c0e2516339da98",
+        "path": "B6-投资理财/《Wine Wars》-Mike Veseth.md"
+      },
+      {
         "id": "B6-投资理财__∑ B6-投资理财",
-        "hash": "2c0be42f624cf505",
+        "hash": "ac2e4d5cc5fa0d3b",
         "path": "B6-投资理财/∑ B6-投资理财.md"
       },
       {
@@ -8314,7 +8524,7 @@
       },
       {
         "id": "B7-传记人物__∑ B7-传记人物",
-        "hash": "2e8ee4337d7b7cb4",
+        "hash": "530a21d56f51f335",
         "path": "B7-传记人物/∑ B7-传记人物.md"
       },
       {
@@ -8684,7 +8894,7 @@
       },
       {
         "id": "B8-艺术美学__∑ B8-艺术美学",
-        "hash": "197ce2275d062839",
+        "hash": "70c3299da1397948",
         "path": "B8-艺术美学/∑ B8-艺术美学.md"
       },
       {
@@ -9569,12 +9779,12 @@
       },
       {
         "id": "B9-哲学宗教__∑ B9-哲学宗教",
-        "hash": "8961b8ec21c8cda8",
+        "hash": "35cbdccb99149503",
         "path": "B9-哲学宗教/∑ B9-哲学宗教.md"
       },
       {
         "id": "README",
-        "hash": "870a47ad9d6580f9",
+        "hash": "18c4e8c62d7f4a93",
         "path": "README.md"
       }
     ],
@@ -9648,8 +9858,14 @@
       {
         "id": "b7c61632855c",
         "kind": "booklist",
-        "hash": "ea26292b348eea5e",
+        "hash": "a4fabb932ee1d5be",
         "path": "书单-2026年度.md"
+      },
+      {
+        "id": "8f85e7534d07",
+        "kind": "booklist",
+        "hash": "9230ec409f9fde17",
+        "path": "书单-2027年度.md"
       },
       {
         "id": "1789d1068c78",
@@ -9868,6 +10084,18 @@
         "path": "书单-AI时代底层能力.md"
       },
       {
+        "id": "c41d7f45f844",
+        "kind": "booklist",
+        "hash": "ccd18126fb348a14",
+        "path": "书单-uRoot全球家族谱系与基因溯源.md"
+      },
+      {
+        "id": "449dd77fde75",
+        "kind": "booklist",
+        "hash": "4936fa875a28caf5",
+        "path": "书单-uWine全球葡萄酒知识与品鉴研究.md"
+      },
+      {
         "id": "c2fcf770bf5d",
         "kind": "booklist",
         "hash": "5e5c88d1d5837802",
@@ -9898,7 +10126,7 @@
     },
     {
       "normalized": "被讨厌的勇气-岸见一郎",
-      "count": 3,
+      "count": 4,
       "names": [
         "《被讨厌的勇气》-岸见一郎"
       ]
@@ -9919,7 +10147,7 @@
     },
     {
       "normalized": "穷查理宝典-彼得·考夫曼",
-      "count": 3,
+      "count": 4,
       "names": [
         "《穷查理宝典》-彼得·考夫曼"
       ]
@@ -9933,7 +10161,7 @@
     },
     {
       "normalized": "投资最重要的事-霍华德·马克斯",
-      "count": 3,
+      "count": 4,
       "names": [
         "《投资最重要的事》-霍华德·马克斯"
       ]
@@ -9968,7 +10196,7 @@
     },
     {
       "normalized": "金钱心理学-摩根·豪泽尔",
-      "count": 4,
+      "count": 5,
       "names": [
         "《金钱心理学》-摩根·豪泽尔"
       ]
@@ -9982,7 +10210,7 @@
     },
     {
       "normalized": "思考，快与慢-丹尼尔·卡尼曼",
-      "count": 4,
+      "count": 5,
       "names": [
         "《思考，快与慢》-丹尼尔·卡尼曼"
       ]
@@ -10003,14 +10231,14 @@
     },
     {
       "normalized": "心流-米哈里·契克森米哈赖",
-      "count": 3,
+      "count": 4,
       "names": [
         "《心流》-米哈里·契克森米哈赖"
       ]
     },
     {
       "normalized": "道德经-老子",
-      "count": 3,
+      "count": 4,
       "names": [
         "《道德经》-老子"
       ]
@@ -10031,9 +10259,16 @@
     },
     {
       "normalized": "活出生命的意义-维克多·弗兰克尔",
-      "count": 4,
+      "count": 5,
       "names": [
         "《活出生命的意义》-维克多·弗兰克尔"
+      ]
+    },
+    {
+      "normalized": "艺术的故事-贡布里希",
+      "count": 2,
+      "names": [
+        "《艺术的故事》-贡布里希"
       ]
     },
     {
@@ -10041,6 +10276,27 @@
       "count": 2,
       "names": [
         "《跑步，该怎么跑？》-尼可拉斯·罗曼诺夫博士 约翰·罗伯逊"
+      ]
+    },
+    {
+      "normalized": "奇点更近-雷·库兹韦尔",
+      "count": 2,
+      "names": [
+        "《奇点更近》-雷·库兹韦尔"
+      ]
+    },
+    {
+      "normalized": "超级智能-尼克·博斯特罗姆",
+      "count": 2,
+      "names": [
+        "《超级智能》-尼克·博斯特罗姆"
+      ]
+    },
+    {
+      "normalized": "反熵原则-马克斯·莫尔",
+      "count": 2,
+      "names": [
+        "《反熵原则》-马克斯·莫尔"
       ]
     },
     {
@@ -10076,6 +10332,34 @@
       "count": 2,
       "names": [
         "《原子习惯》-詹姆斯·克利尔"
+      ]
+    },
+    {
+      "normalized": "非暴力沟通-马歇尔·卢森堡",
+      "count": 4,
+      "names": [
+        "《非暴力沟通》-马歇尔·卢森堡"
+      ]
+    },
+    {
+      "normalized": "亲密关系-罗兰·米勒",
+      "count": 3,
+      "names": [
+        "《亲密关系》-罗兰·米勒"
+      ]
+    },
+    {
+      "normalized": "系统之美-德内拉·梅多斯",
+      "count": 5,
+      "names": [
+        "《系统之美》-德内拉·梅多斯"
+      ]
+    },
+    {
+      "normalized": "蒙田随笔-蒙田",
+      "count": 2,
+      "names": [
+        "《蒙田随笔》-蒙田"
       ]
     },
     {
@@ -10191,13 +10475,6 @@
       ]
     },
     {
-      "normalized": "非暴力沟通-马歇尔·卢森堡",
-      "count": 3,
-      "names": [
-        "《非暴力沟通》-马歇尔·卢森堡"
-      ]
-    },
-    {
       "normalized": "影响力-robertcialdini",
       "count": 3,
       "names": [
@@ -10216,6 +10493,13 @@
       "count": 2,
       "names": [
         "《人类简史》-尤瓦尔·赫拉利"
+      ]
+    },
+    {
+      "normalized": "乡土中国-费孝通",
+      "count": 2,
+      "names": [
+        "《乡土中国》-费孝通"
       ]
     },
     {
@@ -10247,20 +10531,6 @@
       ]
     },
     {
-      "normalized": "亲密关系-罗兰·米勒",
-      "count": 2,
-      "names": [
-        "《亲密关系》-罗兰·米勒"
-      ]
-    },
-    {
-      "normalized": "系统之美-德内拉·梅多斯",
-      "count": 4,
-      "names": [
-        "《系统之美》-德内拉·梅多斯"
-      ]
-    },
-    {
       "normalized": "无伤跑法-戴剑松",
       "count": 2,
       "names": [
@@ -10276,9 +10546,16 @@
     },
     {
       "normalized": "世界葡萄酒地图（第8版）-休·约翰逊、杰西斯·罗宾逊",
-      "count": 2,
+      "count": 3,
       "names": [
         "《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊"
+      ]
+    },
+    {
+      "normalized": "酒食圣经-凯伦·佩吉、安德鲁·唐纳柏格",
+      "count": 2,
+      "names": [
+        "《酒食圣经》-凯伦·佩吉、安德鲁·唐纳柏格"
       ]
     },
     {

@@ -1,0 +1,32 @@
+{
+  "slug": "B5-科技科普__《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas",
+  "note_id": "n-288da67155aa0f8e",
+  "title": "《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas",
+  "author": "Julia Harding、Jancis Robinson、Tara Q. Thomas",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uWine全球葡萄酒知识与品鉴研究",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/葡萄酒",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "The Oxford Companion to Wine",
+    "牛津葡萄酒指南第5版",
+    "Oxford Companion to Wine 5e"
+  ],
+  "body": "\n# 《The Oxford Companion to Wine, 5th Edition》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合葡萄酒学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《The Oxford Companion to Wine, 5th Edition》（原书：The Oxford Companion to Wine, 5th Edition）\n- **著者/编者**：Julia Harding、Jancis Robinson、Tara Q. Thomas\n- **出版**：Oxford University Press｜2023｜第 5 版｜944 页\n- **ISBN**：9780198871316\n- **推荐等级**：核心必读 · 专业百科｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：超过 4,000 词条的专业百科，建立品种、产区、栽培、酿造、生产者、历史、气候变化与法规的术语底座。\n\n## 2. 作者、语境与写作动机\n\nJulia Harding MW、Jancis Robinson MW 与 Tara Q. Thomas 编，Oxford University Press 2023 年 9 月出版第五版，944 页。第五版编撰团队相较前版有调整，并纳入自然酒、气候变化、新兴产区与法规变动等新词条。它延续《牛津葡萄酒词典》第四版（库内已有 [[《牛津葡萄酒词典》-杰西斯·罗宾逊]]）的权威脉络，但属独立版次，须分别著录，不可把两版内容混为一谈。\n\n## 3. 论证结构与内容骨架\n\n1. **词条体系**：按字母顺序组织 4,000+ 词条，覆盖葡萄品种、产区、生产者、酿造术语、历史人物与法规。\n2. **交叉索引**：通过词条互引把品种、产区与工艺连成可导航的知识网络，而非孤立定义。\n3. **新版增补**：更新气候变化、可持续种植、新兴产区与当代市场相关条目，反映 2020 年前后的行业变化。\n\n## 4. 核心观点拆解\n\n1. **百科的价值是术语精度而非口味推荐**：它不告诉你哪瓶酒好喝，而是给出「什么是残糖、什么是酒石酸、何为特级园」这类可复用定义，是知识库的规范源。\n2. **词条互引即知识图谱雏形**：从品种跳到产区、从工艺跳到法规的交叉引用，可直接转换为实体间的关系边与同义词表。\n3. **地区与法规口径带时间点**：产区边界、分级制度与允许的处理法会修订；百科是某一版的快照，不能当作实时法规库。\n4. **专业表达须与通俗表达分层**：百科定义适合做 Glossary 与专业审校，面向普通用户仍需 [[《Wine Folly: Magnum Edition》-Madeline Puckette Justin Hammack]] 式的转译。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| MW（Master of Wine） | 葡萄酒大师资格，强调品鉴能力与全局产业知识，不等同于酿酒师或侍酒师认证。 |\n| Appellation / 产区法定名称 | 受法规约束的地理名称，规定品种、产量与酿造边界，各地制度差异显著。 |\n| Residual Sugar / 残糖 | 发酵后残留于酒中的糖分，与酸度共同决定干型与甜型的感官平衡。 |\n| Terroir / 风土 | 气候、土壤、地形与人为管理共同塑造的产区特质，不等于单一地质标签。 |\n\n## 6. 与 12 Variables Framework 的关联\n\n| 变量 | 关联理由 |\n|------|----------|\n| 01 判断坐标 | 提供术语标准，使判断建立在共同定义而非个人臆测上。 |\n| 03 品种 | 1,000+ 品种词条与异名表，是 Grape Explorer 的命名基准。 |\n| 04 风土 | 界定风土及产区法规口径，避免把法定产区与地理概念混用。 |\n| 09 信息 | 酒标术语、分级与生产者背景的解释来源，支撑信息变量去噪。 |\n\n## 7. uWine 模块落地规则\n\n| 模块 / 数据实体 | 可执行映射规则 |\n|----------------|----------------|\n| `Glossary` | 以标准词条 + 异名/译名 + 定义 + 出处版本建表，作为全站术语唯一口径。 |\n| `Grape explorer` | 从品种词条抽取异名、亲缘与典型风格字段，与 [[《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz]] 交叉核验。 |\n| `Atlas` | 以产区词条建立法定名称、所属国家与子产区层级，标注 2023 版时间截点。 |\n| `内容审校` | 凡涉及专业术语的定义冲突，以本版词条为第一参照，再补最新官方产区文件。 |\n\n## 8. 边界条件、局限与失效场景\n\n- 2023 年第五版仍会随新版法规、产区变动与气候变化研究过时，需定期核对官方产区机构文件。\n- 百科属词条速查，不提供完整的酿造因果机制或感官实验设计，须配合 Wine Science 与 Wine Tasting。\n- 受版权保护，仅可引用书目事实与自撰释义，不得复制词条全文入公开仓库。\n\n## 9. 精读后的可执行清单\n\n1. 建立术语表时先以本版标准词条定名，再挂接中文译名与常见误用提示。\n2. 为每个术语附「版本 = 2023 第 5 版」标签，便于未来新版替换时定位差异。\n3. 把词条间的交叉引用转成实体关系候选，经人工核验后再入库。\n\n## 10. 关联阅读\n\n- 书单入口：[[书单-uWine全球葡萄酒知识与品鉴研究]]\n- 方法论原点：[[一杯酒的变量]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《牛津葡萄酒词典》-杰西斯·罗宾逊]]\n- 延伸对照：[[《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz]]\n- 延伸对照：[[《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊]]\n\n*关联：[[书单-uWine全球葡萄酒知识与品鉴研究]] · [[一杯酒的变量]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas.md",
+    "sha": "075e890f90aba9a0015a948e67245ac3afbd76ca",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AThe%20Oxford%20Companion%20to%20Wine,%205th%20Edition%E3%80%8B-Julia%20Harding%20Jancis%20Robinson%20Tara%20Q.%20Thomas.md"
+  },
+  "content_hash": "0995be8c456490ea",
+  "audio": false
+}

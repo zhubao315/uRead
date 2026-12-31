@@ -1,0 +1,31 @@
+{
+  "slug": "B2-实用技能__《Mastering Genealogical Proof》-Thomas W. Jones",
+  "note_id": "n-4f669486350651e0",
+  "title": "《Mastering Genealogical Proof》-Thomas W. Jones",
+  "author": "Thomas W. Jones",
+  "category": "B2-实用技能",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/技能",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/历史地理",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Mastering Genealogical Proof, 2nd Edition",
+    "家谱证明精要"
+  ],
+  "body": "\n# 《Mastering Genealogical Proof》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Mastering Genealogical Proof》（原书：Mastering Genealogical Proof, 2nd Edition）\n- **著者/编者**：Thomas W. Jones\n- **出版**：National Genealogical Society（NGS）｜第二版\n- **ISBN**：书单未提供，按版本实书核对\n- **推荐等级**：核心必读｜**分类归属**：B2（∑ B2-实用技能）\n- **一句话定位**：以教材与练习训练「身份辨析 → 证据比对 → 冲突解决 → 论证写作」的家谱证明全过程，第二版扩充 DNA 证据应用。\n\n## 2. 作者、语境与写作动机\n\nThomas W. Jones 著，美国国家家谱学会（National Genealogical Society）出版。与 BCG 的《Genealogy Standards》构成互补：标准回答「应达到什么水平」，本书回答「一步步如何达到」。它以练习驱动，围绕「我们如何知道这个人就是那个人」反复训练来源分析与论证写作；第二版增补 DNA 证据在身份识别中的使用方法。\n\n## 3. 论证结构与内容骨架\n\n1. **源与信息辨析**：拆解原始/转述、一手/二手与信息提供者偏误，建立证据分级习惯。\n2. **身份识别**：通过姓名、时间、地点、亲属关系与职业等维度组合排除同名者。\n3. **冲突与论证**：针对相互矛盾的记录构造解释，并写成可供他人复核的证明论证。\n4. **DNA 证据整合**：第二版加入 DNA 共享片段与谱系假设的交叉验证练习。\n\n## 4. 核心观点拆解\n\n1. **同名同地不是同一人**：身份判定靠多维属性的联合约束；单一姓名匹配在常见姓氏中几乎无证明力。\n2. **论证是排除替代解释的过程**：可信结论不只支持某个假设，还要说明为什么其他合理候选被排除。\n3. **证据冲突常源于记录语境**：人口普查的户主口径、婚姻登记的年龄误差、转抄讹误都会制造表面矛盾，先解释记录生成机制再判真伪。\n4. **DNA 把候选空间收窄，但不自动给出姓名**：共享 DNA 量指向亲缘等级区间，仍需文档把区间落到具体人物与代际。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| Identity Resolution（身份辨析） | 把不同记录中的同名/近名人物判定为同一人或不同人的论证过程。 |\n| 原始来源 / 派生来源 | 直接生成信息的记录与后来转录、汇编、转述的材料，证据权重不同。 |\n| FAN 集群 | Family、Associates、Neighbors 构成的旁证网络，用于破解姓名缺失或改名的记录。 |\n| 证明论证（Proof Argument） | 以证据表、冲突解释与排除法写成的可复核结论文本。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `Identity Resolution 引擎` | 以姓名变体 + 年代区间 + 地理 + 亲属/FAN 网络做多维打分，输出候选排序与排除理由。 |\n| `Evidence 对象` | 每条证据分存 `来源载体`、`原始信息`、`转录/解读`、`可信度` 四层字段。 |\n| `冲突解释模板` | 对冲突证据强制填写「记录生成机制差异 / 转录错误 / 同名不同人 / 无法判定」之一。 |\n| `Eval 集建设` | 把书中练习抽象为身份辨析评测用例，用已知答案检验匹配算法的假阳性率。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 练习案例以美国档案为主，中国谱牒中的房支、过继、兼祧与女性失载需另建规则。\n- DNA 部分依赖特定检测平台的共享片段口径，平台规则更新后需复核。\n- 强调书面论证，工程化落地时需把论证结构转成机器可读的证据图。\n\n## 8. 精读后的可执行清单\n\n1. 对每一组候选人物建立属性对照表：姓名变体、生卒区间、地点、配偶子女、职业与邻证。\n2. 显式列出至少两个替代候选，并写出排除依据，而非只写支持理由。\n3. 对记录冲突先判断记录生成机制（谁填的、何时填、依据什么），再决定权重。\n4. 把未能闭合的身份保留为 `存疑候选`，等待新证据而非强行合并节点。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B2-实用技能]]\n- 延伸对照：[[《Genealogy Standards》-Board for Certification of Genealogists]]\n- 延伸对照：[[《Evidence Explained》-Elizabeth Shown Mills]]\n- 延伸对照：[[《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B2-实用技能]]*\n",
+  "source_ref": {
+    "path": "B2-实用技能/《Mastering Genealogical Proof》-Thomas W. Jones.md",
+    "sha": "b99a44d4c1c05c16eea873c11aefcf6156972005",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B2-%E5%AE%9E%E7%94%A8%E6%8A%80%E8%83%BD/%E3%80%8AMastering%20Genealogical%20Proof%E3%80%8B-Thomas%20W.%20Jones.md"
+  },
+  "content_hash": "9a543a94c9a06213",
+  "audio": false
+}

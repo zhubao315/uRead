@@ -1,0 +1,30 @@
+{
+  "slug": "B2-实用技能__《Evidence Explained》-Elizabeth Shown Mills",
+  "note_id": "n-efb92b67f77f0a03",
+  "title": "《Evidence Explained》-Elizabeth Shown Mills",
+  "author": "Elizabeth Shown Mills",
+  "category": "B2-实用技能",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/技能",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/历史地理",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Evidence Explained: Citing History Sources from Artifacts to Cyberspace"
+  ],
+  "body": "\n# 《Evidence Explained》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Evidence Explained》（原书：Evidence Explained: Citing History Sources from Artifacts to Cyberspace）\n- **著者/编者**：Elizabeth Shown Mills\n- **出版**：Genealogical.com｜第四版修订版 2024\n- **ISBN**：书单未提供，按版本实书核对\n- **推荐等级**：核心工具书｜**分类归属**：B2（∑ B2-实用技能）\n- **一句话定位**：历史来源分析与引用规范的权威工具书，支撑「Source → Document → Page → Evidence → Claim」全链路溯源。\n\n## 2. 作者、语境与写作动机\n\nElizabeth Shown Mills 著，Genealogical.com 出版，第四版修订版于 2024 年推出。本书覆盖面从实物、档案文件、书籍、历史记录到数字影像、数据库与网页，核心并非格式美学，而是「让每项历史结论都能准确追溯到原始来源」：引文必须说明访问的是原件、影印还是转录，以及引用定位到哪一页/哪一影像/哪一字段。\n\n## 3. 论证结构与内容骨架\n\n1. **来源层级**：区分原件、影印、转录、摘录、索引与二次数据库，明确每层的证据风险。\n2. **引用模板**：按来源类型提供可一致化的引文结构，覆盖纸质与数字环境。\n3. **定位与可复核性**：要求给出卷、页、叶、影像号或时间戳级别的定位信息，使第三方能找到同一处。\n4. **数字来源**：处理动态网页、数据库版本与影像变更带来的引用漂移问题。\n\n## 4. 核心观点拆解\n\n1. **引文是证据链的地址，不是装饰**：缺少载体类型、版本与定位信息的引用无法复核，等同于没有证据。\n2. **你引用的往往不是原件**：多数人实际引用的是数据库索引或扫描影像；必须如实写明访问层级，不能把索引文字冒充原记录。\n3. **数字来源需要快照与访问日期**：网页与数据库会改版或下线，保存访问日期与版本说明才能维持长期可追溯。\n4. **统一模板降低协作成本**：编辑部与研究者共享同一套引文口径，才能把多人产出的证据合并成一致的知识库。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| Source / Document / Page | 来源载体 → 具体文件 → 定位单元的三层结构，是证据寻址的基础。 |\n| Original vs. Derivative | 原始记录与衍生转录的区分，决定引用措辞与证据权重。 |\n| Citation 与 Source Note | 完整引文与简写引注的配合，用于正文简洁与末尾可追溯的平衡。 |\n| Locator（定位符） | 页码、叶号、影像编号、条目号等使他人复现同一查阅动作的坐标。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `Source → Document → Page → Evidence → Claim` | 把本书层级直接固化为数据库主链；任何 Claim 不得越过 Page 级定位。 |\n| `访问层级字段` | 强制标注 `original / image / transcript / index / derivative`，索引条目不得直接生成确定结论。 |\n| `数字快照` | 保存来源 URL、访问日期与影像指纹，缓解外部链接失效导致的证据漂移。 |\n| `编辑部引用规范` | 以本书为基准撰写统一引用手册，供内容生产与人工审核共同遵守。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 以英文档案与西文引文体系为主要范例，中文古籍、谱牒与方志需补充本土引文约定（卷、叶、版本、藏书印）。\n- 第四版修订版于 2024 年推出，数字平台形态仍在变化，模板需按实际数据库调整。\n- 是引用与来源分析方法，不代替具体历史事实的考证。\n\n## 8. 精读后的可执行清单\n\n1. 为每条证据建立五段式定位：馆藏/平台 → 全宗或谱名 → 卷/册/影像号 → 叶/页 → 字段或原文行。\n2. 显式记录当前访问的是原件、扫描件还是转录文本；由转录得出的结论须回查影像。\n3. 外部链接一律附访问日期，重要页面留存本地快照与校验值。\n4. 在研究报告末尾输出统一格式的来源清单，供第三方逐条复核。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B2-实用技能]]\n- 延伸对照：[[《Genealogy Standards》-Board for Certification of Genealogists]]\n- 延伸对照：[[《Mastering Genealogical Proof》-Thomas W. Jones]]\n- 延伸对照：[[《Professional Genealogy》-Elizabeth Shown Mills]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B2-实用技能]]*\n",
+  "source_ref": {
+    "path": "B2-实用技能/《Evidence Explained》-Elizabeth Shown Mills.md",
+    "sha": "2289dc97b0b6761eb9fd97061be0a0ce6ff3e318",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B2-%E5%AE%9E%E7%94%A8%E6%8A%80%E8%83%BD/%E3%80%8AEvidence%20Explained%E3%80%8B-Elizabeth%20Shown%20Mills.md"
+  },
+  "content_hash": "c7ef3f0a83590150",
+  "audio": false
+}

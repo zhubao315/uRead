@@ -1,0 +1,30 @@
+{
+  "slug": "B5-科技科普__《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger",
+  "note_id": "n-e2a94f6616235278",
+  "title": "《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger",
+  "author": "Blaine T. Bettinger",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "The Family Tree Guide to DNA Testing",
+    "DNA家谱测试指南"
+  ],
+  "body": "\n# 《The Family Tree Guide to DNA Testing and Genetic Genealogy》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《The Family Tree Guide to DNA Testing and Genetic Genealogy》（原书：The Family Tree Guide to DNA Testing and Genetic Genealogy）\n- **著者/编者**：Blaine T. Bettinger\n- **出版**：Family Tree Books｜2019｜272 页\n- **ISBN**：9781440300578\n- **推荐等级**：核心必读｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：面向家谱研究者的 DNA 测试入门书，厘清 Y-DNA、mtDNA、常染色体与 X-DNA 各回答什么问题，以及检测结果如何服务文书研究。\n\n## 2. 作者、语境与写作动机\n\nBlaine T. Bettinger 著，Family Tree Books 2019 年出版，272 页。作者长期从事遗传家谱教育与写作，本书定位是「帮助传统家谱研究者选对测试、读懂结果」，而不是分子遗传学教材。它把市场常见检测类型、匹配机制、单倍群与族群成分等概念放到家谱证据链中解释，强调 DNA 是文书研究的补充与校验工具，不是替代。\n\n## 3. 论证结构与内容骨架\n\n1. **检测选型**：按研究问题（父系、母系、近期亲缘、族群成分）区分 Y-DNA、mtDNA、常染色体与 X-DNA 的适用边界。\n2. **结果解读**：解释匹配列表、共享片段长度、单倍群与估算关系区间的含义与不确定性。\n3. **与文书整合**：把 DNA 观察转化为可查证的家族研究问题，再回到 census、谱牒与民事登记寻找人物。\n4. **伦理与隐私**：讨论测试同意、亲属知情权与第三方数据使用的边界。\n\n## 4. 核心观点拆解\n\n1. **不同类型的 DNA 回答不同问题**：Y-DNA 沿父系父传子路径、mtDNA 沿母系路径、常染色体覆盖多条祖先路径但随代际稀释、X-DNA 受男女遗传路径约束；选错类型会直接导致问题无解。\n2. **共享 DNA 量给出亲缘区间而非姓名**： centimorgan（cM）共享量可估计关系远近区间，但同区间对应多种亲缘结构，必须结合年代与文书缩小范围。\n3. **族群成分不是祖源证明**：民族/地域成分估计是统计参照，分辨率随参考人群与算法变化，不能据此认定某个具体姓氏或家族来源。\n4. **DNA 是提出研究问题的引擎**：有价值的用法是把匹配者列表转成「我们可能在某代共享某对祖先」的假设，再去档案里找证据。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| Y-DNA | 只由父亲传给儿子，追踪父系直系；适合验证同姓父系分支与父系单倍群。 |\n| mtDNA | 由母亲传给所有子女，追踪母系直系；分辨率较低，适合排除或支持母系线索。 |\n| 常染色体 DNA（atDNA） | 来自全部祖先路径，适合近几代的亲缘匹配，随世代 recombine 而片段变短。 |\n| X-DNA | 遵循特殊的性别相关遗传路径，在特定亲缘结构中可辅助排除或支持假设。 |\n| cM（厘摩） | 共享遗传片段长度单位，用于估计亲缘远近，但同一数值可对应多种关系。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `DNA 模块选型指引` | 按用户问题（父系/母系/近亲/族群）给出测试类型对照表，避免用户误买或误读。 |\n| `匹配证据分级` | DNA 匹配默认标为 `genetic_lead`，需与文书证据交叉后才进入确定亲缘关系。 |\n| `估算区间表达` | 界面显示亲缘关系区间与置信说明，禁止把估计值压缩成单一确定代际。 |\n| `用户教育内容` | 把「族群成分 ≠ 家族祖源证明」「DNA ≠ 同姓即同宗」写入知识中心必读卡片。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 2019 年出版，各检测公司的芯片、数据库规模与匹配规则已变化，平台操作细节须核对现行文档。\n- 族群成分与关系估算依赖参考人群与算法版本，属统计推断而非确定性结论。\n- 不能提供最新或完整的 Y-DNA 分支树；Y 树节点须使用带版本与时间戳的专业数据源。\n\n## 8. 精读后的可执行清单\n\n1. 先问清研究问题：要验证父系、母系、近期亲缘还是迁徙背景，再决定检测类型。\n2. 把每位匹配者按共享 cM、分段数与已知树信息分组，生成候选亲缘区间。\n3. 对每个候选区间设计文书检索清单（年代 + 地点 + 姓氏 + 配偶/子女）。\n4. 在报告中分栏呈现「DNA 观察」「文书证据」「尚存替代解释」。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne]]\n- 延伸对照：[[《The Complete Guide to FamilyTreeDNA》-Roberta Estes]]\n- 延伸对照：[[《Mastering Genealogical Proof》-Thomas W. Jones]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger.md",
+    "sha": "a3b6df91eae0d77e2ea950fb96b4a80218c98a10",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AThe%20Family%20Tree%20Guide%20to%20DNA%20Testing%20and%20Genetic%20Genealogy%E3%80%8B-Blaine%20T.%20Bettinger.md"
+  },
+  "content_hash": "eaf213ca871a9701",
+  "audio": false
+}

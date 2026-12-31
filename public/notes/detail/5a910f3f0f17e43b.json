@@ -1,0 +1,29 @@
+{
+  "slug": "B5-科技科普__《The Complete Guide to FamilyTreeDNA》-Roberta Estes",
+  "note_id": "n-ced06a23f62b04b7",
+  "title": "《The Complete Guide to FamilyTreeDNA》-Roberta Estes",
+  "author": "Roberta Estes",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "The Complete Guide to FamilyTreeDNA: Y-DNA, Mitochondrial, Autosomal and X-DNA"
+  ],
+  "body": "\n# 《The Complete Guide to FamilyTreeDNA》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《The Complete Guide to FamilyTreeDNA》（原书：The Complete Guide to FamilyTreeDNA: Y-DNA, Mitochondrial, Autosomal and X-DNA）\n- **著者/编者**：Roberta Estes\n- **出版**：Genealogical Publishing Company｜2024｜264 页\n- **ISBN**：9780806321288\n- **推荐等级**：重点必读 · 实操｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：面向 FamilyTreeDNA 平台的实操指南，解释 Y-DNA、mtDNA、常染色体、单倍群、群组项目与 DNA 家族树的操作关联。\n\n## 2. 作者、语境与写作动机\n\nRoberta Estes 著，Genealogical Publishing Company 2024 年出版，264 页（黑白 ISBN 9780806321288；彩色 ISBN 9780806321400）。作者长期撰写遗传家谱实务文章，本书是单一平台的产品操作与结果解释指南，覆盖 Y-DNA 项目、SNP 与单倍群、匹配者、共享匹配、族群成分和 DNA 家族树等具体功能。其价值在于平台实操，局限也在于平台绑定。\n\n## 3. 论证结构与内容骨架\n\n1. **平台与产品**：介绍 FamilyTreeDNA 各类测试、项目与结果页的组织方式。\n2. **Y-DNA 与单倍群**：解释 SNP、单倍群、匹配阈值与 Y-DNA 项目的群组协作方式。\n3. **多类型结果联动**：说明常染色体、mtDNA、X-DNA 与 Y-DNA 结果如何交叉用于分支判断。\n4. **树与匹配管理**：讲解把 DNA 匹配关联到家谱树、群组项目与隐私设置的操作思路。\n\n## 4. 核心观点拆解\n\n1. **Y-DNA 项目是分支研究的高价值场景**：同姓男性按单倍群与 SNP 分层，可把「同姓」拆解为不同父系分支，避免把姓氏当作单一血缘实体。\n2. **平台功能不是通用科学标准**：匹配阈值、分组名称与界面规则由平台定义，跨平台比较时必须回到原始 SNP/片段数据。\n3. **隐私设置先于公开上传**：把 DNA 数据与真实姓名、家谱树关联会放大第三方识别风险，授权范围须逐层确认。\n4. **界面与规则会随版本过时**：即便是 2024 年出版的操作指南，也需要与平台现行文档并行核对。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| SNP / 单倍群 | Y 染色体上的单核苷酸多态性位点及其定义的父系分支，节点持续更新。 |\n| Y-DNA 项目 | 平台内按姓氏、地域或单倍群组织的协作项目，用于汇总与讨论同支成员结果。 |\n| 匹配阈值 | 平台用于判定是否显示匹配的最低共享量或位点数，不同测试档位口径不同。 |\n| DNA 家族树 | 把遗传匹配与文书家谱关联的树形工具，需防止误挂与自动推断污染。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `DNA 数据导入映射` | 把平台导出的 SNP、单倍群、匹配表与共享匹配映射为内部标准字段，保留平台与版本标签。 |\n| `YTreeNode 版本化` | Y 树节点绑定数据源、版本号、时间戳与许可；禁止把某一平台静态树写死为权威。 |\n| `姓氏—单倍群对照` | 对同姓多分支建立「姓氏 × 单倍群 × 祖籍地」多维表，支持分支持久化检索。 |\n| `隐私开关` | 用户自主控制 DNA 资料、树关联与匹配可见范围，默认最小公开。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 面向 FamilyTreeDNA 单一产品，不是所有 DNA 平台的通用科学标准；界面、功能名与规则会随版本变化。\n- 出版于 2024 年，Y 树与产品功能持续迭代，实际操作以官方最新说明为准。\n- 平台项目中的姓氏归类常由参与者自报，存在同姓不同源与误归类风险。\n\n## 8. 精读后的可执行清单\n\n1. 导入 DNA 数据时记录平台名、芯片/测试版本、导出日期与单倍群调用版本。\n2. 把同姓匹配按单倍群与共享匹配聚类，形成互不预设合并的父系分支候选。\n3. 对平台自动给出的族群成分与关系估计标注「平台估计」，不作为确定证据。\n4. 公开任何匹配或树关联前逐项核对用户隐私授权范围。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger]]\n- 延伸对照：[[《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne]]\n- 延伸对照：[[《Human Evolutionary Genetics》-Mark Jobling 等]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《The Complete Guide to FamilyTreeDNA》-Roberta Estes.md",
+    "sha": "700c32f414be7756c6fcd034b081199ea69272de",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AThe%20Complete%20Guide%20to%20FamilyTreeDNA%E3%80%8B-Roberta%20Estes.md"
+  },
+  "content_hash": "5a910f3f0f17e43b",
+  "audio": false
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "B5-科技科普__《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz",
+  "note_id": "n-ddf86abf00365c50",
+  "title": "《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz",
+  "author": "Jancis Robinson、Julia Harding、José Vouillamoz",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uWine全球葡萄酒知识与品鉴研究",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/葡萄酒",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Wine Grapes: A Complete Guide to 1,368 Vine Varieties",
+    "葡萄酒葡萄品种百科"
+  ],
+  "body": "\n# 《Wine Grapes》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合葡萄酒学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Wine Grapes》（原书：Wine Grapes: A Complete Guide to 1,368 Vine Varieties, Including Their Origins and Flavours）\n- **著者/编者**：Jancis Robinson、Julia Harding、José Vouillamoz\n- **出版**：Allen Lane｜2012｜1,280 页\n- **ISBN**：9781846144462\n- **推荐等级**：核心必读 · 品种研究｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：系统收录 1,368 个葡萄品种的名称、起源、遗传亲缘、种植区域与风味，支撑品种亲缘图谱建设。\n\n## 2. 作者、语境与写作动机\n\nJancis Robinson MW、Julia Harding MW 与遗传学家 José Vouillamoz 合著，Allen Lane 2012 年出版，1,280 页。本书把 DNA 亲缘鉴定引入葡萄品种研究，纠正了大量仅凭形态或地方名称造成的同物异名与异物同名。其价值不止是品种辞典，更是把「品种」从标签升级为有亲缘树、有地理扩散史的可计算实体。\n\n## 3. 论证结构与内容骨架\n\n1. **品种总表**：以 1,368 个品种为主体，逐条给出异名、起源假说、DNA 亲缘、种植区与风味特征。\n2. **亲缘与谱系**：用遗传标记厘清主要品种间的亲子与兄弟姐妹关系，重建品种扩散路径。\n3. **异名消歧**：集中处理同一品种在不同国家/语言中的多个名称，以及同名不同品种的混淆。\n\n## 4. 核心观点拆解\n\n1. **品种不是孤立项，而是遗传网络**：Cabernet Sauvignon 等主要品种的亲缘关系可由 DNA 证据支撑；把网络压成扁平标签会丢失解释力。\n2. **异名消歧是知识库的第一道质量门**：同名不同种与同物异名直接导致检索错配，必须先建立唯一品种 ID 再挂接别名。\n3. **风味描述具有地理与酿造条件**：同一品种在不同产区与成熟度下表现差异大，典型风味只能作为先验预期而非判定依据。\n4. **起源叙述需区分文献与遗传证据**：许多品种的「原产地」存在传说与 DNA 推断不一致的情况，应分层标注证据类型。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| DNA 亲缘 / SNP 谱系 | 用分子标记推断品种间亲子关系，是品种谱系图的证据基础。 |\n| 同物异名（Synonym） | 同一葡萄品种在不同地区使用不同名称，如同一品种的多语言变体。 |\n| 异物同名（Homonym） | 不同地区用同一名称指代不同品种，是高风险的身份混淆源。 |\n| 品种谱系（Grape Genealogy） | 以亲缘边组织的品种关系图，可支撑风格推断与产区迁徙研究。 |\n\n## 6. 与 12 Variables Framework 的关联\n\n| 变量 | 关联理由 |\n|------|----------|\n| 03 品种 | 唯一品种 ID、异名表与亲缘关系的核心数据源。 |\n| 04 风土 | 通过品种的种植区域分布反推其与气候/土壤的适配关系。 |\n| 05 年份 | 结合品种成熟期与产区气候，解释不同年份的敏感性差异。 |\n\n## 7. uWine 模块落地规则\n\n| 模块 / 数据实体 | 可执行映射规则 |\n|----------------|----------------|\n| `Grape Variety Schema` | 建立 `grape_id` 主键 + 异名表 + 亲缘边 + 起源证据等级 + 种植区字段。 |\n| `Grape Genealogy` | 把 DNA 支持的亲子关系建成有向图，明确区分「遗传证实」与「文献传说」。 |\n| `Grape Explorer` | 用户查询任一别名都能收敛到唯一品种页，并展示亲缘与典型风格区间。 |\n| `Alias 审计` | 对同名不同种给出冲突提示，禁止自动合并节点。 |\n\n## 8. 边界条件、局限与失效场景\n\n- 2012 年出版，此后新识别品种与补充 DNA 研究需查阅后续文献与 VIVC 等权威数据库。\n- 风味描述属群体倾向，不能替代具体年份、地块与酿造的实测判断。\n- 1,368 个品种的覆盖仍非全球全部地方品种，小众本土品种需另查区域名录。\n\n## 9. 精读后的可执行清单\n\n1. 导入品种数据时先做异名归一，把无法唯一判定的名称放进冲突表而非强行匹配。\n2. 为每条亲缘边标注证据类型（DNA / 文献 / 传说）与出处。\n3. 在品种页固定「典型风味为倾向值，受年份与酿造调制」说明。\n\n## 10. 关联阅读\n\n- 书单入口：[[书单-uWine全球葡萄酒知识与品鉴研究]]\n- 方法论原点：[[一杯酒的变量]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas]]\n- 延伸对照：[[《Viticulture, 3rd Edition》-Stephen Skelton]]\n\n*关联：[[书单-uWine全球葡萄酒知识与品鉴研究]] · [[一杯酒的变量]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz.md",
+    "sha": "b1919be5760e05f49def178b55c47534eae5a470",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AWine%20Grapes%E3%80%8B-Jancis%20Robinson%20Julia%20Harding%20Jos%C3%A9%20Vouillamoz.md"
+  },
+  "content_hash": "e67f1923cabd778f",
+  "audio": false
+}

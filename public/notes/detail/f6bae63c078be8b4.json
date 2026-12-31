@@ -1,0 +1,30 @@
+{
+  "slug": "B5-科技科普__《A Brief History of Everyone Who Ever Lived》-Adam Rutherford",
+  "note_id": "n-13b906b430e87d25",
+  "title": "《A Brief History of Everyone Who Ever Lived》-Adam Rutherford",
+  "author": "Adam Rutherford",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "A Brief History of Everyone Who Ever Lived",
+    "人类简史：基因视角"
+  ],
+  "body": "\n# 《A Brief History of Everyone Who Ever Lived》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《A Brief History of Everyone Who Ever Lived》（原书：A Brief History of Everyone Who Ever Lived: The Human Story Retold Through Our Genes）\n- **著者/编者**：Adam Rutherford\n- **出版**：The Experiment｜2026 十周年纪念版｜448 页\n- **ISBN**：9798893031768\n- **推荐等级**：核心必读 · 通俗科学｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：以基因组视角面向普通读者讲述祖先、迁徙与人类演化，适合建立 uRoot 的祖源科普表达体系与反简化叙事。\n\n## 2. 作者、语境与写作动机\n\nAdam Rutherford 著，The Experiment 于 2026 年 11 月 17 日推出十周年纪念版，448 页，ISBN 9798893031768。作为科学传播者与遗传学者，作者擅长把群体遗传学、古 DNA 与谱系数学转成普通读者可理解的故事，同时反复拆解「基因决定身份」「纯正血统」「单一祖先」等流行误解。对 uRoot 内容团队而言，它是科普语气与准确边界之间的重要范本。\n\n## 3. 论证结构与内容骨架\n\n1. **共同祖先**：解释「每个人都是所有古人的后代」这一群体遗传学直觉及其数学前提。\n2. **基因组中的历史**：从遗传标记、混合信号与地理结构读取迁徙与人口事件。\n3. **身份的拆解**：讨论基因、族群、国籍与文化认同之间的不可通约性。\n4. **误用与警示**：梳理种族主义、祖源测试过度解读与遗传决定论的科学漏洞。\n\n## 4. 核心观点拆解\n\n1. **祖源不是单一百分比可压缩的东西**：基因组承载的是大量不同时代、不同地域祖先的混合贡献；把人归成几个「血统成分」是可视化简化，不是身份本体。\n2. **基因不定义文化身份**：语言、习俗、姓氏与自我认同由历史与社会过程塑造，与遗传聚类不存在一一对应。\n3. **「所有人都彼此相连」有严格数学含义**：在足够久远的时间尺度上，人群间存在广泛共同祖先；这不意味着能定位某个具体家族的迁徙路线。\n4. **科普的责任是同时给出惊奇与边界**：好的祖源表达既要让人理解基因为何能揭示历史，也要明确它不能回答什么。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| 共同祖先（IBD 与谱系共祖） | 个体在足够多代之前共享祖先的统计必然性，与可考证的具体家谱祖先不同。 |\n| 祖源成分估计 | 把基因组与参考人群比对得到的统计近似，随参考集与算法变动。 |\n| 遗传决定论 | 把基因差异直接推断为能力、性格或群体命运的谬误。 |\n| 身份的多层性 | 遗传、家谱、文化认同与法律身份属于不同层级，不可互相替代。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `科普表达规范` | 建立「能说什么 / 不能说什么」双栏文案标准，供祖源报告与内容页复用。 |\n| `用户教育卡片` | 把「成分 ≠ 身份」「同姓 ≠ 同宗」「群体 ≠ 个体」做成可视化说明。 |\n| `内容审校红线` | 对含血统纯度、族群优劣或确定性单一起源的表述触发人工复审。 |\n| `报告措辞` | 所有遗传类结论使用「统计估计 / 参照范围」措辞，避免绝对化断言。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 2026 十周年纪念版基于原版框架，具体古 DNA 案例与数据应对照出版后的最新研究更新。\n- 面向普通读者的科普著作，不提供可操作的实验或谱系计算方法。\n- 侧重人类整体史与身份批判，不能替代 [[《Human Evolutionary Genetics》-Mark Jobling 等]] 的理论深度。\n\n## 8. 精读后的可执行清单\n\n1. 把所有对外祖源文案过一遍「群体/个体」与「估计/确定」两道措辞检查。\n2. 在成分可视化旁固定附上参考人群与算法说明，避免用户把百分比当作祖籍答案。\n3. 用本书的边界框架审校 DNA 产品页与内容专题，删除任何血统纯度式表述。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《Who We Are and How We Got Here》-David Reich]]\n- 延伸对照：[[《Human Evolutionary Genetics》-Mark Jobling 等]]\n- 延伸对照：[[《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《A Brief History of Everyone Who Ever Lived》-Adam Rutherford.md",
+    "sha": "6f4b2ba4009d3ccbbf80f50a1fc79117ccd6a542",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AA%20Brief%20History%20of%20Everyone%20Who%20Ever%20Lived%E3%80%8B-Adam%20Rutherford.md"
+  },
+  "content_hash": "f6bae63c078be8b4",
+  "audio": false
+}

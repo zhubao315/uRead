@@ -1,0 +1,31 @@
+{
+  "slug": "B2-实用技能__《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay",
+  "note_id": "n-9ac6a8ebba7edec2",
+  "title": "《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay",
+  "author": "Rajat Parr、Jordan Mackay",
+  "category": "B2-实用技能",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uWine全球葡萄酒知识与品鉴研究",
+  "status": "",
+  "tags": [
+    "维度/技能",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/葡萄酒",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "The Sommelier's Atlas of Taste",
+    "侍酒师的风味地图"
+  ],
+  "body": "\n# 《The Sommelier's Atlas of Taste》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合葡萄酒学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《The Sommelier's Atlas of Taste》（原书：The Sommelier's Atlas of Taste: A Field Guide to the Great Wines of Europe）\n- **著者/编者**：Rajat Parr、Jordan Mackay\n- **出版**：Ten Speed Press｜2018｜352 页\n- **ISBN**：9780399578236\n- **推荐等级**：重点必读 · 产区与品鉴结合｜**分类归属**：B2（∑ B2-实用技能）\n- **一句话定位**：以欧洲重要产区的典型风格连接地理与杯中体验，是 Atlas 与 Tasting 模块打通的样板。\n\n## 2. 作者、语境与写作动机\n\nRajat Parr 与 Jordan Mackay 著，Ten Speed Press 2018 年 10 月出版，352 页，ISBN 9780399578236。Parr 为知名侍酒师与酿酒师，Mackay 为葡萄酒作家。本书以欧洲经典产区为轴，从 tasting 出发反推风土与酿造逻辑，而非先背地图再套风味。它示范了如何把「来自哪里」与「喝起来为什么这样」组织成同一条叙事。\n\n## 3. 论证结构与内容骨架\n\n1. **产区风味画像**：按欧洲重要产区梳理典型风格、结构特征与代表性酒款。\n2. **风味与条件对照**：把酸度、单宁、盐感、质感等感官维度与产地条件对应起来。\n3. **侍酒视角**：从服务与餐桌角度给出理解与呈现酒款的方式。\n\n## 4. 核心观点拆解\n\n1. **地图的终点是杯中体验**：产区知识若不能解释风格差异，就只是地名记忆；Atlas 与 Tasting 应共享同一套结构字段。\n2. **典型风格是概率而非模板**：同一产区的年份与生产者差异可很大，典型画像只作先验坐标，不能替代具体酒款实测。\n3. **质感与结构比香气清单更稳定**：酸、单宁、酒体与矿物/盐感结构比某一种果香描述更不易随年份漂移。\n4. **侍酒建议须带条件**：温度、杯型与醒酒应随酒体与年份调整，而非按产区一刀切。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| Typicity / 典型性 | 某产区在多数年份与生产者中反复呈现的风格共同特征。 |\n| Texture / 质感 | 单宁细腻度、酸度线条与酒体重量共同构成的口腔触感。 |\n| Sensory Profile / 感官画像 | 以结构化维度描述某产区或酒款的稳定风格轮廓。 |\n| Field Guide / 实地指南 | 以对照与现场体验为核心的组织方式，区别于辞典式罗列。 |\n\n## 6. 与 12 Variables Framework 的关联\n\n| 变量 | 关联理由 |\n|------|----------|\n| 04 风土 | 用杯中结构反推产地条件，建立双向可解释关系。 |\n| 02 感知分辨率 | 以质感与结构维度训练更稳定的感官描述。 |\n| 11 决策场景 | 侍酒视角连接餐厅、预算与具体饮用场合。 |\n\n## 7. uWine 模块落地规则\n\n| 模块 / 数据实体 | 可执行映射规则 |\n|----------------|----------------|\n| `Atlas ↔ Tasting 双链` | 为每个产区页建立「典型结构画像」字段，并链接到对应品鉴练习。 |\n| `Sensory Profile Schema` | 以酸/单宁/酒体/质感/典型性为维度建结构化画像，标注「先验倾向」。 |\n| `AI Sommelier` | 在回答产区风格问题时同时给出典型画像与年份/生产者例外提示。 |\n\n## 8. 边界条件、局限与失效场景\n\n- 以欧洲经典产区为主，覆盖不均，中国与新兴产区须另建本地画像。\n- 2018 年版，气候变化已改变若干欧洲产区的成熟与风格基线，需补近年资料。\n- 专业品鉴描述依赖具体年份与生产者，不能当作产区法定标准。\n\n## 9. 精读后的可执行清单\n\n1. 为每个重点产区建立五维结构画像，并附「典型性 ≠ 每瓶皆然」提示。\n2. 在 Atlas 页面加入跳转至对照品鉴练习的入口。\n3. 把侍酒建议写成「酒体/年份 → 温度与醒酒区间」的条件规则。\n\n## 10. 关联阅读\n\n- 书单入口：[[书单-uWine全球葡萄酒知识与品鉴研究]]\n- 方法论原点：[[一杯酒的变量]]\n- 分类索引：[[∑ B2-实用技能]]\n- 延伸对照：[[《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊]]\n- 延伸对照：[[《Wine Tasting: A Professional Handbook, 4th Edition》-Ronald S. Jackson]]\n- 延伸对照：[[《Inside Bordeaux》-Jane Anson]]\n\n*关联：[[书单-uWine全球葡萄酒知识与品鉴研究]] · [[一杯酒的变量]] · [[∑ B2-实用技能]]*\n",
+  "source_ref": {
+    "path": "B2-实用技能/《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay.md",
+    "sha": "d415dcb37deaba2c83e8aa86711f9b69d6767331",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B2-%E5%AE%9E%E7%94%A8%E6%8A%80%E8%83%BD/%E3%80%8AThe%20Sommelier's%20Atlas%20of%20Taste%E3%80%8B-Rajat%20Parr%20Jordan%20Mackay.md"
+  },
+  "content_hash": "be834e8496a5e2e7",
+  "audio": false
+}

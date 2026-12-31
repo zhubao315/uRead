@@ -1,0 +1,29 @@
+{
+  "slug": "B5-科技科普__《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne",
+  "note_id": "n-6b5363c540d42bc0",
+  "title": "《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne",
+  "author": "Blaine T. Bettinger、Debbie Parker Wayne",
+  "category": "B5-科技科普",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/科技",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Genetic Genealogy in Practice"
+  ],
+  "body": "\n# 《Genetic Genealogy in Practice》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Genetic Genealogy in Practice》（原书：Genetic Genealogy in Practice）\n- **著者/编者**：Blaine T. Bettinger、Debbie Parker Wayne\n- **出版**：National Genealogical Society（NGS）｜2016\n- **ISBN**：9781935815228\n- **推荐等级**：核心必读｜**分类归属**：B5（∑ B5-科技科普）\n- **一句话定位**：以工作手册与章节练习训练 DNA 证据推理，把「共享片段」转化为可检验的家族研究假设与论证。\n\n## 2. 作者、语境与写作动机\n\nBlaine T. Bettinger 与 Debbie Parker Wayne 著，美国国家家谱学会（NGS）2016 年出版。与《The Family Tree Guide》形成「原理 + 练习」配套：前者解释检测技术与概念，本书通过练习要求读者亲自处理 Y-DNA、mtDNA、X-DNA 与常染色体匹配数据，并写出证据解释。其目标是把 DNA 观察接入家谱证明标准，而非停留在看百分比。\n\n## 3. 论证结构与内容骨架\n\n1. **DataType 实操**：分章处理 Y-DNA、mtDNA、X-DNA 与常染色体数据的读法与适用限制。\n2. **练习驱动**：以真情境数据集引导读者做匹配分组、亲缘区间估计与替代假设排除。\n3. **论证写作**：要求把 DNA 观察与文书证据合并为可复核的研究说明。\n\n## 4. 核心观点拆解\n\n1. **DNA 匹配必须先分组再解释**：把匹配者按共享片段、单倍群与已知家谱信息分层，比逐条孤立解读更能暴露真实亲缘结构。\n2. **同一 DNA 观察常有多个家谱解释**：共享一定长度片段既可能来自共同祖先，也可能源自族群背景或远端同源；必须列出替代解释。\n3. **线粒体与 Y 染色体的强约束也是强局限**：单一路径只覆盖众多祖先中的一条，未匹配并不能否定其他路径上的亲缘关系。\n4. **练习的价值在于校准直觉**：亲手处理真实数据才能理解「估计区间」与「确定关系」之间的落差，降低过度解读风险。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| Triangulation（三角验证） | 多位匹配者共享同一片段且能通过文书汇合到共同祖先的验证方法。 |\n| Identical by Descent（IBD） | 因共同祖先而同源继承的 DNA 片段，是亲缘推断的有效对象。 |\n| 共享匹配（Shared Matches） | 与目标及某匹配者同时共享 DNA 的第三方，用于把匹配归入同一亲缘分支。 |\n| 亲缘区间 | 由共享量推导出的可能关系集合，需由年代与文书进一步收缩。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `DNA 研究 Evals` | 把练习思想转化为评测集：给定匹配数据与文书，检验系统是否输出合理区间并保留替代解释。 |\n| `匹配分组算法` | 按共享匹配与片段重叠做聚类，生成「候选共同祖先分支」而非单点结论。 |\n| `三角验证工作流` | 要求至少两条独立路径支持同一共同祖先假设，才允许提高亲缘置信度。 |\n| `解释生成器约束` | 输出模板强制含「DNA 观察 / 文书印证 / 替代解释 / 下一步检索」四段。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 2016 年出版，涉及的具体平台界面、测试规格与数据库规模已迭代。\n- 练习以欧美家谱与检测数据为主，中国家族数据集与姓氏结构需本地化重建。\n- 是方法训练手册，不替代遗传学理论教材 [[《Human Evolutionary Genetics》-Mark Jobling 等]]。\n\n## 8. 精读后的可执行清单\n\n1. 将匹配列表按共享匹配聚类，标出每个聚类对应的可能父系/母系/常染色体分支。\n2. 为每个聚类写出至少两种亲缘假设，再用年代、地理与文书排除不合理解释。\n3. 仅在三角验证闭合且文书支持时，才把候选关系提升为高置信结论。\n4. 把未能解释的匹配保留在「待研究池」，不强行归入已知支系。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B5-科技科普]]\n- 延伸对照：[[《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger]]\n- 延伸对照：[[《Genealogy Standards》-Board for Certification of Genealogists]]\n- 延伸对照：[[《The Complete Guide to FamilyTreeDNA》-Roberta Estes]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B5-科技科普]]*\n",
+  "source_ref": {
+    "path": "B5-科技科普/《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne.md",
+    "sha": "a67155d2cebc8959f88fe3891448ddeb997fe5cf",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B5-%E7%A7%91%E6%8A%80%E7%A7%91%E6%99%AE/%E3%80%8AGenetic%20Genealogy%20in%20Practice%E3%80%8B-Blaine%20T.%20Bettinger%20Debbie%20Parker%20Wayne.md"
+  },
+  "content_hash": "f5ade1b5d157ca99",
+  "audio": false
+}

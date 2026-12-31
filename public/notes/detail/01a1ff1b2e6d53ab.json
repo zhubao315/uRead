@@ -1,0 +1,31 @@
+{
+  "slug": "B2-实用技能__《Genealogy Standards》-Board for Certification of Genealogists",
+  "note_id": "n-afeaf782ad9765dd",
+  "title": "《Genealogy Standards》-Board for Certification of Genealogists",
+  "author": "Board for Certification of Genealogists（BCG）",
+  "category": "B2-实用技能",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "source": "书单-uRoot全球家族谱系与基因溯源",
+  "status": "",
+  "tags": [
+    "维度/技能",
+    "类型/读书笔记",
+    "来源/阅读",
+    "来源/深度阅读",
+    "领域/历史地理",
+    "项目/uRead"
+  ],
+  "aliases": [
+    "Genealogy Standards, Second Edition Revised",
+    "家谱研究标准"
+  ],
+  "body": "\n# 《Genealogy Standards》深度阅读分析报告\n\n> **精读口径**：本笔记以书单所载出版社/图书馆书目信息为元数据锚点，结合该学科通行理论做结构化精读解读；不虚构逐字引文、页码与未核验章节细节，具体章节目次以原书为准。\n\n## 1. 书目档案与定位\n\n- **书名**：《Genealogy Standards》（原书：Genealogy Standards, Second Edition Revised）\n- **著者/编者**：Board for Certification of Genealogists（BCG）\n- **出版**：Board for Certification of Genealogists｜2021 修订第二版\n- **ISBN**：9781684423521\n- **推荐等级**：核心必读｜**分类归属**：B2（∑ B2-实用技能）\n- **一句话定位**：美国专业家谱认证委员会制定的研究质量标准，定义来源、证据、论证、DNA 使用与隐私的行业底线。\n\n## 2. 作者、语境与写作动机\n\nBoard for Certification of Genealogists（BCG，美国家谱研究认证委员会）制定，2021 年第二版修订。它不是教人如何查档案的入门书，而是规定「什么才算合格的家谱研究」的专业标准集：从研究设计、来源引用、证据分析、冲突处理、结论论证到 DNA 证据与客户隐私。对 uRoot 而言，它是把「AI 提出候选匹配」升级为「可审核研究结论」的制度标尺。\n\n## 3. 论证结构与内容骨架\n\n1. **研究规范**：规定研究目标、记录范围、可复现过程与研究日志的最低要求。\n2. **证据与论证**：定义来源核验、信息分析、证据冲突解决与合理结论（soundly inferred conclusion）的判据。\n3. **DNA 与伦理**：纳入 DNA 证据的使用边界、知情同意与第三方隐私保护原则。\n4. **报告与交付**：明确研究报告应披露不确定性、替代解释与局限的方式。\n\n## 4. 核心观点拆解\n\n1. **看起来完整的家谱不等于可靠的家谱**：完整性是字段覆盖率，可靠性是每条关系都有可追溯来源与经得起反驳的论证；两者不可互换。\n2. **可复核性是研究的硬指标**：结论必须让另一位研究者按同样来源重走一遍并得到相同判断；不可复现的「匹配」只是提示。\n3. **冲突必须被解释而非删除**：两份记录矛盾时，正确动作是评估各自信息来源、时间 proximate 性与偏误，并写明取舍理由。\n4. **DNA 不是绕过文书证据的捷径**：共享 DNA 量能缩小候选范围，但关系判定仍需结合族谱、年代与文档；且须遵守知情同意与隐私边界。\n\n## 5. 关键概念与术语\n\n| 术语 | 界定与作用 |\n|------|------------|\n| GPS（Genealogical Proof Standard） | 以合理穷尽检索、完整来源引用、证据分析与比对、冲突解决、可靠结论五要素构成的研究标准。 |\n| _source_ 与 _information_ 分离 | 记录「承载信息的载体」与「信息本身」的层级差异，避免把转述误当原始陈述。 |\n| Reasonably Exhaustive Search | 在合理成本内穷尽相关一手与二手来源，并显式记录检索范围与空白。 |\n| 证据权重 | 按信息提供者、记录年代与原始性判断不同来源的可信度，而非按数量投票。 |\n\n## 6. 向 uRoot 的映射与落地规则\n\n| 数据实体 / 模块 | 可执行映射规则 |\n|----------------|----------------|\n| `研究质量验收门` | 把五要素转成可机器检查的验收清单：检索日志、来源清单、证据表、冲突记录、结论说明。 |\n| `Claim 状态机` | 候选 / 有证据支持 / 已论证 / 存疑 四级状态，禁止未过论证即写为确定祖先。 |\n| `DNA 伦理策略` | 第三方 DNA 匹配不得未经授权用于识别或公开；默认仅展示自身授权范围内的观察。 |\n| `审计报告导出` | 每个家族结论附带可复核的来源与推理链，支持人工审核与版本回溯。 |\n\n## 7. 边界条件、局限与失效场景\n\n- 以美国、英国等西文档案传统为主要语境，应用于中国谱牒与档案时需尊重本土文献形态与证据习惯。\n- 是标准而非操作教程，须配合 [[《Mastering Genealogical Proof》-Thomas W. Jones]] 与 [[《Evidence Explained》-Elizabeth Shown Mills]] 使用。\n- 2021 修订版之后 DNA 数据库与隐私法规持续变化，具体合规条款需按属地更新。\n\n## 8. 精读后的可执行清单\n\n1. 为每条祖先关系建立 Claim，强制绑定至少一条原始来源与检索范围说明。\n2. 记录所有相互矛盾的证据，并写明取舍理由，不允许静默删去冲突项。\n3. 把「AI 候选匹配」默认标为 `候选`，只有完成来源核验与冲突处理后才升级为 `已论证`。\n4. 在涉及 DNA 与地方档案的报告中单列知情同意与隐私披露小节。\n\n## 9. 关联阅读\n\n- 书单入口：[[书单-uRoot全球家族谱系与基因溯源]]\n- 分类索引：[[∑ B2-实用技能]]\n- 延伸对照：[[《Mastering Genealogical Proof》-Thomas W. Jones]]\n- 延伸对照：[[《Evidence Explained》-Elizabeth Shown Mills]]\n- 延伸对照：[[《Professional Genealogy》-Elizabeth Shown Mills]]\n\n*关联：[[书单-uRoot全球家族谱系与基因溯源]] · [[∑ B2-实用技能]]*\n",
+  "source_ref": {
+    "path": "B2-实用技能/《Genealogy Standards》-Board for Certification of Genealogists.md",
+    "sha": "1a33e0dab507e84e4a885c67742db767b7193efc",
+    "url": "https://github.com/zhubao315/obsidian-vault/blob/main/B2-%E5%AE%9E%E7%94%A8%E6%8A%80%E8%83%BD/%E3%80%8AGenealogy%20Standards%E3%80%8B-Board%20for%20Certification%20of%20Genealogists.md"
+  },
+  "content_hash": "01a1ff1b2e6d53ab",
+  "audio": false
+}
