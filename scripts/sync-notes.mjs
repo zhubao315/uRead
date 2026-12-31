@@ -85,6 +85,11 @@ async function api(url) {
         signal: AbortSignal.timeout(60_000),
       });
       if (response.ok) return response.json();
+      if (response.status === 403 && response.headers.get('x-ratelimit-remaining') === '0') {
+        const reset = Number(response.headers.get('x-ratelimit-reset')) * 1000;
+        const waitMin = Math.max(1, Math.ceil((reset - Date.now()) / 60000));
+        fail(`GitHub API core 配额已用尽（403 primary rate limit，约 ${waitMin} 分钟后重置）；请检查自动同步增量缓存是否命中，避免每次全量下载私库笔记。`);
+      }
       const retryable = [403, 429, 500, 502, 503, 504].includes(response.status);
       if (!retryable) fail(`GitHub API ${response.status}（${url}）`);
       lastError = `HTTP ${response.status}`;

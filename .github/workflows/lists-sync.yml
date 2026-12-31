@@ -40,6 +40,19 @@ jobs:
           hugo-version: '0.168.0'
           extended: true
 
+      - name: 恢复同步增量缓存
+        # 与 auto-sync 共用同一份 blob/sha 缓存，避免每次冷启动全量拉取私库
+        # 并撞上 GitHub API 5000 req/h 的 core 限流（403）。
+        uses: actions/cache@v4
+        with:
+          path: |
+            .notes-cache
+            .books-cache
+            .lists-cache
+          key: uread-sync-cache-${{ runner.os }}-${{ hashFiles('public/notes/manifest.json', 'public/lists/manifest.json') }}
+          restore-keys: |
+            uread-sync-cache-${{ runner.os }}-
+
       - name: 记录同步前书单版本
         id: before
         run: echo "version=$(node -p "require('./public/lists/manifest.json').version")" >> "$GITHUB_OUTPUT"
