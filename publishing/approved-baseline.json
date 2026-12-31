@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "approved_at": "2026-12-19T07:40:57.764Z",
+  "approved_at": "2026-12-31T01:33:55.214Z",
   "scope": "07-SOURCES/71-书籍",
-  "note_count": 1911,
+  "note_count": 1953,
   "notes": [
     {
       "slug": "B1-文学虚构__《1984》-乔治·奥威尔",
@@ -2195,9 +2195,9 @@
       "source_path": "B1-文学虚构/《在细雨中呼喊》-余华.md"
     },
     {
-      "slug": "B1-文学虚构__《造彩虹的人》-未知",
+      "slug": "B1-文学虚构__《造彩虹的人》-东野圭吾",
       "content_hash": "0ef150831f45a12e",
-      "source_path": "B1-文学虚构/《造彩虹的人》-未知.md"
+      "source_path": "B1-文学虚构/《造彩虹的人》-东野圭吾.md"
     },
     {
       "slug": "B1-文学虚构__《摘星》-林笛儿",
@@ -2396,7 +2396,7 @@
     },
     {
       "slug": "B1-文学虚构__∑ B1-文学虚构",
-      "content_hash": "9c0c526d0c15dd98",
+      "content_hash": "a97565e1c5715f1a",
       "source_path": "B1-文学虚构/∑ B1-文学虚构.md"
     },
     {
@@ -2721,7 +2721,7 @@
     },
     {
       "slug": "B2-实用技能__《酒食圣经》-凯伦·佩吉、安德鲁·唐纳柏格",
-      "content_hash": "b2450e33167cdd45",
+      "content_hash": "a3c84c3c926fdaf3",
       "source_path": "B2-实用技能/《酒食圣经》-凯伦·佩吉、安德鲁·唐纳柏格.md"
     },
     {
@@ -2835,6 +2835,11 @@
       "source_path": "B2-实用技能/《耐力：无伤、燃脂、轻松的MAF训练法》-菲利普·马费通.md"
     },
     {
+      "slug": "B2-实用技能__《男人持续力：石原结实的男人强壮修炼术》-石原结实",
+      "content_hash": "772f075983b54204",
+      "source_path": "B2-实用技能/《男人持续力：石原结实的男人强壮修炼术》-石原结实.md"
+    },
+    {
       "slug": "B2-实用技能__《男性的盆底：性功能与控尿恢复训练指南》-克雷格·贝里",
       "content_hash": "a4c6a4e24079c5e4",
       "source_path": "B2-实用技能/《男性的盆底：性功能与控尿恢复训练指南》-克雷格·贝里.md"
@@ -2945,8 +2950,13 @@
       "source_path": "B2-实用技能/《葡萄酒品尝：技巧与实践》-迈克尔·布罗德本特.md"
     },
     {
+      "slug": "B2-实用技能__《葡萄酒品尝学（第二版）》-李华等",
+      "content_hash": "917066ab019e3f7b",
+      "source_path": "B2-实用技能/《葡萄酒品尝学（第二版）》-李华等.md"
+    },
+    {
       "slug": "B2-实用技能__《葡萄酒全书》-林裕森",
-      "content_hash": "958c580c40688216",
+      "content_hash": "3309bb3d92d4c940",
       "source_path": "B2-实用技能/《葡萄酒全书》-林裕森.md"
     },
     {
@@ -3475,9 +3485,29 @@
       "source_path": "B2-实用技能/《ERP原理·设计·实施》-罗鸿.md"
     },
     {
+      "slug": "B2-实用技能__《Evidence Explained》-Elizabeth Shown Mills",
+      "content_hash": "c7ef3f0a83590150",
+      "source_path": "B2-实用技能/《Evidence Explained》-Elizabeth Shown Mills.md"
+    },
+    {
+      "slug": "B2-实用技能__《Flawless》-Jamie Goode",
+      "content_hash": "44f6accefa8e4f58",
+      "source_path": "B2-实用技能/《Flawless》-Jamie Goode.md"
+    },
+    {
       "slug": "B2-实用技能__《Flink入门与实战》-徐葳",
       "content_hash": "ba5ec89160883a0b",
       "source_path": "B2-实用技能/《Flink入门与实战》-徐葳.md"
+    },
+    {
+      "slug": "B2-实用技能__《Genealogy Standards》-Board for Certification of Genealogists",
+      "content_hash": "01a1ff1b2e6d53ab",
+      "source_path": "B2-实用技能/《Genealogy Standards》-Board for Certification of Genealogists.md"
+    },
+    {
+      "slug": "B2-实用技能__《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip",
+      "content_hash": "6028b928f9f41ae7",
+      "source_path": "B2-实用技能/《Getting Started in Chinese Genealogy, Second Edition》-Linda Yip.md"
     },
     {
       "slug": "B2-实用技能__《Google工作整理术》-道格拉斯·梅里尔 詹姆斯·马丁",
@@ -3495,6 +3525,11 @@
       "source_path": "B2-实用技能/《Kali Linux高级渗透测试》-维杰·库马尔·维卢 罗伯特·贝格斯.md"
     },
     {
+      "slug": "B2-实用技能__《Mastering Genealogical Proof》-Thomas W. Jones",
+      "content_hash": "9a543a94c9a06213",
+      "source_path": "B2-实用技能/《Mastering Genealogical Proof》-Thomas W. Jones.md"
+    },
+    {
       "slug": "B2-实用技能__《Odoo快速入门与实战：Python开发ERP指南》-刘金亮",
       "content_hash": "79ba7388973bdc5c",
       "source_path": "B2-实用技能/《Odoo快速入门与实战：Python开发ERP指南》-刘金亮.md"
@@ -3503,6 +3538,11 @@
       "slug": "B2-实用技能__《PostgreSQL修炼之道：从小工到专家》-唐成",
       "content_hash": "ebaeb43505d3c909",
       "source_path": "B2-实用技能/《PostgreSQL修炼之道：从小工到专家》-唐成.md"
+    },
+    {
+      "slug": "B2-实用技能__《Professional Genealogy》-Elizabeth Shown Mills",
+      "content_hash": "64dce9551af02443",
+      "source_path": "B2-实用技能/《Professional Genealogy》-Elizabeth Shown Mills.md"
     },
     {
       "slug": "B2-实用技能__《Prometheus监控实战》-詹姆斯·特恩布尔",
@@ -3535,8 +3575,23 @@
       "source_path": "B2-实用技能/《Spring Cloud、Nginx高并发核心编程》-尼恩.md"
     },
     {
+      "slug": "B2-实用技能__《The Researcher's Guide to American Genealogy》-Val D. Greenwood",
+      "content_hash": "a1cf8e89a8ccf041",
+      "source_path": "B2-实用技能/《The Researcher's Guide to American Genealogy》-Val D. Greenwood.md"
+    },
+    {
+      "slug": "B2-实用技能__《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay",
+      "content_hash": "be834e8496a5e2e7",
+      "source_path": "B2-实用技能/《The Sommelier's Atlas of Taste》-Rajat Parr Jordan Mackay.md"
+    },
+    {
+      "slug": "B2-实用技能__《The Wine Bible, 3rd Edition》-Karen MacNeil",
+      "content_hash": "5637da91a56f3719",
+      "source_path": "B2-实用技能/《The Wine Bible, 3rd Edition》-Karen MacNeil.md"
+    },
+    {
       "slug": "B2-实用技能__∑ B2-实用技能",
-      "content_hash": "75af832734becc1e",
+      "content_hash": "6f095ca0faa2b715",
       "source_path": "B2-实用技能/∑ B2-实用技能.md"
     },
     {
@@ -5006,7 +5061,7 @@
     },
     {
       "slug": "B3-认知成长__《AI时代，如何真正学会》-朱宝",
-      "content_hash": "d248bafc97262d20",
+      "content_hash": "1b466ed73a146a16",
       "source_path": "B3-认知成长/《AI时代，如何真正学会》-朱宝.md"
     },
     {
@@ -5021,7 +5076,7 @@
     },
     {
       "slug": "B3-认知成长__∑ B3-认知成长",
-      "content_hash": "53d343b3e0e35a8b",
+      "content_hash": "ba44da4e069fc22b",
       "source_path": "B3-认知成长/∑ B3-认知成长.md"
     },
     {
@@ -5956,7 +6011,7 @@
     },
     {
       "slug": "B4-历史社科__《乡土中国》-费孝通",
-      "content_hash": "168f6ee284e8fce1",
+      "content_hash": "77bed2f9d03b9ed1",
       "source_path": "B4-历史社科/《乡土中国》-费孝通.md"
     },
     {
@@ -6100,6 +6155,16 @@
       "source_path": "B4-历史社科/《中国，少了一味药》-慕容雪村.md"
     },
     {
+      "slug": "B4-历史社科__《中国的家谱》-徐建华",
+      "content_hash": "e179659f532a6a73",
+      "source_path": "B4-历史社科/《中国的家谱》-徐建华.md"
+    },
+    {
+      "slug": "B4-历史社科__《中国东南的宗族组织》-莫里斯·弗里德曼",
+      "content_hash": "fa531051a852188a",
+      "source_path": "B4-历史社科/《中国东南的宗族组织》-莫里斯·弗里德曼.md"
+    },
+    {
       "slug": "B4-历史社科__《中国共产党章程》-法律出版社",
       "content_hash": "e30aeec1e1ac42e1",
       "source_path": "B4-历史社科/《中国共产党章程》-法律出版社.md"
@@ -6108,6 +6173,16 @@
       "slug": "B4-历史社科__《中国古建筑物语》-张克群",
       "content_hash": "78e6eff25d5032c8",
       "source_path": "B4-历史社科/《中国古建筑物语》-张克群.md"
+    },
+    {
+      "slug": "B4-历史社科__《中国家谱通论》-王鹤鸣",
+      "content_hash": "0453659ed3ea5582",
+      "source_path": "B4-历史社科/《中国家谱通论》-王鹤鸣.md"
+    },
+    {
+      "slug": "B4-历史社科__《中国家谱总目》-上海图书馆 王鹤鸣",
+      "content_hash": "335d9468312dc1a2",
+      "source_path": "B4-历史社科/《中国家谱总目》-上海图书馆 王鹤鸣.md"
     },
     {
       "slug": "B4-历史社科__《中国历代政治得失》-钱穆",
@@ -6128,6 +6203,16 @@
       "slug": "B4-历史社科__《中国文明基础性》-梁启超等",
       "content_hash": "030ab0fe1a0c9278",
       "source_path": "B4-历史社科/《中国文明基础性》-梁启超等.md"
+    },
+    {
+      "slug": "B4-历史社科__《中国姓氏大辞典》-袁义达 邱家儒",
+      "content_hash": "9267b2bdfeecf092",
+      "source_path": "B4-历史社科/《中国姓氏大辞典》-袁义达 邱家儒.md"
+    },
+    {
+      "slug": "B4-历史社科__《中国移民史》-葛剑雄",
+      "content_hash": "0a5b857b19dab7dd",
+      "source_path": "B4-历史社科/《中国移民史》-葛剑雄.md"
     },
     {
       "slug": "B4-历史社科__《中庸》-子思",
@@ -6160,8 +6245,43 @@
       "source_path": "B4-历史社科/《自私的基因》-理查德·道金斯.md"
     },
     {
+      "slug": "B4-历史社科__《Chinese Lineage and Society》-Maurice Freedman",
+      "content_hash": "db2d84c389855b5c",
+      "source_path": "B4-历史社科/《Chinese Lineage and Society》-Maurice Freedman.md"
+    },
+    {
+      "slug": "B4-历史社科__《The Chinese Diaspora》-Laurence J. C. Ma Carolyn Cartier",
+      "content_hash": "bb087f2729a29788",
+      "source_path": "B4-历史社科/《The Chinese Diaspora》-Laurence J. C. Ma Carolyn Cartier.md"
+    },
+    {
+      "slug": "B4-历史社科__《The Chinese in America》-Iris Chang",
+      "content_hash": "07f050a7df829b2b",
+      "source_path": "B4-历史社科/《The Chinese in America》-Iris Chang.md"
+    },
+    {
+      "slug": "B4-历史社科__《The Encyclopedia of the Chinese Overseas》-Lynn Pan",
+      "content_hash": "8757c3af92605f7f",
+      "source_path": "B4-历史社科/《The Encyclopedia of the Chinese Overseas》-Lynn Pan.md"
+    },
+    {
+      "slug": "B4-历史社科__《The History of Wine in 100 Bottles》-Oz Clarke",
+      "content_hash": "d158835fc5108e70",
+      "source_path": "B4-历史社科/《The History of Wine in 100 Bottles》-Oz Clarke.md"
+    },
+    {
+      "slug": "B4-历史社科__《The Oral History Reader》-Robert Perks Alistair Thomson",
+      "content_hash": "f5370b5d3e4163c2",
+      "source_path": "B4-历史社科/《The Oral History Reader》-Robert Perks Alistair Thomson.md"
+    },
+    {
+      "slug": "B4-历史社科__《Wine and War》-Donald Kladstrup Petie Kladstrup",
+      "content_hash": "244eb10421ec5383",
+      "source_path": "B4-历史社科/《Wine and War》-Donald Kladstrup Petie Kladstrup.md"
+    },
+    {
       "slug": "B4-历史社科__∑ B4-历史社科",
-      "content_hash": "16193656648dd4a9",
+      "content_hash": "90ce45d09e0e676f",
       "source_path": "B4-历史社科/∑ B4-历史社科.md"
     },
     {
@@ -6550,8 +6670,18 @@
       "source_path": "B5-科技科普/《葡萄酒的自然史》-塔特萨尔.md"
     },
     {
+      "slug": "B5-科技科普__《葡萄酒工艺学（第二版）》-李华等",
+      "content_hash": "860e30760bd791e4",
+      "source_path": "B5-科技科普/《葡萄酒工艺学（第二版）》-李华等.md"
+    },
+    {
+      "slug": "B5-科技科普__《葡萄酒化学》-潘秋红等",
+      "content_hash": "a9313cb7ab1c0a36",
+      "source_path": "B5-科技科普/《葡萄酒化学》-潘秋红等.md"
+    },
+    {
       "slug": "B5-科技科普__《葡萄酒科学》-杰米·古德",
-      "content_hash": "01f6e37d7b25fb92",
+      "content_hash": "b1a4b24279d7a741",
       "source_path": "B5-科技科普/《葡萄酒科学》-杰米·古德.md"
     },
     {
@@ -6606,7 +6736,7 @@
     },
     {
       "slug": "B5-科技科普__《人工智能》-李开复 王咏刚",
-      "content_hash": "70f751a4ae3e6f11",
+      "content_hash": "c46b09f64dd82313",
       "source_path": "B5-科技科普/《人工智能》-李开复 王咏刚.md"
     },
     {
@@ -6731,7 +6861,7 @@
     },
     {
       "slug": "B5-科技科普__《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊",
-      "content_hash": "1d2e7f09dde7734e",
+      "content_hash": "001054123560fce7",
       "source_path": "B5-科技科普/《世界葡萄酒地图（第8版）》-休·约翰逊、杰西斯·罗宾逊.md"
     },
     {
@@ -6776,7 +6906,7 @@
     },
     {
       "slug": "B5-科技科普__《苏富比葡萄酒百科全书》-汤姆·史蒂文森",
-      "content_hash": "e47a204c7c6d6fe2",
+      "content_hash": "24d1968c9aafb238",
       "source_path": "B5-科技科普/《苏富比葡萄酒百科全书》-汤姆·史蒂文森.md"
     },
     {
@@ -7050,6 +7180,11 @@
       "source_path": "B5-科技科普/《自然语言处理综论》-Daniel Jurafsky.md"
     },
     {
+      "slug": "B5-科技科普__《自主智能：AI经济、商业变革与个人崛起》-弗朗西斯科·哈维尔·坎波斯·萨巴拉",
+      "content_hash": "b1b0a7e014c81709",
+      "source_path": "B5-科技科普/《自主智能：AI经济、商业变革与个人崛起》-弗朗西斯科·哈维尔·坎波斯·萨巴拉.md"
+    },
+    {
       "slug": "B5-科技科普__《最好的告别》-阿图·葛文德",
       "content_hash": "4159dccd8bad9e28",
       "source_path": "B5-科技科普/《最好的告别》-阿图·葛文德.md"
@@ -7058,6 +7193,11 @@
       "slug": "B5-科技科普__《最强身心》-山田知生",
       "content_hash": "82bc26ce61924517",
       "source_path": "B5-科技科普/《最强身心》-山田知生.md"
+    },
+    {
+      "slug": "B5-科技科普__《A Brief History of Everyone Who Ever Lived》-Adam Rutherford",
+      "content_hash": "f6bae63c078be8b4",
+      "source_path": "B5-科技科普/《A Brief History of Everyone Who Ever Lived》-Adam Rutherford.md"
     },
     {
       "slug": "B5-科技科普__《Agentic Artificial Intelligence》-未知",
@@ -7135,6 +7275,21 @@
       "source_path": "B5-科技科普/《DK葡萄酒百科全书》-佚名.md"
     },
     {
+      "slug": "B5-科技科普__《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne",
+      "content_hash": "f5ade1b5d157ca99",
+      "source_path": "B5-科技科普/《Genetic Genealogy in Practice》-Blaine T. Bettinger Debbie Parker Wayne.md"
+    },
+    {
+      "slug": "B5-科技科普__《Human Evolutionary Genetics》-Mark Jobling 等",
+      "content_hash": "1047c0a0d7e4de29",
+      "source_path": "B5-科技科普/《Human Evolutionary Genetics》-Mark Jobling 等.md"
+    },
+    {
+      "slug": "B5-科技科普__《Inside Bordeaux》-Jane Anson",
+      "content_hash": "27e8a5fb266f904f",
+      "source_path": "B5-科技科普/《Inside Bordeaux》-Jane Anson.md"
+    },
+    {
       "slug": "B5-科技科普__《Inside Burgundy》-贾斯珀·莫里斯",
       "content_hash": "56e33769445af923",
       "source_path": "B5-科技科普/《Inside Burgundy》-贾斯珀·莫里斯.md"
@@ -7165,9 +7320,34 @@
       "source_path": "B5-科技科普/《Longevity Guidebook》-彼得·戴曼迪斯.md"
     },
     {
+      "slug": "B5-科技科普__《Port and the Douro, 5th Edition》-Richard Mayson",
+      "content_hash": "cfacf240ecc83b8b",
+      "source_path": "B5-科技科普/《Port and the Douro, 5th Edition》-Richard Mayson.md"
+    },
+    {
+      "slug": "B5-科技科普__《Terroir and Other Myths of Winegrowing》-Mark A. Matthews",
+      "content_hash": "c68c94d8354a9b11",
+      "source_path": "B5-科技科普/《Terroir and Other Myths of Winegrowing》-Mark A. Matthews.md"
+    },
+    {
       "slug": "B5-科技科普__《TESCREAL与优生学》-蒙特利尔伦理研究中心",
       "content_hash": "c83d84100e307c4a",
       "source_path": "B5-科技科普/《TESCREAL与优生学》-蒙特利尔伦理研究中心.md"
+    },
+    {
+      "slug": "B5-科技科普__《The Complete Guide to FamilyTreeDNA》-Roberta Estes",
+      "content_hash": "5a910f3f0f17e43b",
+      "source_path": "B5-科技科普/《The Complete Guide to FamilyTreeDNA》-Roberta Estes.md"
+    },
+    {
+      "slug": "B5-科技科普__《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger",
+      "content_hash": "eaf213ca871a9701",
+      "source_path": "B5-科技科普/《The Family Tree Guide to DNA Testing and Genetic Genealogy》-Blaine T. Bettinger.md"
+    },
+    {
+      "slug": "B5-科技科普__《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas",
+      "content_hash": "0995be8c456490ea",
+      "source_path": "B5-科技科普/《The Oxford Companion to Wine, 5th Edition》-Julia Harding Jancis Robinson Tara Q. Thomas.md"
     },
     {
       "slug": "B5-科技科普__《ThoughtWorks技术雷达：有态度的前沿技术解析（ThoughtWorks洞见）》-ThoughtWorks中国",
@@ -7175,13 +7355,28 @@
       "source_path": "B5-科技科普/《ThoughtWorks技术雷达：有态度的前沿技术解析（ThoughtWorks洞见）》-ThoughtWorks中国.md"
     },
     {
+      "slug": "B5-科技科普__《Viticulture, 3rd Edition》-Stephen Skelton",
+      "content_hash": "3c65bb25f9967b9e",
+      "source_path": "B5-科技科普/《Viticulture, 3rd Edition》-Stephen Skelton.md"
+    },
+    {
       "slug": "B5-科技科普__《We Are as Gods：A Survival Guide for the Age of Abundance》-彼得·戴曼迪斯 史蒂芬·科特勒",
       "content_hash": "e84f2cd6c748b775",
       "source_path": "B5-科技科普/《We Are as Gods：A Survival Guide for the Age of Abundance》-彼得·戴曼迪斯 史蒂芬·科特勒.md"
     },
     {
+      "slug": "B5-科技科普__《Who We Are and How We Got Here》-David Reich",
+      "content_hash": "8910a27a8a08ffed",
+      "source_path": "B5-科技科普/《Who We Are and How We Got Here》-David Reich.md"
+    },
+    {
+      "slug": "B5-科技科普__《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz",
+      "content_hash": "e67f1923cabd778f",
+      "source_path": "B5-科技科普/《Wine Grapes》-Jancis Robinson Julia Harding José Vouillamoz.md"
+    },
+    {
       "slug": "B5-科技科普__∑ B5-科技科普",
-      "content_hash": "d218345062739014",
+      "content_hash": "4d029db7b6d9641c",
       "source_path": "B5-科技科普/∑ B5-科技科普.md"
     },
     {
@@ -7835,8 +8030,23 @@
       "source_path": "B6-投资理财/《SAP财务管控财务总监背后的“管理大师”》-任振清.md"
     },
     {
+      "slug": "B6-投资理财__《Wine Economics》-Stefano Castriota",
+      "content_hash": "cd6edbdb5f439523",
+      "source_path": "B6-投资理财/《Wine Economics》-Stefano Castriota.md"
+    },
+    {
+      "slug": "B6-投资理财__《Wine Marketing and Sales, 3rd Edition》-Liz Thach Janeen Olsen Paul Wagner",
+      "content_hash": "2ba64412c4c2b762",
+      "source_path": "B6-投资理财/《Wine Marketing and Sales, 3rd Edition》-Liz Thach Janeen Olsen Paul Wagner.md"
+    },
+    {
+      "slug": "B6-投资理财__《Wine Wars》-Mike Veseth",
+      "content_hash": "d9c0e2516339da98",
+      "source_path": "B6-投资理财/《Wine Wars》-Mike Veseth.md"
+    },
+    {
       "slug": "B6-投资理财__∑ B6-投资理财",
-      "content_hash": "2c0be42f624cf505",
+      "content_hash": "ac2e4d5cc5fa0d3b",
       "source_path": "B6-投资理财/∑ B6-投资理财.md"
     },
     {
@@ -8296,7 +8506,7 @@
     },
     {
       "slug": "B7-传记人物__∑ B7-传记人物",
-      "content_hash": "2e8ee4337d7b7cb4",
+      "content_hash": "530a21d56f51f335",
       "source_path": "B7-传记人物/∑ B7-传记人物.md"
     },
     {
@@ -8666,7 +8876,7 @@
     },
     {
       "slug": "B8-艺术美学__∑ B8-艺术美学",
-      "content_hash": "197ce2275d062839",
+      "content_hash": "70c3299da1397948",
       "source_path": "B8-艺术美学/∑ B8-艺术美学.md"
     },
     {
@@ -9551,12 +9761,12 @@
     },
     {
       "slug": "B9-哲学宗教__∑ B9-哲学宗教",
-      "content_hash": "8961b8ec21c8cda8",
+      "content_hash": "35cbdccb99149503",
       "source_path": "B9-哲学宗教/∑ B9-哲学宗教.md"
     },
     {
       "slug": "README",
-      "content_hash": "870a47ad9d6580f9",
+      "content_hash": "18c4e8c62d7f4a93",
       "source_path": "README.md"
     }
   ],
