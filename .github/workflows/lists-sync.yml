@@ -43,7 +43,7 @@ jobs:
       - name: 恢复同步增量缓存
         # 与 auto-sync 共用同一份 blob/sha 缓存，避免每次冷启动全量拉取私库
         # 并撞上 GitHub API 5000 req/h 的 core 限流（403）。
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             .notes-cache

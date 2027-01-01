@@ -44,7 +44,7 @@ jobs:
         # 私库 1953 篇笔记若每次冷启动全量下载，会打满 PAT 的 5000 req/h core
         # 配额（403 primary rate limit），导致笔记/书单连续数日无法同步。
         # 缓存已下载的 blob 与 sha 状态后，每日只拉取真正变化的文件。
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             .notes-cache
